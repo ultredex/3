@@ -1,0 +1,198 @@
+diocese_id,diocese_name,expected_parishes,expected_source,found_parish_churches,found_missions,found_other_sites,found_total,coverage_pct
+church:rcc-us-diocese-of-fargo,Diocese of Fargo,129,https://en.wikipedia.org/wiki/Diocese_of_Fargo,19,1,1,21,14.7
+church:rcc-us-melkite-eparchy-of-newton-our-lady-of-annunciation-in-boston,Eparchy of Newton,51,https://en.wikipedia.org/wiki/Melkite_Greek_Catholic_Eparchy_of_Newton,12,0,0,12,23.5
+church:rcc-us-diocese-of-fairbanks,Diocese of Fairbanks,46,https://en.wikipedia.org/wiki/Diocese_of_Fairbanks,12,0,0,12,26.1
+church:rcc-us-diocese-of-bismarck,Diocese of Bismarck,98,https://en.wikipedia.org/wiki/Diocese_of_Bismarck,26,0,4,30,26.5
+church:rcc-us-diocese-of-saint-cloud,Diocese of St. Cloud,135,https://en.wikipedia.org/wiki/Diocese_of_Saint_Cloud,37,0,3,40,27.4
+church:rcc-us-maronite-eparchy-of-saint-maron-of-brooklyn,Eparchy of St. Maron of Brooklyn,34,https://en.wikipedia.org/wiki/Maronite_Catholic_Eparchy_of_Saint_Maron_of_Brooklyn,11,0,0,11,32.4
+church:rcc-us-diocese-of-salina,Diocese of Salina,86,https://en.wikipedia.org/wiki/Diocese_of_Salina,30,0,2,32,34.9
+church:rcc-us-eparchy-of-passaic,Byzantine Catholic Eparchy of Passaic,84,https://en.wikipedia.org/wiki/Eparchy_of_Passaic,30,1,1,32,35.7
+church:rcc-us-diocese-of-lafayette-in-indiana,Diocese of Lafayette in Indiana,61,https://en.wikipedia.org/wiki/Diocese_of_Lafayette_in_Indiana,24,0,2,26,39.3
+church:rcc-us-diocese-of-fall-river,Diocese of Fall River,78,https://en.wikipedia.org/wiki/Diocese_of_Fall_River,31,0,2,33,39.7
+church:rcc-us-diocese-of-new-ulm,Diocese of New Ulm,55,https://en.wikipedia.org/wiki/Diocese_of_New_Ulm,22,0,3,25,40.0
+church:rcc-us-diocese-of-green-bay,Diocese of Green Bay,169,https://en.wikipedia.org/wiki/Diocese_of_Green_Bay,71,0,10,81,42.0
+church:rcc-us-diocese-of-greensburg,Diocese of Greensburg,78,https://en.wikipedia.org/wiki/Diocese_of_Greensburg,34,0,2,36,43.6
+church:rcc-us-diocese-of-duluth,Diocese of Duluth,74,https://en.wikipedia.org/wiki/Roman_Catholic_Diocese_of_Duluth,34,0,0,34,45.9
+church:rcc-us-diocese-of-jefferson-city,Diocese of Jefferson City,92,https://en.wikipedia.org/wiki/Diocese_of_Jefferson_City,44,0,3,47,47.8
+church:rcc-us-diocese-of-sioux-falls,Diocese of Sioux Falls,150,https://en.wikipedia.org/wiki/Diocese_of_Sioux_Falls,72,0,4,76,48.0
+church:rcc-us-diocese-of-rapid-city,Diocese of Rapid City,88,https://en.wikipedia.org/wiki/Diocese_of_Rapid_City,43,0,3,46,48.9
+church:rcc-us-eparchy-of-stamford,Ukrainian Catholic Eparchy of Stamford,56,https://en.wikipedia.org/wiki/Ukrainian_Catholic_Eparchy_of_Stamford,28,0,0,28,50.0
+church:rcc-us-diocese-of-wichita,Diocese of Wichita,90,https://en.wikipedia.org/wiki/Diocese_of_Wichita,45,0,1,46,50.0
+church:rcc-us-diocese-of-springfield-cape-girardeau,Diocese of Springfield-Cape Girardeau,66,https://en.wikipedia.org/wiki/Diocese_of_Springfield–Cape_Girardeau,33,0,4,37,50.0
+church:rcc-us-diocese-of-nashville,Diocese of Nashville,61,https://en.wikipedia.org/wiki/Diocese_of_Nashville,31,0,2,33,50.8
+church:rcc-us-diocese-of-ogdensburg,Diocese of Ogdensburg,84,https://en.wikipedia.org/wiki/Diocese_of_Ogdensburg,44,0,2,46,52.4
+church:rcc-us-diocese-of-venice,Diocese of Venice,61,https://en.wikipedia.org/wiki/Diocese_of_Venice_in_Florida,33,0,1,34,54.1
+church:rcc-us-diocese-of-winona-rochester,Diocese of Winona-Rochester,98,https://en.wikipedia.org/wiki/Diocese_of_Winona–Rochester,54,0,6,60,55.1
+church:rcc-us-archdiocese-of-milwaukee,Archdiocese of Milwaukee,204,https://en.wikipedia.org/wiki/Archdiocese_of_Milwaukee,114,0,10,124,55.9
+church:rcc-us-diocese-of-honolulu,Diocese of Honolulu,66,https://en.wikipedia.org/wiki/Diocese_of_Honolulu,37,2,1,40,56.1
+church:rcc-us-diocese-of-grand-rapids,Diocese of Grand Rapids,80,https://en.wikipedia.org/wiki/Diocese_of_Grand_Rapids,45,1,2,48,56.2
+church:rcc-us-diocese-of-charlotte,Diocese of Charlotte,96,https://en.wikipedia.org/wiki/Diocese_of_Charlotte,55,1,0,56,57.3
+church:rcc-us-diocese-of-crookston,Diocese of Crookston,67,https://en.wikipedia.org/wiki/Diocese_of_Crookston,39,0,1,40,58.2
+church:rcc-us-diocese-of-tucson,Diocese of Tucson,77,https://en.wikipedia.org/wiki/Diocese_of_Tucson,48,10,5,63,62.3
+church:rcc-us-archdiocese-of-saint-paul-and-minneapolis,Archdiocese of St. Paul and Minneapolis,186,https://en.wikipedia.org/wiki/Archdiocese_of_Saint_Paul_and_Minneapolis,119,0,10,129,64.0
+church:rcc-us-diocese-of-evansville,Diocese of Evansville,53,https://en.wikipedia.org/wiki/Diocese_of_Evansville,34,0,1,35,64.2
+church:rcc-us-diocese-of-gallup,Diocese of Gallup,56,https://en.wikipedia.org/wiki/Diocese_of_Gallup,36,9,2,47,64.3
+church:rcc-us-diocese-of-bridgeport,Diocese of Bridgeport,80,https://en.wikipedia.org/wiki/Diocese_of_Bridgeport,53,0,5,58,66.2
+church:rcc-us-archdiocese-of-indianapolis,Archdiocese of Indianapolis,133,https://en.wikipedia.org/wiki/Archdiocese_of_Indianapolis,88,0,7,95,66.2
+church:rcc-us-diocese-of-fort-wayne-south-bend,Diocese of Fort Wayne-South Bend,84,https://en.wikipedia.org/wiki/Diocese_of_Fort_Wayne–South_Bend,56,0,3,59,66.7
+church:rcc-us-archdiocese-of-boston,Archdiocese of Boston,266,https://en.wikipedia.org/wiki/Archdiocese_of_Boston,179,0,13,192,67.3
+church:rcc-us-diocese-of-raleigh,Diocese of Raleigh,81,https://en.wikipedia.org/wiki/Diocese_of_Raleigh,55,0,7,62,67.9
+church:rcc-us-diocese-of-erie,Diocese of Erie,96,https://en.wikipedia.org/wiki/Diocese_of_Erie,66,0,1,67,68.8
+church:rcc-us-diocese-of-pensacola-tallahassee,Diocese of Pensacola-Tallahassee,53,https://en.wikipedia.org/wiki/Diocese_of_Pensacola–Tallahassee,37,0,2,39,69.8
+church:rcc-us-archdiocese-of-kansas-city-in-kansas,Archdiocese of Kansas City in Kansas,120,https://en.wikipedia.org/wiki/Archdiocese_of_Kansas_City_in_Kansas,84,0,9,93,70.0
+church:rcc-us-diocese-of-steubenville,Diocese of Steubenville,50,https://en.wikipedia.org/wiki/Diocese_of_Steubenville,35,0,1,36,70.0
+church:rcc-us-diocese-of-trenton,Diocese of Trenton,109,https://en.wikipedia.org/wiki/Diocese_of_Trenton,78,0,7,85,71.6
+church:rcc-us-diocese-of-madison,Diocese of Madison,102,https://en.wikipedia.org/wiki/Diocese_of_Madison,73,0,4,77,71.6
+church:rcc-us-diocese-of-yakima,Diocese of Yakima,39,https://en.wikipedia.org/wiki/Diocese_of_Yakima,28,0,1,29,71.8
+church:rcc-us-diocese-of-gaylord,Diocese of Gaylord,75,https://en.wikipedia.org/wiki/Diocese_of_Gaylord,54,0,5,59,72.0
+church:rcc-us-archeparchy-of-pittsburgh,Byzantine Catholic Archeparchy of Pittsburgh,79,https://en.wikipedia.org/wiki/Byzantine_Catholic_Archeparchy_of_Pittsburgh,57,0,0,57,72.2
+church:rcc-us-diocese-of-lansing,Diocese of Lansing,72,https://en.wikipedia.org/wiki/Diocese_of_Lansing,53,0,3,56,73.6
+church:rcc-us-diocese-of-kalamazoo,Diocese of Kalamazoo,46,https://en.wikipedia.org/wiki/Diocese_of_Kalamazoo,34,0,0,34,73.9
+church:rcc-us-diocese-of-richmond,Diocese of Richmond,142,https://en.wikipedia.org/wiki/Diocese_of_Richmond,105,0,2,107,73.9
+church:rcc-us-diocese-of-harrisburg,Diocese of Harrisburg,89,https://en.wikipedia.org/wiki/Roman_Catholic_Diocese_of_Harrisburg,66,1,4,71,74.2
+church:rcc-us-diocese-of-springfield-in-illinois,Diocese of Springfield in Illinois,129,https://en.wikipedia.org/wiki/Diocese_of_Springfield_in_Illinois,96,0,2,98,74.4
+church:rcc-us-diocese-of-peoria,Diocese of Peoria,158,https://en.wikipedia.org/wiki/Diocese_of_Peoria,119,0,9,128,75.3
+church:rcc-us-diocese-of-rockford,Diocese of Rockford,107,https://en.wikipedia.org/wiki/Diocese_of_Rockford,81,0,2,83,75.7
+church:rcc-us-diocese-of-davenport,Diocese of Davenport,78,https://en.wikipedia.org/wiki/Diocese_of_Davenport,60,0,1,61,76.9
+church:rcc-us-diocese-of-fort-worth,Diocese of Fort Worth,92,https://en.wikipedia.org/wiki/Roman_Catholic_Diocese_of_Fort_Worth,71,0,4,75,77.2
+church:rcc-us-diocese-of-rockville-centre,Diocese of Rockville Centre,134,https://en.wikipedia.org/wiki/Diocese_of_Rockville_Centre,104,1,6,111,77.6
+church:rcc-us-diocese-of-joliet,Diocese of Joliet,117,https://en.wikipedia.org/wiki/Diocese_of_Joliet,91,1,7,99,77.8
+church:rcc-us-archdiocese-of-saint-louis,Archdiocese of St. Louis,178,https://en.wikipedia.org/wiki/Archdiocese_of_St._Louis,139,1,13,153,78.1
+church:rcc-us-diocese-of-scranton,Diocese of Scranton,114,https://en.wikipedia.org/wiki/Diocese_of_Scranton,90,0,3,93,78.9
+church:rcc-us-diocese-of-camden,Diocese of Camden,62,https://en.wikipedia.org/wiki/Diocese_of_Camden,50,0,4,54,80.6
+church:rcc-us-archdiocese-of-detroit,Archdiocese of Detroit,214,https://en.wikipedia.org/wiki/Archdiocese_of_Detroit,174,1,10,185,81.3
+church:rcc-us-diocese-of-wilmington,Diocese of Wilmington,56,https://en.wikipedia.org/wiki/Diocese_of_Wilmington,46,2,3,51,82.1
+church:rcc-us-archdiocese-of-philadelphia,Archdiocese of Philadelphia,214,https://en.wikipedia.org/wiki/Archdiocese_of_Philadelphia,177,0,16,193,82.7
+church:rcc-us-diocese-of-fresno,Diocese of Fresno,87,https://en.wikipedia.org/wiki/Diocese_of_Fresno,73,7,2,82,83.9
+church:rcc-us-archdiocese-of-galveston-houston,Archdiocese of Galveston-Houston,146,https://en.wikipedia.org/wiki/Archdiocese_of_Galveston–Houston,123,0,13,136,84.2
+church:rcc-us-archdiocese-of-miami,Archdiocese of Miami,109,https://en.wikipedia.org/wiki/Archdiocese_of_Miami,92,2,1,95,84.4
+church:rcc-us-archdiocese-of-washington,Archdiocese of Washington,139,https://en.wikipedia.org/wiki/Archdiocese_of_Washington,118,1,17,136,84.9
+church:rcc-us-diocese-of-saginaw,Diocese of Saginaw,56,https://en.wikipedia.org/wiki/Diocese_of_Saginaw,48,0,0,48,85.7
+church:rcc-us-archeparchy-of-philadelphia,Ukrainian Catholic Archeparchy of Philadelphia,64,https://en.wikipedia.org/wiki/Ukrainian_Catholic_Archeparchy_of_Philadelphia,55,0,2,57,85.9
+church:rcc-us-diocese-of-kansas-city-saint-joseph,Diocese of Kansas City-St. Joseph,87,https://en.wikipedia.org/wiki/Diocese_of_Kansas_City–Saint_Joseph,75,0,6,81,86.2
+church:rcc-us-diocese-of-rochester,Diocese of Rochester,106,https://en.wikipedia.org/wiki/Roman_Catholic_Diocese_of_Rochester,92,0,1,93,86.8
+church:rcc-us-diocese-of-gary,Diocese of Gary,64,https://en.wikipedia.org/wiki/Diocese_of_Gary,56,0,1,57,87.5
+church:rcc-us-diocese-of-brooklyn,Diocese of Brooklyn,185,https://en.wikipedia.org/wiki/Diocese_of_Brooklyn,162,0,6,168,87.6
+church:rcc-us-diocese-of-san-bernardino,Diocese of San Bernardino,92,https://en.wikipedia.org/wiki/Diocese_of_San_Bernardino,81,2,10,93,88.0
+church:rcc-us-diocese-of-oakland,Diocese of Oakland,84,https://en.wikipedia.org/wiki/Diocese_of_Oakland,74,2,7,83,88.1
+church:rcc-us-archdiocese-of-los-angeles,Archdiocese of Los Angeles,287,https://en.wikipedia.org/wiki/Archdiocese_of_Los_Angeles,253,5,26,284,88.2
+church:rcc-us-diocese-of-des-moines,Diocese of Des Moines,79,https://en.wikipedia.org/wiki/Diocese_of_Des_Moines,70,0,1,71,88.6
+church:rcc-us-diocese-of-cleveland,Diocese of Cleveland,185,https://en.wikipedia.org/wiki/Diocese_of_Cleveland,164,0,6,170,88.6
+church:rcc-us-archdiocese-of-mobile,Archdiocese of Mobile,76,https://en.wikipedia.org/wiki/Archdiocese_of_Mobile,68,9,8,85,89.5
+church:rcc-us-archdiocese-of-omaha,Archdiocese of Omaha,122,https://en.wikipedia.org/wiki/Archdiocese_of_Omaha,110,0,3,113,90.2
+church:rcc-us-diocese-of-marquette,Diocese of Marquette,74,https://en.wikipedia.org/wiki/Roman_Catholic_Diocese_of_Marquette,67,3,1,71,90.5
+church:rcc-us-diocese-of-houma-thibodaux,Diocese of Houma-Thibodaux,39,https://en.wikipedia.org/wiki/Diocese_of_Houma–Thibodaux,36,0,1,37,92.3
+church:rcc-us-diocese-of-lincoln,Diocese of Lincoln,134,https://en.wikipedia.org/wiki/Catholic_Diocese_of_Lincoln,124,0,6,130,92.5
+church:rcc-us-diocese-of-norwich,Diocese of Norwich,76,"https://en.wikipedia.org/wiki/Diocese_of_Norwich,_Connecticut",71,0,3,74,93.4
+church:rcc-us-archdiocese-of-san-antonio,Archdiocese of San Antonio,170,https://en.wikipedia.org/wiki/Archdiocese_of_San_Antonio,159,5,17,181,93.5
+church:rcc-us-eparchy-of-holy-protection-of-mary-of-phoenix,Holy Protection of Mary Byzantine Catholic Eparchy of Phoenix,19,https://en.wikipedia.org/wiki/Holy_Protection_of_Mary_Byzantine_Catholic_Eparchy_of_Phoenix,18,1,0,19,94.7
+church:rcc-us-diocese-of-owensboro,Diocese of Owensboro,78,https://en.wikipedia.org/wiki/Diocese_of_Owensboro,75,0,3,78,96.2
+church:rcc-us-diocese-of-columbus,Diocese of Columbus,81,https://en.wikipedia.org/wiki/Diocese_of_Columbus,78,0,6,84,96.3
+church:rcc-us-diocese-of-metuchen,Diocese of Metuchen,90,https://en.wikipedia.org/wiki/Diocese_of_Metuchen,87,0,4,91,96.7
+church:rcc-us-archdiocese-of-anchorage-juneau,Archdiocese of Anchorage-Juneau,32,https://en.wikipedia.org/wiki/Archdiocese_of_Anchorage–Juneau,31,0,5,36,96.9
+church:rcc-us-diocese-of-little-rock,Diocese of Little Rock,132,https://en.wikipedia.org/wiki/Diocese_of_Little_Rock,128,0,5,133,97.0
+church:rcc-us-diocese-of-stockton,Diocese of Stockton,35,https://en.wikipedia.org/wiki/Diocese_of_Stockton,34,0,2,36,97.1
+church:rcc-us-diocese-of-burlington,Diocese of Burlington,74,https://en.wikipedia.org/wiki/Diocese_of_Burlington,72,0,4,76,97.3
+church:rcc-us-archdiocese-of-seattle,Archdiocese of Seattle,136,https://en.wikipedia.org/wiki/Archdiocese_of_Seattle,133,1,9,143,97.8
+church:rcc-us-diocese-of-lubbock,Diocese of Lubbock,61,https://en.wikipedia.org/wiki/Diocese_of_Lubbock,60,0,2,62,98.4
+church:rcc-us-diocese-of-grand-island,Diocese of Grand Island,67,https://en.wikipedia.org/wiki/Diocese_of_Grand_Island,66,0,2,68,98.5
+church:rcc-us-archdiocese-of-cincinnati,Archdiocese of Cincinnati,214,https://en.wikipedia.org/wiki/Archdiocese_of_Cincinnati,211,0,16,227,98.6
+church:rcc-us-diocese-of-superior,Diocese of Superior,105,https://en.wikipedia.org/wiki/Diocese_of_Superior,104,1,1,106,99.0
+church:rcc-us-diocese-of-buffalo,Diocese of Buffalo,161,https://en.wikipedia.org/wiki/Diocese_of_Buffalo,161,1,14,176,100.0
+church:rcc-us-diocese-of-la-crosse,Diocese of La Crosse,160,https://en.wikipedia.org/wiki/Diocese_of_La_Crosse,161,0,8,169,100.6
+church:rcc-us-diocese-of-austin,Diocese of Austin,123,https://en.wikipedia.org/wiki/Diocese_of_Austin,125,0,7,132,101.6
+church:rcc-us-diocese-of-syracuse,Diocese of Syracuse,116,https://en.wikipedia.org/wiki/Diocese_of_Syracuse,118,0,5,123,101.7
+church:rcc-us-diocese-of-belleville,Diocese of Belleville,101,https://en.wikipedia.org/wiki/Diocese_of_Belleville,103,0,5,108,102.0
+church:rcc-us-diocese-of-altoona-johnstown,Diocese of Altoona-Johnstown,88,https://en.wikipedia.org/wiki/Diocese_of_Altoona–Johnstown,90,0,4,94,102.3
+church:rcc-us-diocese-of-lafayette-in-louisiana,Diocese of Lafayette in Louisiana,121,https://en.wikipedia.org/wiki/Diocese_of_Lafayette_in_Louisiana,124,22,3,149,102.5
+church:rcc-us-archdiocese-of-louisville,Archdiocese of Louisville,110,https://en.wikipedia.org/wiki/Archdiocese_of_Louisville,113,0,5,118,102.7
+church:rcc-us-archdiocese-of-baltimore,Archdiocese of Baltimore,137,https://en.wikipedia.org/wiki/Archdiocese_of_Baltimore,144,2,20,166,105.1
+church:rcc-us-archdiocese-of-new-orleans,Archdiocese of New Orleans,112,https://en.wikipedia.org/wiki/Archdiocese_of_New_Orleans,119,4,6,129,106.2
+church:rcc-us-diocese-of-salt-lake-city,Diocese of Salt Lake City,48,https://en.wikipedia.org/wiki/Diocese_of_Salt_Lake_City,51,12,7,70,106.2
+church:rcc-us-diocese-of-phoenix,Diocese of Phoenix,94,https://en.wikipedia.org/wiki/Diocese_of_Phoenix,100,9,17,126,106.4
+church:rcc-us-diocese-of-toledo,Diocese of Toledo,121,"https://en.wikipedia.org/wiki/Diocese_of_Toledo,_Ohio",129,0,4,133,106.6
+church:rcc-us-diocese-of-youngstown,Diocese of Youngstown,86,https://en.wikipedia.org/wiki/Diocese_of_Youngstown,92,0,3,95,107.0
+church:rcc-us-diocese-of-covington,Diocese of Covington,47,https://en.wikipedia.org/wiki/Diocese_of_Covington,51,2,5,58,108.5
+church:rcc-us-archdiocese-of-atlanta,Archdiocese of Atlanta,102,https://en.wikipedia.org/wiki/Archdiocese_of_Atlanta,111,4,4,119,108.8
+church:rcc-us-diocese-of-biloxi,Diocese of Biloxi,43,https://en.wikipedia.org/wiki/Diocese_of_Biloxi,47,5,2,54,109.3
+church:rcc-us-diocese-of-arlington,Diocese of Arlington,70,https://en.wikipedia.org/wiki/Diocese_of_Arlington,77,0,7,84,110.0
+church:rcc-us-archdiocese-of-portland,Archdiocese of Portland in Oregon,124,https://en.wikipedia.org/wiki/Archdiocese_of_Portland_in_Oregon,139,2,13,154,112.1
+church:rcc-us-diocese-of-pittsburgh,Diocese of Pittsburgh,107,https://en.wikipedia.org/wiki/Roman_Catholic_Diocese_of_Pittsburgh,123,0,7,130,115.0
+church:rcc-us-diocese-of-beaumont,Diocese of Beaumont,44,https://en.wikipedia.org/wiki/Diocese_of_Beaumont,51,0,2,53,115.9
+church:rcc-us-diocese-of-dallas,Diocese of Dallas,69,https://en.wikipedia.org/wiki/Roman_Catholic_Diocese_of_Dallas,80,0,3,83,115.9
+church:rcc-us-diocese-of-lake-charles,Diocese of Lake Charles,37,https://en.wikipedia.org/wiki/Diocese_of_Lake_Charles,43,1,2,46,116.2
+church:rcc-us-archdiocese-of-dubuque,Archdiocese of Dubuque,166,https://en.wikipedia.org/wiki/Archdiocese_of_Dubuque,196,0,5,201,118.1
+church:rcc-us-diocese-of-orlando,Diocese of Orlando,81,https://en.wikipedia.org/wiki/Diocese_of_Orlando,97,3,3,103,119.8
+church:rcc-us-diocese-of-baton-rouge,Diocese of Baton Rouge,64,https://en.wikipedia.org/wiki/Diocese_of_Baton_Rouge,77,0,7,84,120.3
+church:rcc-us-diocese-of-saint-augustine,Diocese of St. Augustine,54,https://en.wikipedia.org/wiki/Diocese_of_St._Augustine,65,2,6,73,120.4
+church:rcc-us-diocese-of-brownsville,Diocese of Brownsville,72,https://en.wikipedia.org/wiki/Diocese_of_Brownsville,87,2,0,89,120.8
+church:rcc-us-diocese-of-jackson,Diocese of Jackson,74,https://en.wikipedia.org/wiki/Diocese_of_Jackson,90,2,0,92,121.6
+church:rcc-us-diocese-of-sioux-city,Diocese of Sioux City,73,https://en.wikipedia.org/wiki/Diocese_of_Sioux_City,91,0,2,93,124.7
+church:rcc-us-diocese-of-boise,Diocese of Boise,52,https://en.wikipedia.org/wiki/Diocese_of_Boise,65,1,2,68,125.0
+church:rcc-us-archdiocese-of-new-york,Archdiocese of New York,288,https://en.wikipedia.org/wiki/Archdiocese_of_New_York,360,2,35,397,125.0
+church:rcc-us-diocese-of-san-diego,Diocese of San Diego,98,https://en.wikipedia.org/wiki/Roman_Catholic_Diocese_of_San_Diego,124,8,13,145,126.5
+church:rcc-us-diocese-of-helena,Diocese of Helena,57,https://en.wikipedia.org/wiki/Diocese_of_Helena,75,14,2,91,131.6
+church:rcc-us-diocese-of-wheeling-charleston,Diocese of Wheeling-Charleston,91,https://en.wikipedia.org/wiki/Diocese_of_Wheeling–Charleston,122,1,5,128,134.1
+church:rcc-us-diocese-of-albany,Diocese of Albany,129,https://en.wikipedia.org/wiki/Roman_Catholic_Diocese_of_Albany,180,2,17,199,139.5
+church:rcc-us-diocese-of-amarillo,Diocese of Amarillo,38,https://en.wikipedia.org/wiki/Diocese_of_Amarillo,53,0,2,55,139.5
+church:rcc-us-diocese-of-las-cruces,Diocese of Las Cruces,45,https://en.wikipedia.org/wiki/Diocese_of_Las_Cruces,64,8,8,80,142.2
+church:rcc-us-diocese-of-laredo,Diocese of Laredo,32,https://en.wikipedia.org/wiki/Diocese_of_Laredo,46,1,1,48,143.8
+church:rcc-us-diocese-of-santa-rosa,Diocese of Santa Rosa,40,https://en.wikipedia.org/wiki/Diocese_of_Santa_Rosa_in_California,58,6,5,69,145.0
+church:rcc-us-diocese-of-allentown,Diocese of Allentown,78,https://en.wikipedia.org/wiki/Diocese_of_Allentown,118,1,5,124,151.3
+church:rcc-us-diocese-of-baker,Diocese of Baker,31,https://en.wikipedia.org/wiki/Diocese_of_Baker,50,1,1,52,161.3
+church:rcc-us-diocese-of-shreveport,Diocese of Shreveport,25,https://en.wikipedia.org/wiki/Diocese_of_Shreveport,41,0,0,41,164.0
+church:rcc-us-archdiocese-of-chicago,Archdiocese of Chicago,216,https://en.wikipedia.org/wiki/Archdiocese_of_Chicago,366,4,18,388,169.4
+church:rcc-us-archdiocese-of-santa-fe,Archdiocese of Santa Fe,93,https://en.wikipedia.org/wiki/Archdiocese_of_Santa_Fe,196,16,32,244,210.8
+church:rcc-us-diocese-of-portland,Diocese of Portland in Maine,48,https://en.wikipedia.org/wiki/Diocese_of_Portland,127,0,3,130,264.6
+church:rcc-us-diocese-of-birmingham,Diocese of Birmingham,,,78,0,5,83,
+church:rcc-us-armenian-eparchy-of-our-lady-of-nareg-in-glendale,Armenian Catholic Eparchy of Our Lady of Nareg in the USA & Canada,,,5,0,0,5,
+church:rcc-us-chaldean-eparchy-of-saint-peter-apostle-of-san-diego,Chaldean Catholic Eparchy of St. Peter the Apostle,,,2,0,0,2,
+church:rcc-us-archdiocese-of-san-francisco,Archdiocese of San Francisco,,,85,3,10,98,
+church:rcc-us-diocese-of-monterey,Diocese of Monterey,,,43,7,7,57,
+church:rcc-us-diocese-of-orange,Diocese of Orange,,,46,1,5,52,
+church:rcc-us-diocese-of-sacramento,Diocese of Sacramento,,,142,0,10,152,
+church:rcc-us-diocese-of-san-jose,Diocese of San Jose,,,61,1,9,71,
+church:rcc-us-archdiocese-of-denver,Archdiocese of Denver,,,135,11,14,160,
+church:rcc-us-diocese-of-colorado-springs,Diocese of Colorado Springs,,,40,1,1,42,
+church:rcc-us-diocese-of-pueblo,Diocese of Pueblo,,,65,13,5,83,
+church:rcc-us-archdiocese-of-hartford,Archdiocese of Hartford,,,132,0,11,143,
+church:rcc-us-diocese-of-palm-beach,Diocese of Palm Beach,,,36,1,1,38,
+church:rcc-us-diocese-of-saint-petersburg,Diocese of St. Petersburg,,,72,0,0,72,
+church:rcc-us-diocese-of-savannah,Diocese of Savannah,,,51,0,1,52,
+church:rcc-us-eparchy-of-saint-nicholas-in-chicago,St. Nicholas of Chicago for Ukrainians,,,17,1,1,19,
+church:rcc-us-syro-malabar-eparchy-of-saint-thomas-apostle-of-chicago,St. Thomas Syro Malabar Diocese of Chicago,,,15,1,0,16,
+church:rcc-us-diocese-of-dodge-city,Diocese of Dodge City,,,13,0,0,13,
+church:rcc-us-diocese-of-lexington,Diocese of Lexington,,,57,1,1,59,
+church:rcc-us-diocese-of-alexandria,Diocese of Alexandria,,,55,0,0,55,
+church:rcc-us-diocese-of-springfield-in-massachusetts,"Diocese of Springfield, Massachusetts",,,54,0,4,58,
+church:rcc-us-diocese-of-worcester,Diocese of Worcester,,,63,0,7,70,
+church:rcc-us-chaldean-eparchy-of-saint-thomas-apostle-of-detroit,Chaldean Eparchy of Saint Thomas the Apostle,,,9,0,1,10,
+church:rcc-us-syrian-eparchy-of-our-lady-of-deliverance-of-newark,Syriac Catholic Diocese of Our Lady of Deliverance in the United States,,,7,0,0,7,
+church:rcc-us-maronite-eparchy-of-our-lady-of-lebanon-of-los-angeles,Maronite Eparchy of Our Lady of Lebanon,,,3,1,0,4,
+church:rcc-us-diocese-of-great-falls-billings,Diocese of Great Falls-Billings,,,102,2,0,104,
+church:rcc-us-archdiocese-of-las-vegas,Archdiocese of Las Vegas,,,33,3,2,38,
+church:rcc-us-diocese-of-reno,Diocese of Reno,,,13,0,0,13,
+church:rcc-us-diocese-of-manchester,Diocese of Manchester,,,99,2,3,104,
+church:rcc-us-archdiocese-of-newark,Archdiocese of Newark,,,156,0,19,175,
+church:rcc-us-diocese-of-paterson,Diocese of Paterson,,,77,0,12,89,
+church:rcc-us-syro-malankara-eparchy-of-saint-mary-queen-of-peace-in-usa-and-canada,Syro-Malankara Catholic Eparchy in the USA,,,0,0,0,0,
+church:rcc-us-eparchy-of-parma,Eparchy of Parma,,,36,1,0,37,
+church:rcc-us-romanian-eparchy-of-saint-george-s-in-canton,Eparchy of St. George in Canton for the Romanians,,,1,0,0,1,
+church:rcc-us-eparchy-of-saint-josaphat-in-parma,"Ukrainian Catholic Eparchy of St. Josaphat-Parma, OH",,,15,0,0,15,
+church:rcc-us-archdiocese-of-oklahoma-city,Archdiocese of Oklahoma City,,,85,0,5,90,
+church:rcc-us-diocese-of-tulsa,Diocese of Tulsa,,,46,0,0,46,
+church:rcc-us-diocese-of-providence,Diocese of Providence,,,113,1,5,119,
+church:rcc-us-diocese-of-charleston,Diocese of Charleston,,,89,1,4,94,
+church:rcc-us-diocese-of-knoxville,Diocese of Knoxville,,,53,1,2,56,
+church:rcc-us-diocese-of-memphis,Diocese of Memphis,,,35,0,2,37,
+church:rcc-us-diocese-of-corpus-christi,Diocese of Corpus Christi,,,31,0,1,32,
+church:rcc-us-diocese-of-el-paso,Diocese of El Paso,,,59,3,1,63,
+church:rcc-us-diocese-of-san-angelo,Diocese of San Angelo,,,32,0,2,34,
+church:rcc-us-personal-ordinariate-of-chair-of-saint-peter,Diocese of The Personal Ordinariate of the Chair of St. Peter,,,0,0,0,0,
+church:rcc-us-diocese-of-tyler,Diocese of Tyler,,,33,1,0,34,
+church:rcc-us-diocese-of-victoria,Diocese of Victoria,,,31,1,0,32,
+church:rcc-us-diocese-of-saint-thomas-in-u-s-virgin-islands,"Diocese of St. Thomas, VI",,,4,0,1,5,
+church:rcc-us-diocese-of-spokane,Diocese of Spokane,,,49,1,3,53,
+church:rcc-us-archdiocese-for-military-services-usa,Archdiocese of the Military Services,,,0,0,0,0,
+church:rcc-us-diocese-of-cheyenne,Diocese of Cheyenne,,,32,28,3,63,
+(none),,,,189,0,54,243,

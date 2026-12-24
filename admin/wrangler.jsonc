@@ -1,0 +1,12 @@
+{
+  "name": "dex-admin",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-18",
+  "account_id": "70fb78652c6b23388e9701fdc675342d",
+  "workers_dev": true,
+  // Secrets (set in the dashboard or API, never committed):
+  //   ADMIN_PASSWORD, SESSION_SECRET, DATABASE_URL
+  "vars": {
+    "APP_NAME": "Dex admin"
+  }
+}

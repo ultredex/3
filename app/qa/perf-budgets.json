@@ -1,0 +1,21 @@
+{
+ "about": "udx.027 perf budgets (see PERF.md). target = G's budget, or tighter where the baseline already beats it. limit = the regression line: a build FAILS when a median is worse than limit. Where the baseline already meets the target, limit = target. Where it does not (a known gap), limit = baseline + headroom, so the build still fails on any regression; lower limit as gap builds land, never raise it without a PERF.md entry. Baseline: udx.026 on 8898, 2026-10-29, logs/udx027/perf-baseline-udx026.json.",
+ "metrics": {
+  "boot_gzip_kb":            {"step": "boot",    "dir": "max", "unit": "KB", "baseline": 452.4,   "target": 400,  "limit": 266, "note": "tightened 457 -> 320 in udx.034 (lazy Dex index: 291.1 KB measured, ≈10% headroom); tightened 320 -> 266 in udx.035 (slim manifest: 241.5 KB measured, ≈10% headroom)"},
+  "boot_wire_kb":            {"step": "cold",    "dir": "max", "unit": "KB", "baseline": 4002.3,  "target": 400,  "limit": 213, "note": "tightened 4045 -> 400 in udx.033 (precompressed static: 362.9 KB measured); tightened 400 -> 260 in udx.034 (232.8 KB measured, ≈10% headroom); tightened 260 -> 213 in udx.035 (193.5 KB measured, ≈10% headroom)"},
+  "home_county_tiles_kb":    {"step": "cold",    "dir": "max", "unit": "KB", "baseline": 421.9,   "target": 0,    "limit": 430},
+  "fcp_ms":                  {"step": "cold",    "dir": "max", "unit": "ms", "baseline": 1504,    "target": 1500, "limit": 1650},
+  "interactive_ms":          {"step": "cold",    "dir": "max", "unit": "ms", "baseline": 24470.5, "target": 2500, "limit": 4500, "note": "tightened 25500 -> 5800 in udx.033 (5226 ms measured, ≈10% headroom); tightened 5800 -> 4800 in udx.034 (4322 ms measured, ≈10% headroom); tightened 4800 -> 4500 in udx.035 (4102 ms measured, ≈10% headroom)"},
+  "lh_score":                {"step": "lh",      "dir": "min", "unit": "",   "baseline": 96,      "target": 94,   "limit": 94},
+  "search_keystroke_ms":     {"step": "search",  "dir": "max", "unit": "ms", "baseline": 111.9,   "target": 100,  "limit": 60, "note": "tightened 125 -> 60 in udx.040 (incremental Dex search: 52.9 and 48.0 ms measured in two runs, ≈10% headroom over the worse)"},
+  "search_keystroke_p95_ms": {"step": "search",  "dir": "max", "unit": "ms", "baseline": 148.1,   "target": 100,  "limit": 115, "note": "tightened 180 -> 115 in udx.040 (102.7 and 90.8 ms measured in two runs, ≈10% headroom over the worse)"},
+  "geo_keystroke_ms":        {"step": "search",  "dir": "max", "unit": "ms", "baseline": 45.1,    "target": 60,   "limit": 60},
+  "profile_warm_ms":         {"step": "profile", "dir": "max", "unit": "ms", "baseline": 126.5,   "target": 160,  "limit": 160},
+  "profile_warm_max_ms":     {"step": "profile", "dir": "max", "unit": "ms", "baseline": 222.1,   "target": 300,  "limit": 300},
+  "panzoom_frame_p95_ms":    {"step": "panzoom", "dir": "max", "unit": "ms", "baseline": 16.8,    "target": 17.5, "limit": 17.5},
+  "panzoom_fps":             {"step": "panzoom", "dir": "min", "unit": "fps","baseline": 54.4,    "target": 58,   "limit": 56, "note": "tightened 51 -> 56 in udx.039 (1x tile canvases: 59.1 and 58.6 fps measured, ≈5% headroom)"},
+  "panzoom_longtask_max_ms": {"step": "panzoom", "dir": "max", "unit": "ms", "baseline": 103,     "target": 50,   "limit": 60, "note": "tightened 130 -> 60 in udx.039 (median 0 ms in both runs; single runs up to 56 ms)"},
+  "panzoom_longtasks":       {"step": "panzoom", "dir": "max", "unit": "",   "baseline": 8,       "target": 0,    "limit": 2, "note": "tightened 11 -> 2 in udx.039 (median 0 in both runs; single runs up to 1)"},
+  "load_page_errors":        {"step": "cold",    "dir": "max", "unit": "",   "baseline": 0,       "target": 0,    "limit": 0}
+ }
+}

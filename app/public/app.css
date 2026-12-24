@@ -1,0 +1,1348 @@
+/* udx.001: look follows Ultrevote v3 (assets-v3027 index.html: .v2bar, .rbtn, .chip, .crumb, .sheet). */
+* { box-sizing: border-box; }
+:root { --gap: 8px; --btn: 48px; --bar: 48px; --fs: 16px;
+        --sat: env(safe-area-inset-top, 0px); --sab: env(safe-area-inset-bottom, 0px); --sal: env(safe-area-inset-left, 0px); --sar: env(safe-area-inset-right, 0px);
+        --top: calc(var(--sat) + var(--gap) * 3 + var(--bar) * 3); --nav: var(--bar);
+        --bot: calc(var(--sab) + var(--nav) + var(--gap) + var(--bar));
+        /* udx.003: phone map strip (between the top bars and the sheet) is ~47% of the viewport height */
+        --mapH: 47vh; --sheet: max(200px, calc(100vh - var(--top) - var(--bot) - var(--mapH) + var(--gap))); }
+html, body { height: 100%; overflow: hidden; margin: 0; }
+body { font: 16px/1.4 "Segoe UI", system-ui, sans-serif; color: #1c1917; background: #ddd; -webkit-text-size-adjust: 100%; }
+#map { position: fixed; inset: 0; background: #ddd; }
+button { font: inherit; color: inherit; }
+[hidden] { display: none !important; }
+
+.v2bar { position: fixed; left: 0; right: 0; z-index: 1000; display: flex; align-items: center; gap: var(--gap);
+         padding: 0 calc(var(--gap) + var(--sar)) 0 calc(var(--gap) + var(--sal)); min-height: var(--bar);
+         background: rgba(255,255,255,.92); -webkit-backdrop-filter: blur(14px) saturate(1.4); backdrop-filter: blur(14px) saturate(1.4);
+         border-top: 1px solid rgba(0,0,0,.08); border-bottom: 1px solid rgba(0,0,0,.08); font-size: var(--fs); }
+#barSearch { top: var(--sat); z-index: 1012; }
+#barGeo { top: calc(var(--sat) + var(--gap) + var(--bar)); z-index: 1011; }
+#barTopic { top: calc(var(--sat) + var(--gap) * 2 + var(--bar) * 2); z-index: 1010; }
+#barBottom { bottom: calc(var(--sab) + var(--nav)); z-index: 1005; padding-bottom: 4px; min-height: var(--bar); box-sizing: border-box; }
+.grow { flex: 1 1 auto; min-width: 0; }
+.fieldwrap { position: relative; display: flex; align-items: center; }
+.v2bar input[type=search] { width: 100%; font: inherit; border: 0; background: transparent; outline: none; padding: 10px 0; color: #111; min-height: 44px; }
+.v2bar input[type=search]::-webkit-search-cancel-button { display: none; }
+.x { flex: 0 0 auto; width: 36px; height: 36px; border-radius: 50%; border: 2px solid #111; background: #fff; color: #111; font-size: 20px; line-height: 1; padding: 0; cursor: pointer; }
+.chip { font: inherit; min-height: 44px; min-width: 72px; border-radius: 22px; border: 2px solid #111; background: #fff; color: #111; padding: 0 14px; cursor: pointer; white-space: nowrap; }
+.chip.on { background: #111; color: #fff; }
+.chip:disabled { opacity: .45; cursor: default; }
+.seg { display: flex; gap: 6px; }
+.menuwrap { position: relative; display: flex; align-items: center; gap: 6px; }
+.crumbs { display: flex; gap: 2px; align-items: center; white-space: nowrap; overflow-x: auto; scrollbar-width: none; flex: 0 0 auto; max-width: 66%; }
+.crumbs::-webkit-scrollbar { display: none; }
+.crumb { font: inherit; background: transparent; color: #111; border: 0; padding: 10px 4px; min-height: 44px; cursor: pointer; }
+.crumb.cur { font-weight: 600; } .sep { color: #888; }
+.topiccur { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #333; }
+.topiccur.muted { color: #888; font-size: .9em; }
+.bottomlbl { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #111; }
+.build { font-size: 12px; color: #666; }
+
+/* Menus float over everything and never resize the list. */
+.menu { position: absolute; top: calc(100% + 6px); z-index: 1100; background: #fff; border-radius: 14px; box-shadow: 0 8px 28px rgba(0,0,0,.28);
+        max-height: min(60vh, 520px); overflow: auto; min-width: 260px; padding: 6px 0; }
+#dexMenu { right: 0; }
+#topicMenu { left: 0; width: min(92vw, 420px); }
+/* udx.011 (UDX-002): the geo menu is at least as wide as its field, at least 300 px, never wider than the screen;
+   placeMenu() (main.ts) shifts any menu back inside the viewport. */
+#geoMenu { left: 0; right: auto; min-width: 0; width: min(max(100%, 300px), calc(100vw - 16px)); }
+#dexMenu, #topicMenu { max-width: calc(100vw - 16px); }
+.menu .mi { display: flex; justify-content: space-between; gap: 12px; width: 100%; text-align: left; border: 0; background: transparent; padding: 10px 16px; min-height: 44px; cursor: pointer; align-items: center; }
+.menu .mi:hover, .menu .mi.act { background: #f0f0f0; }
+.menu .mi.on { font-weight: 700; }
+.menu .mi:disabled { opacity: .45; cursor: default; }
+.menu .mi:disabled:hover { background: transparent; }
+.menu .mi .n { color: #777; font-variant-numeric: tabular-nums; }
+.menu .mh { padding: 10px 16px 4px; font-size: .78em; text-transform: uppercase; letter-spacing: .06em; color: #777; }
+.menu .lvl2 { padding-left: 32px; }
+.menu .empty { padding: 12px 16px; color: #777; }
+
+.rail { position: fixed; right: calc(var(--gap) + var(--sar)); top: calc(var(--top) + var(--gap)); z-index: 1001; display: flex; flex-direction: column; gap: var(--gap); }
+.rbtn { flex: 0 0 var(--btn); width: var(--btn); height: var(--btn); border-radius: 50%; padding: 0; border: 3px solid #fff; background: #000; color: #fff;
+        display: inline-flex; align-items: center; justify-content: center; box-shadow: 0 2px 6px rgba(0,0,0,.35); cursor: pointer; }
+.rbtn svg { width: 55%; height: 55%; stroke: #fff; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.rbtn.on { background: #1d4ed8; }
+
+/* List/profile panel. dex109: one full-screen sheet on every width (the d096 block in the ins094 section sets its box). */
+.panel { position: fixed; z-index: 1003; left: 0; right: 0; bottom: var(--bot); height: var(--sheet); background: #fff; overflow: auto; -webkit-overflow-scrolling: touch;
+         box-shadow: 0 -4px 18px rgba(0,0,0,.2); border-radius: 14px 14px 0 0; }
+.panel.closed { display: none; }
+.listhead { position: sticky; top: 0; z-index: 2; background: #fff; padding: 10px 14px; border-bottom: 1px solid #eee; font-size: .9em; color: #444; }
+#list { list-style: none; margin: 0; padding: 0; }
+#list li { display: flex; gap: 12px; align-items: center; min-height: 60px; padding: 8px 14px; border-top: 1px solid #f0f0f0; cursor: pointer; }
+/* udx.064f: rows off screen skip style/layout/paint on each keystroke render (every row is 60 px, so the scroll height is unchanged) */
+#list li { content-visibility: auto; contain-intrinsic-size: auto 43px; } /* content box: 60 - 16 padding - 1 border */
+#list li:hover { background: #f7f7f7; }
+#list .meta { min-width: 0; flex: 1 1 auto; }
+#list .nm { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#list .sub { color: #666; font-size: .85em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.listmore { padding: 12px 14px; color: #777; font-size: .85em; }
+.th { flex: 0 0 auto; width: 40px; height: 40px; border-radius: 50%; overflow: hidden; background: #e7e5e4; color: #57534e; display: inline-flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; }
+.th img { width: 100%; height: 100%; object-fit: cover; }
+.th.org img { object-fit: contain; background: #fff; }
+.pty { font-weight: 700; }
+.pty.D { color: #08306B; } .pty.R { color: #8B0000; } .pty.I { color: #111; } .pty.L { color: #7A4F01; } .pty.G { color: #14532D; }
+
+/* Profile */
+#profile { padding: 0 0 20px; }
+.backrow { position: sticky; top: 0; z-index: 2; background: #fff; display: flex; align-items: center; padding: 8px 10px; border-bottom: 1px solid #eee; }
+.backrow .chip { min-height: 44px; }
+.phead { display: flex; gap: 14px; align-items: center; padding: 14px; }
+.phead .th { width: 84px; height: 100px; border-radius: 10px; font-size: 26px; }
+.phead .th.org { width: 84px; height: 84px; }
+.phead h1 { font-size: 1.25em; margin: 0 0 2px; line-height: 1.2; }
+.phead .kind { color: #57534e; font-size: .9em; }
+.phead a { word-break: break-all; }
+.psec { padding: 6px 14px; }
+.psec h2 { font-size: .78em; text-transform: uppercase; letter-spacing: .06em; color: #777; margin: 12px 0 6px; }
+.kv { display: grid; grid-template-columns: max-content 1fr; gap: 4px 12px; font-size: .92em; }
+.kv dt { color: #777; } .kv dd { margin: 0; word-break: break-word; }
+.rows { list-style: none; margin: 0; padding: 0; }
+.rows li { padding: 8px 10px; border-top: 1px solid #f0f0f0; display: flex; justify-content: space-between; gap: 10px; align-items: center; }
+.rows li.click { cursor: pointer; } .rows li.click:hover { background: #f7f7f7; }
+.rows li.act { background: #eef2ff; font-weight: 600; }
+.rows .r { color: #777; font-size: .85em; white-space: nowrap; }
+a.lnk { color: #1d4ed8; cursor: pointer; text-decoration: underline; }
+.muted { color: #888; }
+.credit { font-size: .78em; color: #777; }
+.approx { color: #7A4F01; }
+
+.leaflet-control-zoom { display: none; }
+.leaflet-bottom { bottom: calc(var(--bot) + var(--sheet)); }
+.leaflet-top { top: var(--top); }
+@media (min-width: 900px) { .leaflet-bottom { bottom: var(--bot); } }
+.leaflet-container { font: 13px/1.4 "Segoe UI", system-ui, sans-serif; background: #ddd; }
+.panel.closed ~ .leaflet-bottom { bottom: var(--bot); }
+
+/* udx.012 (UDX-003): a long Dex type (or topic) label never squeezes the search field or pushes buttons off-screen.
+   The search field keeps >= 140 px (input >= 104 px next to its x); the chip shrinks to >= 72 px and ellipsizes. */
+#barSearch > .fieldwrap { min-width: 140px; }
+#barSearch > .menuwrap, #barTopic > .menuwrap { flex: 0 1 auto; min-width: 0; }
+#dexBtn, #topicBtn { display: inline-flex; align-items: center; flex: 0 1 auto; min-width: 72px; max-width: min(320px, 60vw); overflow: hidden; }
+.chip .lbl { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; flex: 0 1 auto; }
+.chip .car { flex: 0 0 auto; white-space: pre; }
+
+/* udx.014 (UDX-008): the search field (and the topic note) take only the space the chip leaves (flex-basis 0), so a short
+   label ("County", "Candidates") shows in full whenever the field can stay >= 140 px; only then does the chip shrink and
+   ellipsize. The input itself can shrink to 104 px beside its x (it no longer holds its intrinsic ~20-character width). */
+#barSearch > .fieldwrap { flex: 1 1 0; }
+#barSearch > .fieldwrap > input { flex: 1 1 0; width: 0; min-width: 104px; }
+#barTopic > .topiccur { flex: 1 1 0; }
+/* The caret sits 3 px after the label (no text space), and on phones the type/topic chips use 8/7 px side padding (was 14) so
+   "Candidates" fits beside a 140 px search field at 320. */
+.chip .car { margin-left: 3px; }
+@media (max-width: 420px) { #dexBtn, #topicBtn { padding: 0 7px 0 8px; } }
+
+/* udx.017 (UDX-010): on phones the geo crumbs no longer scroll sideways under a squeezed field. The crumb row shrinks
+   first; only the current crumb gives up width and ellipsizes (full name in title). The Geo field keeps >= 104 px. */
+.crumbs { flex: 0 1 auto; min-width: 0; overflow: hidden; }
+.crumbs > .crumb, .crumbs > .sep { flex: 0 0 auto; }
+.crumbs > .crumb.cur { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+/* dex082: gq moved to #barBottom (v3) */
+/* udx.051: postal pick chip (own clear) and the postal credit line in the Geo menu */
+.pcpick { display: inline-flex; align-items: center; gap: 2px; min-width: 0; max-width: 40%; flex: 0 1 auto; padding-left: 10px; border-radius: 999px; background: #fee2e2; color: #111; font-size: 14px; white-space: nowrap; }
+.pcpick[hidden] { display: none; }
+.pcpick .lbl { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.pcpick .lbl.lnk { cursor: pointer; text-decoration: underline; text-decoration-color: #b91c1c66; }
+.pcred { padding: 6px 12px 8px; font-size: 12px; line-height: 1.35; color: #78716c; }
+.pcred a { color: inherit; }
+/* udx.055: list <-> map sync */
+#list li.hl { background: #eff6ff; box-shadow: inset 3px 0 #1d4ed8; }
+.udx-pts { z-index: 450; }
+
+/* udx.064: map filter menu (v3 PR #664 FM1 pattern). The selected filter sits darkened in the right slot (#bLyr);
+   the others open in a row to its left. Unselected / off = light button, selected = black with a white ring. */
+.fmwrap { position: relative; width: var(--btn); height: var(--btn); }
+.xrow { position: absolute; right: calc(100% + var(--gap)); top: 0; display: flex; flex-direction: row-reverse; gap: var(--gap); }
+.xrow[hidden], .xrow .lbtn[hidden] { display: none; }
+.xrow .lbtn, #bLyr:not(.on) { background: rgba(255,255,255,.94); border-color: #111; box-shadow: 0 1px 4px rgba(0,0,0,.28); }
+.xrow .lbtn svg, #bLyr:not(.on) svg { stroke: #111; }
+#bLyr.on { background: #000; border-color: #fff; }
+#bLyr.on svg { stroke: #fff; }
+.th img[data-src] { visibility: hidden; } /* dex074: list thumbnail not loaded yet (grey placeholder circle shows) */
+
+/* dex078: v3 rbtn parity (assets-v3027) */
+.rail .rbtn, .xrow .lbtn { background: #fff; border-color: #fff; box-shadow: 0 1px 4px rgba(0,0,0,.28), 0 0 0 1px rgba(0,0,0,.12); }
+.rail .rbtn svg, .xrow .lbtn svg { stroke: #000; }
+.rail .rbtn.on, .xrow .lbtn.on, #bLyr.on { background: #000 !important; border-color: #fff; }
+.rail .rbtn.on svg, .xrow .lbtn.on svg, #bLyr.on svg { stroke: #fff; }
+.chip { min-height: 44px; }
+
+/* dex080: v3 chip min-height 44 at base (assets-v3027) + Topic hierarchy styles */
+.menu .mh.top { font-weight: 700; color: #111; padding-top: 10px; }
+.menu .mi.child { padding-left: 28px; }
+.menu .mi.child .lbl { color: #1c1917; }
+
+/* dex081: v3 #bSearch round button + srchfs (assets-v3027); Dex chip kept (Ultredex-only) */
+.vtitle { font: inherit; font-weight: 700; color: #111; padding: 10px 0; min-height: 44px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#bSearch { flex: 0 0 var(--btn); }
+body:not(.srchfs) #qWrap { display: none !important; }
+body.srchfs #vtitle { display: none !important; }
+body.srchfs #barGeo, body.srchfs #barTopic, body.srchfs #rail, body.srchfs #rail2, body.srchfs #barBottom, body.srchfs #navTabs { display: none !important; }
+body.srchfs #map { visibility: hidden; }
+/* dex086: #list / #listMore live in #panel. dex085 set display:none on #panel, so a query
+   (Harvard, California) left only the gray map and no loading or empty line. */
+body.srchfs #panel { display: block !important; position: fixed; left: 0; right: 0; width: auto !important;
+  top: calc(var(--sat) + var(--bar) + var(--gap)); bottom: 0; height: auto !important; max-height: none !important;
+  z-index: 940; background: #fff; border-radius: 0; box-shadow: none; }
+body.srchfs #bSearch { background: #000 !important; border-color: #fff; }
+body.srchfs #barSearch #bSearch svg { stroke: #fff; }
+#barSearch #bSearch svg { stroke: #000; }
+#barSearch #bSearch { background: #fff; border-color: #fff; box-shadow: 0 1px 4px rgba(0,0,0,.28), 0 0 0 1px rgba(0,0,0,.12); }
+
+/* dex082: v3 bottom geo+globe; geoMenu opens upward */
+#barBottom > .fieldwrap { flex: 1 1 0; min-width: 104px; position: relative; }
+#barBottom > .fieldwrap > input { flex: 1 1 0; width: 0; min-width: 0; }
+#barBottom #geoMenu { top: auto; bottom: calc(100% + 6px); left: 0; right: auto; min-width: 0; width: min(max(100%, 300px), calc(100vw - 16px)); max-height: min(50vh, 420px); overflow-y: auto; }
+#barBottom #bGlobe, #barGeo #bGeo { background: #fff; border-color: #fff; box-shadow: 0 1px 4px rgba(0,0,0,.28), 0 0 0 1px rgba(0,0,0,.12); }
+#barBottom #bGlobe svg, #barGeo #bGeo svg { stroke: #000; }
+#barBottom #bGlobe.on, #barGeo #bGeo.on { background: #000 !important; border-color: #fff; }
+#barBottom #bGlobe.on svg, #barGeo #bGeo.on svg { stroke: #fff; }
+#barBottom #count { flex: 0 1 auto; max-width: min(42vw, 220px); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12px; color: #444; padding: 0 6px; }
+#barSearch > .seg { flex: 0 0 auto; }
+body.srchfs #barSearch > .seg { display: none !important; }
+
+
+
+/* dex082b: free barSearch space for Dex/People chips (v3 chip pattern) */
+@media (max-width: 899px) {
+  #barSearch > #vtitle { display: none !important; }
+  #barSearch > .seg .chip { min-width: 56px; padding: 0 10px; }
+}
+/* When search closed, type chip still needs room; shrink People/Dex a bit */
+#barSearch > .seg { gap: 4px; }
+
+/* dex082c: geoMenu above panel sheet (barBottom stacking context was under #panel) */
+#barBottom #geoMenu { z-index: 1100; }
+
+/* dex084: v3 full-screen geofs + solid bars + full-width bottom gq (assets-v3027) */
+.v2bar { background: #fff !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+#barBottom #count { display: none !important; }
+#barBottom > .fieldwrap { flex: 1 1 auto; min-width: 0; }
+#barBottom #gq { padding: 10px 2px 10px 44px; border-radius: 8px; box-sizing: border-box; min-height: 42px; }
+#gq::placeholder { color: #1c1917; opacity: 1; }
+#gq:focus::placeholder { color: #78716c; }
+.crumbs { flex: 1 1 auto; min-width: 0; max-width: none; }
+
+/* dex086: suggestion sheet above the place field. dex085 covered the viewport (top:0, map hidden)
+   and column-reverse scrolled the matches off the white sheet, so typing looked like a blank page. */
+#geofs { position: fixed; left: 8px; right: 8px; top: auto;
+  bottom: calc(var(--sab, 0px) + var(--nav, 48px) + var(--bar, 48px) + var(--gap, 8px));
+  max-height: min(50vh, 420px); background: #fff; color: #1c1917; z-index: 1040; display: none;
+  flex-direction: column; overflow: hidden; border-radius: 14px; box-shadow: 0 8px 28px rgba(0,0,0,.28); }
+body.geofs #geofs { display: flex !important; }
+body.geofs #barBottom { display: flex; z-index: 1100 !important; }
+#geofs ol { list-style: none; margin: 0; padding: 0; flex: 1 1 auto; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch;
+  display: flex; flex-direction: column; justify-content: flex-start; overscroll-behavior: contain; }
+#geofs li, #geofs .gsel { display: flex; align-items: center; min-height: 48px; padding: 0 12px; box-sizing: border-box; flex: 0 0 auto;
+  border-bottom: 1px solid #e7e5e4; cursor: pointer; background: #fff; width: 100%; text-align: left; border-left: 0; border-right: 0; border-top: 0; font: inherit; color: inherit; }
+#geofs .gsel { border-top: 1px solid #d6d3d1; border-bottom: 0; font-weight: 600; }
+/* The code (PA-03) stays readable. The long subtitle shrinks and ellipsizes instead of squeezing the name to 0 width,
+   which made WebKit's innerText drop "PA-03" and leave a leading space (udx.055 at 390). */
+#geofs li .nm, #geofs .gsel .nm { flex: 1 1 auto; min-width: 4.5rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#geofs li .dr, #geofs .gsel .dr { color: #a8a29e; padding-left: 16px; font-size: 20px; flex: 0 0 auto; }
+#geofs li .n { color: #a8a29e; padding-left: 12px; font-size: 13px; flex: 0 0 auto; min-width: 0; overflow: visible; text-overflow: unset; white-space: nowrap; }
+#geofs .mh { padding: 10px 12px 4px; font-size: .78em; text-transform: uppercase; letter-spacing: .06em; color: #777; flex: 0 0 auto; background: #fff; }
+#geofs .empty { padding: 12px; color: #777; }
+body.geofs #geoMenu { display: none !important; }
+
+/* dex085: v3 barGeo cic/flag crumb chrome + geofs .oic silhouettes + rail Y from barGeo (assets-v3027) */
+.cic { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: #000; margin-right: 6px; flex: 0 0 26px; }
+.cic svg { width: 16px; height: 16px; stroke: #fff; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+#crumbs .cic.flag { background: none !important; border-radius: 0 !important; width: auto !important; height: auto !important; min-width: 0 !important; padding: 0 !important; display: inline-flex; align-items: center; flex: 0 0 auto; }
+#crumbs .cic.flag img { height: 16px; width: auto; display: block; box-shadow: 0 0 0 .5px rgba(0,0,0,.25); }
+#crumbs .cic.flag.shape img { height: 22px; max-width: 30px; width: auto; object-fit: contain; box-shadow: none; }
+#crumbs .cic.flag.shape, #crumbs .cic.flag:not(.shape) { width: 30px !important; justify-content: center; }
+#geofs li .oic, #geofs .gsel .oic { flex: 0 0 30px; width: 30px; height: 22px; margin-right: 12px; display: inline-flex; align-items: center; justify-content: center; }
+#geofs li .oic img, #geofs .gsel .oic img { width: 30px; height: auto; max-height: 22px; object-fit: contain; filter: brightness(0); }
+#geofs li .oic img.usflag, #geofs .gsel .oic img.usflag { filter: none; max-height: 18px; box-shadow: 0 0 0 .5px rgba(0,0,0,.2); }
+/* dex094 (UDX-L17): the Topic bar covers the old rail offset. Sit the Boundaries button fully below it. */
+.rail { top: calc(var(--top) + var(--gap)); }
+
+/* dex087: at 320 the open search bar cannot keep a 140 px field, a 72 px chip, #dexX and the round
+   #bSearch. The chip was crushed (short labels cut) and #dexX painted over #bSearch. Under 361 px,
+   while search is open, the field floor is 104 px (132 px beside the query clear, so the input
+   stays ≥ 96 px) and the input floor is 80 px (96 px beside its clear). The bar's own padding and
+   gaps tighten, and the Dex clear is a 32 px circle, so "County" / "Candidates" / "Members" fit
+   whole. A long label still ellipsizes and keeps its caret. #bSearch stays the 48 px round button,
+   chips stay 44 px, bars stay solid white. 390 px and wider keep the 140/104 floors and 36 px clear. */
+@media (max-width: 360px) {
+  body.srchfs:not(.d096) #barSearch { gap: 2px; padding-left: 2px; padding-right: 2px; }
+  body.srchfs #barSearch > .fieldwrap { min-width: 104px; flex: 1 1 0; }
+  body.srchfs #barSearch > .fieldwrap > input { min-width: 80px; }
+  /* A query shows #qx. Keep the input at 80 px and give the type chip a fixed slice wide enough
+     for Candidates / Members. A longer label still ellipsizes. #bSearch stays on screen. */
+  body.srchfs #barSearch > .fieldwrap:has(> #qx:not([hidden])) { min-width: 108px; }
+  body.srchfs #barSearch > .fieldwrap:has(> #qx:not([hidden])) > input { min-width: 80px; }
+  body.srchfs #barSearch #qx { width: 28px; height: 28px; flex: 0 0 28px; }
+  body.srchfs #barSearch > .menuwrap { gap: 2px; flex: 0 0 auto; min-width: 0; }
+  body.srchfs #barSearch #dexX { width: 28px; height: 28px; flex: 0 0 28px; }
+  body.srchfs #barSearch #dexBtn { flex: 0 0 112px; width: 112px; min-width: 0; max-width: 112px; padding: 0 4px; }
+  body.srchfs #barSearch #dexBtn .car { margin-left: 1px; }
+}
+
+/* UDX-L01: visible when a PMTiles range read fails. Inline styles in pmtiles.ts
+   keep it on the map even if this file is an older cached copy. */
+#boundWarn { position: fixed; z-index: 1020; top: calc(var(--top) + 8px);
+  left: max(12px, calc(var(--gap) + var(--sal))); right: max(12px, calc(var(--gap) + var(--sar)));
+  max-width: 420px; margin: 0 auto; background: #fff; color: #1c1917; border: 2px solid #111;
+  border-radius: 12px; padding: 10px 14px; box-shadow: 0 6px 20px rgba(0,0,0,.25); font-size: 14px; }
+#boundWarn strong { font-weight: 700; }
+
+/* dex094 (UDX-L15): five equal tabs. The center cell is reserved and has nothing to click.
+   Saved and News are not an Analytics tab. */
+#navTabs { position: fixed; left: 0; right: 0; bottom: 0; z-index: 1006;
+  display: grid; grid-template-columns: repeat(5, minmax(0, 1fr));
+  min-height: calc(var(--nav) + var(--sab)); padding: 0 0 var(--sab); box-sizing: border-box;
+  background: #fff; border-top: 1px solid rgba(0,0,0,.08); }
+#navTabs .nt { appearance: none; border: 0; background: transparent; color: #444; margin: 0;
+  min-height: 44px; min-width: 0; padding: 4px 2px; cursor: pointer; font: inherit; font-size: 13px;
+  display: flex; align-items: center; justify-content: center; text-align: center; }
+#navTabs .nt.on { color: #111; font-weight: 700; }
+#navTabs .ntslot { pointer-events: none; min-width: 0; }
+#listExtra .mh { padding: 14px 14px 4px; font-size: .78em; text-transform: uppercase; letter-spacing: .06em; color: #777; font-weight: 700; }
+#listExtra .muted { padding: 0 14px 8px; margin: 0; }
+#listExtra ol { list-style: none; margin: 0; padding: 0; }
+#listExtra li { display: flex; gap: 12px; align-items: center; min-height: 60px; padding: 8px 14px; border-top: 1px solid #f0f0f0; cursor: pointer; }
+#listExtra li .meta { min-width: 0; flex: 1 1 auto; }
+#listExtra li .nm { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#listExtra li .sub { color: #666; font-size: .85em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#savedView .rows, #newsView .rows { list-style: none; margin: 0; padding: 0; }
+#savedView .rows li, #newsView .rows li { padding: 12px 14px; border-top: 1px solid #f0f0f0; display: flex; justify-content: space-between; gap: 10px; align-items: center; min-height: 48px; }
+#savedView .rows li.click { cursor: pointer; }
+#profile .backrow { gap: 8px; }
+#profile .backrow #saveBtn { margin-left: auto; }
+
+/* udx-ins094 */
+:root{--navTotal: calc(var(--nav) + var(--sab))}#navTabs.v3{background:#000;color:#8e8e93;border-top:0;min-height:var(--navTotal);padding:0 var(--sar) var(--sab) var(--sal)}#navTabs.v3 .nt{flex-direction:column;gap:2px;min-height:var(--nav);padding:0;color:#8e8e93;font:500 10px/1.15 -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;touch-action:manipulation;-webkit-tap-highlight-color:transparent}#navTabs.v3 .nt.on{color:#fff;font-weight:500}#navTabs.v3 .nt svg{width:24px;height:24px;display:block;fill:currentColor}#navTabs.v3 .nt:focus-visible{outline:2px solid #fff;outline-offset:-3px;border-radius:8px}.dxins{border-bottom:1px solid #eee}.insbtn{display:flex;align-items:center;gap:8px;width:100%;min-height:44px;padding:6px 14px;border:0;background:#fff;cursor:pointer;text-align:left;font-size:.9em}.insbtn svg{flex:0 0 18px;width:18px;height:18px;fill:none;stroke:#111;stroke-width:2.2;stroke-linecap:round}.insbtn .lbl{font-weight:600}.insbtn .muted{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.9em}.insbtn .car{flex:0 0 auto;transition:transform .15s}.dxins.open .insbtn .car{transform:rotate(180deg)}.insbody{padding:0 14px 12px;font-size:.9em;max-width:760px}.ins h2{font-size:.78em;text-transform:uppercase;letter-spacing:.06em;color:#777;margin:12px 0 6px}.iscope{margin:2px 0 8px;color:#444}.itot{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 4px}.itot>div{flex:1 1 90px;min-width:0;border:1px solid #eee;border-radius:10px;padding:6px 10px}.itot b{display:block;font-size:1.15em}.itot span{display:block;color:#777;font-size:.85em;line-height:1.25}.ich h3{font-size:.78em;text-transform:uppercase;letter-spacing:.06em;color:#777;margin:14px 0 4px;font-weight:600}.bars{list-style:none;margin:0;padding:0}.bars.clip>li.extra{display:none}.bars .brow{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto 6px;column-gap:8px;row-gap:3px;width:100%;min-height:40px;padding:5px 6px;border:0;border-radius:8px;background:none;text-align:left;font:inherit;color:inherit;align-content:center}.bars button.brow{cursor:pointer}.bars button.brow:hover{background:#f5f5f4}.bars li.on .brow{background:#eef2ff;font-weight:600}.bars .bl{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bars .bn{color:#555;font-variant-numeric:tabular-nums}.bars .bb{grid-column:1 / -1;height:6px;border-radius:3px;background:#f0efee;overflow:hidden}.bars .bb i{display:block;height:100%;background:#111;border-radius:3px}.imore{min-height:36px;margin:6px 0 0 6px;font-size:.85em}body.d096{--bar: 64px;--gap: 12px;--rowbg: rgba(255,255,255,.92);--gapbg: #f0f0f0;--ph: #a8a29e;--top: calc(var(--sat) + var(--bar) * 2 + var(--gap));--bot: calc(var(--sab) + var(--nav) + var(--barBottomH, calc(var(--bar) + 12px)))}body.d096 #map{inset:0;background:#e8e6e3}body.d096 .v2bar{background:var(--rowbg)!important;min-height:var(--bar);height:var(--bar);box-sizing:border-box;gap:12px;padding:0 calc(10px + var(--sar)) 0 calc(12px + var(--sal));box-shadow:none;border:0}body.d096 #barSearch{top:var(--sat)}body.d096 #barGeo{top:calc(var(--sat) + var(--bar) + var(--gap))}body.d096 #barGeo.set{box-shadow:inset 0 -2px #1c1917}body.d096 #barTopic,body.d096 #bGeo,body.d096 .leaflet-control-zoom{display:none!important}body.d096 .th{border-radius:6px;background:#e7e5e4;color:#78716c}body.d096 .v2bar>.th{flex:0 0 40px;width:40px;height:40px}body.d096 .v2bar>.th svg{width:22px;height:22px}body.d096 #barBottom>.th.big{flex:0 0 52px;width:52px;height:52px;background:transparent}body.d096 #th3 .cic.flag{background:none!important;border-radius:0!important;margin:0!important;width:100%!important;height:100%!important;justify-content:center}body.d096 #th3 .cic.flag img{height:30px!important;max-width:44px!important;width:auto;object-fit:contain;box-shadow:none}body.d096 .ph{color:var(--ph);font-weight:400}body.d096 #barSearch>#vtitle,body.d096 #instLbl{display:flex!important;align-items:center;flex:1 1 auto;min-width:0;height:100%;font-size:17px;cursor:pointer;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;color:#111}body.d096 #instLbl .lbl{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}body.d096 .rbtn{flex:0 0 52px;width:52px;height:52px;background:#000!important;border:3px solid #fff!important;box-shadow:0 1px 6px #00000059!important}body.d096 .rbtn svg{stroke:#fff!important}body.d096 #bInst svg{fill:none}body.d096 .v2bar>.rbtn{margin-right:-2px}body.d096 #bBack{display:none;flex:0 0 36px;width:36px;height:44px;border:0;background:none;font-size:34px;line-height:1;color:#111;cursor:pointer;padding:0}body.d096.srchfs #bBack{display:inline-flex;align-items:center;justify-content:center}body.d096.srchfs #th1{display:none}body.d096:not(.srchfs) #barSearch>.fieldwrap{display:none!important}body.d096.srchfs #barSearch{background:#fff!important;padding:0 calc(10px + var(--sar)) 0 calc(12px + var(--sal));gap:12px}body.d096 #barSearch>.menuwrap,body.d096 #barSearch>.seg{display:none!important}body.d096 #q::placeholder,body.d096 #gq:focus::placeholder{color:var(--ph)}body.d096 #gq{padding:10px 2px!important;font-size:17px}body.d096 #gq:not(:focus)::placeholder{color:#111;opacity:1;font-weight:600}body.d096 #barBottom{min-height:calc(var(--bar) + 12px);height:auto;bottom:calc(var(--sab) + var(--nav));padding-bottom:0!important;align-items:center}body.d096 .leaflet-control-attribution{font-size:9px!important;line-height:1.3;padding:0 4px!important;background:#fff9!important;max-width:70vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}body.d096 .leaflet-bottom.leaflet-right{bottom:calc(var(--bot) + 2px)!important}body.d096 .leaflet-bottom.leaflet-right:hover .leaflet-control-attribution{white-space:normal}body.d096 #navTabs.v3 .nt{color:#8e8e93}body.d096 #navTabs.v3 .nt.on{color:#fff;font-weight:600}body.d096 #navTabs.v3 .nt svg{width:28px;height:28px}body.d096 .panel{background:var(--gapbg);left:0;right:0;width:auto;top:calc(var(--top) + var(--gap));bottom:var(--bot);height:auto;border-radius:0;box-shadow:none}body.d096.srchfs .panel{top:calc(var(--sat) + var(--bar) + var(--gap))!important;background:var(--gapbg)}body.d096.srchfs .panel.closed{display:block!important}body.d096 #flt{display:flex;flex-direction:column;gap:12px;padding:0 0 12px;background:var(--gapbg)}body.d096.srchfs #flt,body.d096 #profile:not([hidden])~#flt{display:none}body.d096 #flt.set{box-shadow:inset 0 -2px #1c1917;padding-bottom:14px}body.d096 .frow{position:relative;display:flex;align-items:center;gap:12px;min-height:64px;background:#fff;padding:0 12px;box-sizing:border-box}body.d096 .frow>.th{flex:0 0 40px;width:40px;height:40px}body.d096 .frow .menuwrap{flex:1 1 auto;min-width:0;position:static;display:flex;align-items:center}body.d096 .fbtn,body.d096 #flt .chip.fbtn{flex:1 1 auto;min-width:0;height:64px;border:0!important;background:none!important;box-shadow:none!important;border-radius:0;font-size:17px;text-align:left;padding:0 0 0 52px;color:#111;display:flex;align-items:center;justify-content:flex-start;cursor:pointer}body.d096 #catBtn{padding-left:0}body.d096 #fRowType .fbtn:before,body.d096 #fRowTag .fbtn:before{content:"";position:absolute;left:12px;width:40px;height:40px;border-radius:6px;background:#e7e5e4}body.d096 .fbtn .lbl{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}body.d096 .fbtn .car{display:none}body.d096 .fbtn.set .lbl,body.d096 .fbtn.on .lbl{color:#111}body.d096 #flt .menu{top:100%;left:0;right:0;width:auto;max-width:none!important;transform:none!important;border-radius:0 0 10px 10px;max-height:60vh;overflow:auto;z-index:30}body.d096 #catMenu .seg{display:flex;flex-direction:column}body.d096 #catMenu .seg .chip{display:flex;width:100%;border:0;border-radius:0;background:none;justify-content:flex-start;padding:10px 14px;min-height:44px;font-size:1em;color:#111}body.d096 #catMenu .seg .chip.on{font-weight:700;background:#f5f5f4}body.d096 #fRowGeo{min-height:56px}body.d096 #fRowGeo .crumbs{flex:1 1 auto;min-width:0}body.d096 #fRowTag .topiccur{display:none}body.d096 #fRowTag .x,body.d096 #fRowType .x,body.d096 #fRowGeo .x{flex:0 0 32px}body.d096 .listhead{position:static;background:none;border:0;padding:0 14px 4px;color:#57534e;font-size:13px}body.d096 #list{counter-reset:r;padding:0 0 80px}body.d096 #list li{min-height:64px;padding:8px 12px;margin-top:12px;border-top:0;background:#fff;contain-intrinsic-size:auto 48px}body.d096 #list li:first-child{margin-top:0}body.d096 #list li .th{width:40px;height:40px;border-radius:6px}body.d096 #list li .th.per{border-radius:6px}body.d096.listv #list li{counter-increment:r}body.d096.listv #list li:before{content:counter(r);flex:0 0 auto;min-width:22px;text-align:right;font-size:13px;font-weight:600;color:#78716c}body.d096 #list li.gs{margin-top:40px;position:relative;content-visibility:visible}body.d096 #list li.gs:first-child{margin-top:28px}body.d096 #list li.gs:before{content:attr(data-grp);position:absolute;left:14px;top:-24px;font-size:13px;font-weight:700;color:#111}body.d096 #listExtra .mh{padding:16px 14px 8px;font-size:13px;font-weight:700;color:#111;background:none;border:0}body.d096 #listExtra li{background:#fff;min-height:64px;margin-top:12px;border-top:0}body.d096 .listmore{background:none}body.d096 #profile .psec,body.d096 #savedView .psec,body.d096 #newsView .psec{background:#fff;margin:0 0 12px;border:0}body.d096 #profile .phead{background:#fff;margin-bottom:12px}body.d096 #profile .phead .th{border-radius:8px}body.d096 #savedView .rows li,body.d096 #newsView .rows li{background:#fff;min-height:64px;margin:0 0 12px;border:0;display:flex;align-items:center;gap:12px;padding:8px 14px;box-sizing:border-box}body.d096 #savedView .rows,body.d096 #newsView .rows{list-style:none;margin:0;padding:0}body.d096 #savedView .listhead,body.d096 #newsView .listhead{padding:12px 14px}body.d096.srchfs #barSearch>#vtitle{display:none!important}body.d096.srchfs #barSearch>.fieldwrap{display:flex!important}body.d096 .fbtn .ph{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}body.d096.srchfs #panel{background:var(--gapbg)!important}@media(min-width:900px){body.d096 #fRowGeo .crumbs{flex-wrap:wrap;row-gap:0;padding:4px 0}body.d096 #fRowGeo .crumbs>.crumb.cur{white-space:normal;overflow:visible;text-overflow:clip;text-align:left;flex:0 1 auto}}body.d096 #grab{display:none}body.d096 #bGlobe:not(.on){background:#fff!important;border:2px solid #000!important}body.d096 #bSearch:not(.on),body.d096 #bInst:not(.on){background:#fff!important;border:2px solid #000!important}body.d096 #bSearch:not(.on) svg,body.d096 #bInst:not(.on) svg{stroke:#000!important;color:#000}body.d096 #bGlobe:not(.on) svg{stroke:#000!important}body.d096 #flt .frow,body.d096 #flt .frow .menuwrap{flex-wrap:wrap}body.d096 #flt .menu{position:static!important;order:9;flex:1 0 calc(100% + 24px);width:calc(100% + 24px)!important;min-width:0!important;max-width:none!important;max-height:none!important;margin:0 -12px;padding:0 0 2px!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:var(--gapbg)!important;overflow:visible!important}body.d096 #flt .menu .mi,body.d096 #barCat .menu .mi{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:52px;margin:2px 0 0;padding:8px 16px;border:0;border-radius:0;background:#fff;font-size:16px;text-align:left;box-sizing:border-box}body.d096 #flt .menu .mi.lvl2,body.d096 #flt .menu .mi.child,body.d096 #barCat .menu .mi.lvl2,body.d096 #barCat .menu .mi.child{padding-left:32px}body.d096 #flt .menu .mi.on,body.d096 #barCat .menu .mi.on{font-weight:700;box-shadow:inset 4px 0 #111}body.d096 #flt .menu .mi .n,body.d096 #barCat .menu .mi .n{color:#78716c;font-variant-numeric:tabular-nums}body.d096 #flt .menu .mh,body.d096 #barCat .menu .mh{padding:12px 16px 6px;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:#57534e;background:none}body.d096 #flt .menu .empty,body.d096 #barCat .menu .empty{padding:12px 16px;background:#fff;margin-top:2px;color:#57534e}body.d096 #flt .menu .seg .chip{margin-top:2px;background:#fff!important;min-height:52px;padding:8px 16px}body.d096 .th .dic{display:flex;width:100%;height:100%;align-items:center;justify-content:center}body.d096 .th .dic.flag img{max-width:34px;max-height:26px;width:auto;height:auto;object-fit:contain;box-shadow:0 0 0 .5px #00000040;display:block}body.d096 .th .dic.logo img{width:100%;height:100%;object-fit:contain;display:block;background:#fff}body.d096 #th2,body.d096 #thCat{background:#fff}body.d096 #barBottom>.th.big{display:inline-flex;align-items:center;justify-content:center}body.d096 .sil{position:relative;display:block;flex:0 0 auto}body.d096 .sil img{display:block;width:100%;height:100%;object-fit:contain;filter:none}body.d096 .sil i{position:absolute;width:15px;height:15px;transform:translate(-50%,-50%);pointer-events:none}body.d096 .sil .star{display:block;width:100%;height:100%;fill:#facc15;stroke:#000;stroke-width:1.6;stroke-linejoin:round}body.d096 #crumbs .cic.geo{background:none;border-radius:0;width:36px;height:28px;flex:0 0 36px;margin-right:6px;display:inline-flex;align-items:center;justify-content:center}body.d096 #crumbs .cic.geo .sil img,body.d096 #geofs .gsel .oic.geo .sil img{width:100%;height:100%;max-height:none;max-width:none;object-fit:contain;filter:none;box-shadow:none}body.d096 #crumbs .cic.geo .sil i,body.d096 #geofs .gsel .oic.geo .sil i{width:12px;height:12px}body.d096 #list li .th.flagth{background:#fff;border-radius:6px}body.d096 #list li .th.flagth img{max-width:36px;max-height:28px;width:auto;height:auto;object-fit:contain;box-shadow:0 0 0 .5px #00000040}body.d096 #list li .th.locth{background:transparent;overflow:visible}body.d096 #list li .th.locth .sil img{background:transparent;object-fit:contain;width:100%;height:100%;filter:none;box-shadow:none}body.d096 #list li .th.locth .sil i{width:12px;height:12px}body.d096.sheeton #map{visibility:hidden}body.d096.sheeton{background:var(--gapbg)}.th.flagth.sflag,body.d096 #list li .th.flagth.sflag{background:transparent}.th.flagth.sflag img,body.d096 #list li .th.flagth.sflag img{max-width:40px;max-height:38px;box-shadow:none;background:transparent;filter:drop-shadow(0 0 .6px rgba(0,0,0,.45))}.th .dic.sflag img,body.d096 .th .dic.sflag img{max-width:36px;max-height:34px;box-shadow:none;background:transparent;filter:drop-shadow(0 0 .6px rgba(0,0,0,.45))}.phead .th.flagth,body.d096 #profile .phead .th.flagth{background:transparent}.phead .th.flagth img{max-width:78px;max-height:58px}.phead .th.flagth.sflag img,body.d096 #profile .phead .th.flagth.sflag img{max-width:80px;max-height:80px;box-shadow:none;background:transparent;filter:drop-shadow(0 0 .8px rgba(0,0,0,.45))}.listhead:empty{display:none}body.d096 #th1:empty,body.d096 #th2:empty{display:none}body.d096:not(.srchfs) #barSearch>#th1:not(:empty){display:inline-flex;flex:0 0 40px;width:40px;height:40px;min-width:40px;background:transparent}body.d096 #barSearch>#th1 .dic.logo img,body.d096 #barSearch>#th1 .dic.flag img{width:40px;height:40px;max-width:40px;max-height:40px;object-fit:contain}body.d096 #instLbl{position:relative}body.d096 #instLbl #instSum{display:flex;align-items:center;gap:8px;min-width:0;flex:1 1 auto;overflow:hidden}body.d096 #instLbl #instSum .th{flex:0 0 28px;width:28px;height:28px;background:transparent}body.d096 #instLbl #instSum .th img,body.d096 #instLbl #instSum .th svg{width:28px;height:28px;object-fit:contain}body.d096 #instLbl #dq{position:absolute;inset:0;border:0;background:transparent;font:inherit;font-size:17px;font-weight:600;color:#111;min-width:0;width:100%;padding:0;opacity:0;pointer-events:none}body.d096 #instLbl.typing #dq{opacity:1;pointer-events:auto}body.d096 #instLbl.typing #instSum{visibility:hidden}body.d096 #th2 .dic.logo img,body.d096 #thCat .dic.logo img{width:32px;height:32px;object-fit:contain}body.d096 #th2 .dic svg,body.d096 #thCat .dic svg{width:22px;height:22px}#orgMenu{position:fixed;z-index:1200;max-height:min(50vh,420px);overflow-y:auto;background:#fff;border:1px solid #d6d3d1;border-radius:10px;box-shadow:0 8px 28px #0000002e;padding:4px 0}#orgMenu[hidden]{display:none!important}#orgMenu ol{list-style:none;margin:0;padding:0}#orgMenu li,#orgMenu .empty{display:flex;align-items:center;min-height:48px;padding:0 12px;gap:8px;box-sizing:border-box;cursor:pointer}#orgMenu li.act,#orgMenu li:hover{background:#f5f5f4}#orgMenu li .nm{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#orgMenu li .n{color:#78716c;font-size:13px;flex:0 0 auto}#orgMenu .oic{flex:0 0 28px;width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center}#orgMenu .oic img,#orgMenu .oic svg{max-width:28px;max-height:28px;object-fit:contain}body.d096 .v2bar>.rbtn,body.d096 #bSearch,body.d096 #bInst,body.d096 #bGlobe{flex:0 0 52px;width:52px;height:52px;min-width:52px;max-width:52px;min-height:52px;max-height:52px;aspect-ratio:1 / 1;margin:0;padding:0;align-self:center;box-sizing:border-box;border-radius:50%;-webkit-appearance:none;appearance:none;display:inline-flex;align-items:center;justify-content:center;line-height:0}body.d096 .v2bar>.rbtn svg{width:26px;height:26px;flex:0 0 26px;display:block}body.d096 #bInst svg{fill:none;stroke-width:2.4}body.d096 #fRowType,body.d096 #fRowTag,body.d096 #catMenu .seg{display:none!important}body.d096 #thCat{background:#fff}body.d096 #thCat svg{width:22px;height:22px;stroke:#78716c;fill:none;stroke-width:2.4;stroke-linecap:round}body.d096 #catBtn .lbl,body.d096 #catBtn .ph{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}body.d096 #catMenu .mi{justify-content:flex-start!important}body.d096 #catMenu .mi .lbl{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:left}body.d096 #catMenu .mi .n{flex:0 0 auto}body.d096 #catMenu .mi .dr{flex:0 0 auto;color:#a8a29e;font-size:20px;margin-left:4px}body.d096 #catMenu .mi.back{font-weight:600;color:#111}body.d096 #catMenu .mi.back .bk{flex:0 0 auto;font-size:24px;line-height:1;margin-right:6px}body.d096 #catMenu .mi[disabled]{color:#a8a29e}body.d096 #geofs{left:0;right:0;top:calc(var(--sat) + var(--bar) * 2 + var(--gap));bottom:calc(var(--sab) + var(--nav) + var(--bar) + 12px);max-height:none;border-radius:0;box-shadow:none;border-top:2px solid #1c1917;background:#fff}body.d096 #geofs li{min-height:52px;padding:0 16px}body.d096 #geofs li .oic{flex:0 0 34px;width:34px;height:28px;margin-right:12px}body.d096 #geofs li .oic img{width:auto;height:auto;max-width:34px;max-height:28px;object-fit:contain;display:block}body.d096 #geofs li .oic img.usflag{max-width:32px;max-height:21px}body.d096.geofs #barGeo>#th2,body.d096.geofs #barGeo>#instLbl{display:none!important}body.d096.geofs #barGeo{box-shadow:none!important}body.d096 #gctx:not([hidden]){display:flex;align-items:center;gap:12px;flex:1 1 auto;min-width:0;height:100%;border:0;background:none;padding:0;font:inherit;font-size:17px;font-weight:600;color:#111;text-align:left;cursor:pointer}body.d096 #gctx .th{flex:0 0 40px;width:40px;height:40px;background:transparent!important;display:inline-flex;align-items:center;justify-content:center}body.d096 #gctx .oic{display:inline-flex;align-items:center;justify-content:center;width:40px;height:32px}body.d096 #gctx .oic img.usflag{width:36px;height:auto;max-height:26px;box-shadow:0 0 0 .5px #00000040;display:block}body.d096 #gctx .oic.geo .sil img{filter:none;object-fit:contain}body.d096 #gctx .nm{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}body.d096 #gctx .up{order:-1;flex:0 0 auto;font-size:30px;line-height:1;font-weight:400;margin-right:-4px}body.d096 #gctx .up:empty{display:none}#orgMenu .oic.rflag img{max-width:28px;max-height:19px;box-shadow:0 0 0 .5px #00000040}body.d096 #barCat{display:none;top:calc(var(--sat) + var(--bar) + var(--gap));z-index:1013;padding:0;background:#fff!important}body.d096.listv:not(.srchfs):not(.geofs) #barCat{display:flex}body.d096 #barCat>#fRowCat{flex:1 1 auto;min-width:0;height:100%;min-height:0;flex-wrap:nowrap;background:transparent;padding:0 calc(10px + var(--sar)) 0 calc(12px + var(--sal))}body.d096 #barCat #catMenu{position:absolute!important;top:100%;left:0;right:0;width:auto!important;min-width:0!important;max-width:none!important;transform:none!important;margin:0;padding:0 0 2px!important;border:0!important;border-radius:0!important;background:var(--gapbg)!important;max-height:calc(100vh - var(--sat) - var(--bar) * 2 - var(--gap) - var(--bot))!important;overflow:auto!important;overscroll-behavior:contain;box-shadow:0 10px 24px #0000002e!important;z-index:30}body.d096.listv:not(.srchfs):not(.geofs) #barGeo{top:calc(var(--sat) + var(--bar) * 2 + var(--gap) * 2)}body.d096.listv:not(.srchfs):not(.geofs) #barGeo,body.d096.listv:not(.srchfs):not(.geofs) #barGeo.set{box-shadow:inset 0 -2px #1c1917}body.d096.listv:not(.srchfs):not(.geofs) .panel{top:calc(var(--sat) + var(--bar) * 3 + var(--gap) * 2)}body.d096.listv:not(.srchfs):not(.geofs) #flt{display:none}body.d096.listv:not(.srchfs):not(.geofs) #list li:first-child{margin-top:0}body.d096.listv #list li{counter-increment:none}body.d096.listv #list li:before{content:attr(data-r)}body.d096 #barSub{display:none;top:calc(var(--sat) + var(--bar) * 3 + var(--gap) * 2 + 2px);z-index:1010;background:#fff!important;padding:0 calc(14px + var(--sar)) 0 calc(40px + var(--sal));gap:12px}body.d096.listv.subv:not(.srchfs):not(.geofs) #barSub{display:flex;box-shadow:inset 0 -2px #1c1917}body.d096 #barSub:before{content:"";position:absolute;left:calc(26px + var(--sal));top:-2px;width:10px;height:34px;border-left:2px solid #d6d3d1;border-bottom:2px solid #d6d3d1;border-bottom-left-radius:4px}body.d096 #barSub>.th{flex:0 0 40px;width:40px;height:40px;display:inline-flex;align-items:center;justify-content:center;background:transparent;color:#78716c}body.d096 #subLbl{flex:1 1 auto;min-width:0;font-size:17px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}body.d096 #subN{flex:0 0 auto;color:#78716c;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:right}body.d096.listv.subv:not(.srchfs):not(.geofs) #barGeo,body.d096.listv.subv:not(.srchfs):not(.geofs) #barGeo.set{box-shadow:none}body.d096.listv.subv:not(.srchfs):not(.geofs) .panel{top:calc(var(--sat) + var(--bar) * 4 + var(--gap) * 2 + 2px)}body.d096.locv #list,body.d096.locv #listMore,body.d096.locv #listExtra,body.d096.locv #listHead{display:none!important}body.d096 #locList{position:relative;padding-bottom:calc(var(--barBottomH, calc(var(--bar) + 12px)) + var(--gap));box-sizing:content-box}body.d096 #locList[hidden]{display:none}body.d096 #locList .lrow{position:absolute;left:0;right:0;height:64px;display:flex;align-items:center;gap:12px;padding:8px 12px;box-sizing:border-box;background:#fff;cursor:pointer}body.d096 #locList .lrow:hover{background:#f7f7f7}body.d096 #locList .rk{flex:0 0 auto;min-width:22px;text-align:right;font-size:13px;font-weight:600;color:#78716c;font-variant-numeric:tabular-nums}body.d096 #locList .th{flex:0 0 40px;width:40px;height:40px;display:inline-flex;align-items:center;justify-content:center;background:transparent}body.d096 #locList .th .sil img{display:block;width:100%;height:100%;object-fit:contain;background:transparent;box-shadow:none;filter:none}body.d096 #locList .th .sil i{width:12px;height:12px}body.d096 #locList .th.loclogo{background:transparent;overflow:visible}body.d096 #locList .th.loclogo .dic.logo img{width:36px;height:36px;object-fit:contain;background:transparent;filter:none;box-shadow:none}body.d096 #locList .meta{min-width:0;flex:1 1 auto}body.d096 #locList .nm{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}body.d096 #locList .sub{color:#666;font-size:.85em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}body.d096 #locFoot{position:absolute;left:0;right:0;padding:16px 14px;color:#57534e;font-size:13px}
+
+body.d096 #barBottom #pcPick,.pcpick{position:static!important;flex:0 1 auto;max-width:42%;z-index:1}
+
+body.d096.locopen #map{visibility:visible}
+body.d096.locopen .panel{top:auto!important;height:min(46vh,420px);bottom:var(--bot);box-shadow:0 -4px 18px rgba(0,0,0,.2);border-radius:14px 14px 0 0;z-index:1003}
+/* dex132: Ultrevote geo list (ge0r9b/v3 v3/build) + fixed Dex filter button */
+body.d096.listv #list li:before{content:none!important;flex:0 0 0!important;min-width:0!important;width:0!important;height:0!important;overflow:hidden!important;padding:0!important;margin:0!important;font-size:0!important}
+body.d096.listv #list li.gs:before{content:attr(data-grp)!important;flex:none!important;min-width:0!important;width:auto!important;height:auto!important;overflow:visible!important;position:absolute;left:14px;top:-24px;font-size:13px;font-weight:700;color:#1c1917;padding:0;margin:0}
+#list, #listExtra ol, #geofs ol, #geoMenu{list-style:none}
+#list li::marker, #geofs li::marker, #geoMenu .mi::marker{content:none}
+#list li.georow, #geofs li.mi, #geoMenu .mi{display:flex;align-items:center;gap:0;min-height:52px;margin:0;padding:0 12px;box-sizing:border-box;background:#fff;border:0;border-bottom:1px solid #e7e5e4;border-radius:0;width:100%;text-align:left;cursor:pointer}
+#list li.georow .th, #list li.georow .th.flagth, #list li.georow .th.flagth.sflag,
+#geofs li .oic, #geoMenu .mi .oic{flex:0 0 30px!important;width:30px!important;height:22px!important;margin:0 12px 0 0!important;padding:0;background:transparent!important;border-radius:0!important;display:inline-flex;align-items:center;justify-content:center}
+#list li.georow .th img, #list li.georow .th.flagth img, #list li.georow .th.flagth.sflag img,
+#geofs li .oic img, #geofs li .oic img.stf, #geofs li .oic img.usflag,
+#geoMenu .mi .oic img{max-width:30px!important;max-height:22px!important;width:auto!important;height:auto!important;object-fit:contain;box-shadow:none!important;border-radius:0!important;background:transparent!important;filter:none!important;display:block}
+#list li.georow .meta{flex:1 1 auto;min-width:0}
+#list li.georow .nm, #geofs li .nm, #geoMenu .mi .nm{flex:1 1 auto;min-width:0;font-weight:400;font-size:16px;color:#1c1917;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#list li.georow .dr, #geofs li .dr, #geoMenu .mi .dr{color:#a8a29e;padding-left:16px;font-size:20px;flex:0 0 auto;line-height:1}
+#gctx .oic.globe svg, #gctx .oic.globe{width:22px;height:22px;stroke:#111;color:#111;flex:0 0 30px;display:inline-flex;align-items:center;justify-content:center}
+body.d096 #gctx .nm{font-weight:600}
+
+/* Dex filter #bInst: one fixed slot on every screen; on/off change only color */
+body.d096 #barGeo{padding-right:calc(10px + 52px + 12px + var(--sar))!important}
+body.d096 #bInst,body.d096 #bInst.on,body.d096 #bInst:not(.on),body.d096 #bInst:hover,body.d096 #bInst:active,body.d096 #bInst:focus,body.d096 #bInst:focus-visible{
+  position:fixed!important;
+  top:calc(var(--sat) + var(--bar) + var(--gap) + (var(--bar) - 52px) / 2)!important;
+  right:calc(10px + var(--sar))!important;
+  left:auto!important;
+  bottom:auto!important;
+  width:52px!important;height:52px!important;
+  min-width:52px!important;max-width:52px!important;
+  min-height:52px!important;max-height:52px!important;
+  margin:0!important;padding:0!important;
+  box-sizing:border-box!important;
+  border:0 solid transparent!important;
+  border-radius:50%!important;
+  outline:none!important;
+  transform:none!important;
+  box-shadow:0 1px 4px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.12)!important;
+  z-index:1210!important;
+  display:inline-flex!important;
+  flex:0 0 52px!important;
+  align-items:center!important;
+  justify-content:center!important;
+  line-height:0!important;
+  -webkit-appearance:none;appearance:none;
+  -webkit-tap-highlight-color:transparent;
+  transition:background-color .12s,color .12s!important
+}
+body.d096 #bInst,body.d096 #bInst:not(.on){background:#fff!important;color:#111!important}
+body.d096 #bInst.on{background:#000!important;color:#fff!important}
+body.d096 #bInst svg,body.d096 #bInst:not(.on) svg{stroke:#000!important;fill:none!important;stroke-width:2.4;width:26px;height:26px}
+body.d096 #bInst.on svg{stroke:#fff!important;fill:none!important}
+
+/* dex132: list reserves the fixed Dex filter column; geo rows flush like Ultrevote */
+body.d096 #list li,body.d096 #list li.georow,body.d096 #list li.geohead{padding-right:calc(10px + 52px + 12px + var(--sar))!important}
+body.d096 #list li.georow,body.d096 #list li.geohead{margin-top:0!important;background:#fff;border-bottom:1px solid #e7e5e4;border-top:0}
+#list li.geohead{display:flex;align-items:center;gap:0;min-height:52px;margin:0;padding:0 12px;box-sizing:border-box;background:#fff;border-bottom:1px solid #e7e5e4;pointer-events:none}
+#list li.geohead .oic.globe{flex:0 0 30px;width:30px;height:22px;margin:0 12px 0 0;display:inline-flex;align-items:center;justify-content:center;color:#111}
+#list li.geohead .oic.globe svg{width:22px;height:22px;stroke:currentColor;fill:none}
+#list li.geohead .nm{flex:1 1 auto;min-width:0;font-weight:600;font-size:17px;color:#111;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+
+/* dex132: UV rail + boundary-menu parity, fillico, pin, geo-bar stateflags */
+body.d096 #gctx .oic img.stf,body.d096 #gctx .oic.sflag img,body.d096 #thG img.stf,body.d096 #crumbs .cic.flag.sflag img,body.d096 #crumbs img.stf{
+  width:auto!important;height:auto!important;max-width:36px!important;max-height:26px!important;object-fit:contain;filter:none!important;box-shadow:none!important;background:transparent!important;display:block
+}
+body.d096 #rail .rbtn,body.d096 #rail .rbtn:not(.on),body.d096 .xrow .lbtn,body.d096 .xrow .lbtn:not(.on),body.d096 #bLyr:not(.on){
+  background:#fff!important;border:3px solid #fff!important;box-shadow:0 1px 4px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.12)!important;color:#000!important;
+  box-sizing:border-box!important;width:52px!important;height:52px!important;min-width:52px!important;max-width:52px!important;min-height:52px!important;max-height:52px!important;
+  flex:0 0 52px!important;padding:0!important;margin:0!important;border-radius:50%!important
+}
+body.d096 #rail .rbtn.on,body.d096 .xrow .lbtn.on,body.d096 #bLyr.on{
+  background:#000!important;border:3px solid #fff!important;box-shadow:0 1px 4px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.12)!important;color:#fff!important
+}
+body.d096 #rail .rbtn svg,body.d096 .xrow .lbtn svg,body.d096 #bLyr:not(.on) svg{stroke:#000!important;fill:none}
+body.d096 #rail .rbtn.on svg,body.d096 .xrow .lbtn.on svg,body.d096 #bLyr.on svg{stroke:#fff!important;fill:none}
+body.d096 #rail .rbtn svg.fillico,body.d096 .xrow .lbtn svg.fillico,body.d096 #bLyr svg.fillico,
+body.d096 #rail .rbtn.on svg.fillico,body.d096 .xrow .lbtn.on svg.fillico,body.d096 #bLyr.on svg.fillico{
+  fill:currentColor!important;stroke:none!important
+}
+/* dex179: the State Senate / State House letters are filled glyphs. .rbtn svg
+   sets stroke-width 2.2, and that stroke inherited onto the <text>, so S and H
+   painted as blobs. Ultrevote (v3.ge0r9b.workers.dev build 202611191529) uses
+   svg text { stroke: none !important }. */
+body.d096 #rail .rbtn svg text,body.d096 .xrow .lbtn svg text,body.d096 #bLyr svg text{fill:#000;stroke:none!important}
+body.d096 #rail .rbtn.on svg text,body.d096 .xrow .lbtn.on svg text,body.d096 #bLyr.on svg text,body.d096 #bLyr.on svg text{fill:#fff!important;stroke:none!important}
+.round-covered{visibility:hidden!important;pointer-events:none!important}
+#lyrRow .lbtn.round-slot{margin:0!important}
+
+/* dex132b */
+
+/* dex133: Ultrevote credits + Esri chip.
+   dex222: that chip is not drawn on the map. The same credit is #udxInfo in Profile. */
+.leaflet-control-attribution, .udxCredits, .esria { display: none !important; }
+.udxCredits { background: rgba(255,255,255,.88); border-radius: 8px; font-size: 11px; max-width: min(300px, calc(100vw - 90px)); }
+.crbtn { font: inherit; background: transparent; border: 0; padding: 5px 8px; min-height: 28px; color: #1c1917; cursor: pointer; }
+.crlist { padding: 0 8px 6px; max-height: 40vh; overflow-y: auto; } .crlist ul { margin: 0; padding-left: 14px; } .crlist li { margin: 3px 0; }
+.esria { font-size: 9px; line-height: 1; color: #44403c; background: rgba(255,255,255,.55); padding: 1px 2px; border-radius: 2px; letter-spacing: -.1px; margin: 0 4px 2px 0 !important; }
+.leaflet-bottom.leaflet-left .esria { clear: none; float: left; align-self: flex-end; margin: 0 0 1px calc(4px + var(--sal, 0px)) !important; }
+@media (max-width: 700px) {
+  .esria, .leaflet-bottom.leaflet-left .esria { font-size: 6px !important; padding: 1px 1.5px; letter-spacing: -.1px; }
+}
+.leaflet-popup-content-wrapper, .leaflet-tooltip { background: #fff; color: #1c1917; }
+.leaflet-tooltip { padding: 4px 8px; border: 0; border-radius: 6px; box-shadow: 0 1px 4px rgba(0,0,0,.25); }
+
+body.d096 .leaflet-bottom.leaflet-left,
+.leaflet-bottom.leaflet-left { bottom: calc(var(--bot) + 2px) !important; }
+
+/* dex134: #rail2 holds the boundary button and its left-opening row, one gap above #bGlobe.
+   Ultrevote (ge0r9b/v3 live index.html CSS): #rail2 { top: auto !important; bottom: calc(var(--bar) + var(--sab) + var(--gap)); }
+   and .xrow { position: absolute; right: calc(100% + var(--gap)); top: 0; flex-direction: row-reverse; }.
+   Ultredex adds the tab bar (--nav) under the geography bar; --barBottomH is the measured #barBottom height.
+   The 48px term matches :root --btn and centers on the globe inside the taller bar so the gap is --gap above the globe, not the bar top.
+   The Dex filter (#dexBtn) stays in #barSearch. */
+#rail2 { position: fixed; right: calc(var(--gap) + var(--sar)); top: auto !important;
+  bottom: calc(var(--sab) + var(--nav) + (var(--barBottomH, var(--bar)) + var(--btn)) / 2 + var(--gap));
+  display: flex; flex-direction: column; align-items: flex-end; gap: var(--gap); z-index: 1004; }
+body.d096 #rail2 { bottom: calc(var(--sab) + var(--nav) + (var(--barBottomH, calc(var(--bar) + 12px)) + 48px) / 2 + var(--gap)); }
+#rail2:has(#lyrRow:not([hidden])) { z-index: 1012 !important; }
+#rail2 .fmwrap { position: relative; width: var(--btn); height: var(--btn); }
+body.d096 #rail2 .fmwrap { width: 48px; height: 48px; }
+#rail2 .xrow { gap: var(--gap) !important; right: calc(100% + var(--gap)) !important; top: 0 !important; align-items: center; flex-wrap: nowrap; }
+@media (max-width: 700px) {
+  html body #lyrRow.xrow .lbtn {
+    --fit: min(var(--btn), max(36px, calc((100vw - var(--btn) - 6 * var(--gap) - 4px - var(--sal, 0px) - var(--sar, 0px)) / 5)));
+    width: var(--fit) !important; height: var(--fit) !important; min-width: var(--fit) !important; max-width: var(--fit) !important; min-height: var(--fit) !important; max-height: var(--fit) !important; flex: 0 0 var(--fit) !important;
+    aspect-ratio: 1 / 1 !important; align-self: center !important; -webkit-appearance: none !important; appearance: none !important; box-sizing: border-box !important; overflow: hidden !important;
+    margin-top: calc((var(--btn) - var(--fit)) / 2) !important;
+  }
+  body.d096 #lyrRow.xrow .lbtn {
+    --fit: min(48px, max(36px, calc((100vw - 48px - 6 * var(--gap) - 4px - var(--sal, 0px) - var(--sar, 0px)) / 5)));
+    width: var(--fit) !important; height: var(--fit) !important; min-width: var(--fit) !important; max-width: var(--fit) !important; min-height: var(--fit) !important; max-height: var(--fit) !important; flex: 0 0 var(--fit) !important;
+    aspect-ratio: 1 / 1 !important; align-self: center !important; -webkit-appearance: none !important; appearance: none !important; box-sizing: border-box !important; overflow: hidden !important;
+    margin-top: calc((48px - var(--fit)) / 2) !important;
+  }
+}
+
+/* dex134: keep leaflet's right controls clear of #rail2, like Ultrevote .leaflet-top.leaflet-right */
+.leaflet-bottom.leaflet-right, .leaflet-top.leaflet-right {
+  right: calc(var(--gap) * 2 + var(--btn) + var(--sar));
+}
+body.d096 .leaflet-bottom.leaflet-right, body.d096 .leaflet-top.leaflet-right {
+  right: calc(var(--gap) * 2 + 52px + var(--sar));
+}
+
+/* dex134: when the boundary row is open it spans left across a phone; hide credits like Ultrevote body.lyropen .heatlegend */
+html body:has(#lyrRow:not([hidden])) .udxCredits { visibility: hidden; }
+
+/* dex135: keep every round rail / boundary button a circle in WebKit and iOS Safari.
+   Root cause: body.d096 locks min-height/max-height at 52px !important, but the
+   max-width:700px --fit rule only overrode width/height/min-width/max-width.
+   When --fit < 52 (narrower CSS viewport, Display Zoom, or 100vw shorter than 364px),
+   width shrinks and height stays 52, so border-radius:50% paints a tall oval/pill.
+   Chromium QA at 393x852 never hit --fit < 52, so the bug shipped in dex134.
+   Also strip native <button> -webkit-appearance (iOS paints a capsule) and lock
+   aspect-ratio: 1, matching Ultrevote's circle buttons. */
+.rbtn, .xrow .lbtn, #bLyr, #bGlobe, #bSearch {
+  -webkit-appearance: none;
+  appearance: none;
+  aspect-ratio: 1 / 1;
+  align-self: center;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+.rbtn svg, .xrow .lbtn svg, #bLyr svg, #bGlobe svg, #bSearch svg {
+  flex: 0 0 auto;
+  max-width: 60%;
+  max-height: 60%;
+}
+
+/* dex136: Dex filter toggle + hide Directory "[filter institutions]" header
+   row + align floating buttons to one right edge, centre and diameter.
+   Ultrevote convention: 52px circles, 12px gap, 10px trailing inset (--fabRight). */
+body.d096 { --btn: 52px; --fabRight: calc(10px + var(--sar)); }
+
+/* Search / globe were shifted 2px right by a negative margin; rail2 sat on
+   --gap (12px). Put every floating 52px button on the same right edge. */
+body.d096 .v2bar > .rbtn,
+body.d096 #bSearch,
+body.d096 #bGlobe { margin-right: 0 !important; }
+body.d096 #rail2 { right: var(--fabRight) !important; }
+body.d096 .leaflet-bottom.leaflet-right,
+body.d096 .leaflet-top.leaflet-right {
+  right: calc(var(--fabRight) + 52px + var(--gap)) !important;
+}
+
+/* #bInst stays in one fixed slot on the category bar, both on and off.
+   Same 52px box, 3px ring and right edge as #bSearch / #bGlobe / #bLyr. */
+body.d096 #bInst,
+body.d096 #bInst.on,
+body.d096 #bInst:not(.on),
+body.d096.fltfs #bInst,
+body.d096.fltfs #bInst.on,
+body.d096.listv #bInst,
+body.d096.listv #bInst.on,
+body.d096 #bInst:hover,
+body.d096 #bInst:active,
+body.d096 #bInst:focus,
+body.d096 #bInst:focus-visible {
+  position: fixed !important;
+  top: calc(var(--sat) + var(--bar) + var(--gap) + (var(--bar) - 52px) / 2) !important;
+  right: var(--fabRight) !important;
+  left: auto !important;
+  bottom: auto !important;
+  width: 52px !important;
+  height: 52px !important;
+  min-width: 52px !important;
+  max-width: 52px !important;
+  min-height: 52px !important;
+  max-height: 52px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+  border: 3px solid #fff !important;
+  border-radius: 50% !important;
+  outline: none !important;
+  transform: none !important;
+  box-shadow: 0 1px 4px rgba(0,0,0,.28), 0 0 0 1px rgba(0,0,0,.12) !important;
+  z-index: 1210 !important;
+  display: inline-flex !important;
+  flex: 0 0 52px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  line-height: 0 !important;
+  -webkit-appearance: none !important;
+  appearance: none !important;
+  aspect-ratio: 1 / 1 !important;
+  overflow: hidden !important;
+}
+body.d096 #barCat,
+body.d096 #barCat > #fRowCat {
+  padding-right: calc(10px + 52px + 12px + var(--sar)) !important;
+}
+
+/* Directory header: drop the always-visible "[filter institutions]" row.
+   The list starts under search + category. Institution search stays available
+   inside the Dex filter sheet (body.fltfs). */
+body.d096.listv:not(.srchfs):not(.geofs):not(.fltfs) #barGeo {
+  display: none !important;
+}
+/* Collapsed All: the institution field itself is on screen, in the category slot. */
+html body.d096.listv.udxall:not(.srchfs):not(.geofs):not(.fltfs) #barGeo {
+  display: flex !important;
+  top: calc(var(--sat) + var(--bar) + var(--gap)) !important;
+}
+html body.d096.listv.udxall:not(.srchfs):not(.geofs):not(.fltfs) #barCat {
+  display: none !important;
+}
+body.d096.listv:not(.srchfs):not(.geofs) .panel {
+  top: calc(var(--sat) + var(--bar) * 2 + var(--gap) * 2) !important;
+}
+body.d096.listv.subv:not(.srchfs):not(.geofs):not(.fltfs) #barSub {
+  top: calc(var(--sat) + var(--bar) * 2 + var(--gap) * 2 + 2px) !important;
+}
+body.d096.listv.subv:not(.srchfs):not(.geofs):not(.fltfs) .panel {
+  top: calc(var(--sat) + var(--bar) * 3 + var(--gap) * 2 + 2px) !important;
+}
+
+/* Full-screen Dex filter: institution row + category list fill below barCat.
+   #bInst does not move. */
+body.d096.fltfs #barGeo,
+body.d096.listv.fltfs:not(.srchfs):not(.geofs) #barGeo,
+body.d096.listv.fltfs:not(.srchfs):not(.geofs) #barGeo.set {
+  display: flex !important;
+  position: fixed !important;
+  top: calc(var(--sat) + var(--bar) + var(--gap)) !important;
+  left: 0 !important;
+  right: 0 !important;
+  z-index: 1205 !important;
+  padding-right: calc(10px + 48px + 12px + var(--sar)) !important;
+  box-shadow: inset 0 -2px #1c1917 !important;
+}
+body.d096.fltfs #barGeo,
+body.d096.listv.fltfs #barGeo {
+  background: #fff !important;
+}
+/* Beat body.d096 #barCat #catMenu (2 IDs). Absolute+top+bottom inside the
+   64px bar was collapsing the menu to 2px; fixed-to-the-viewport fills the sheet. */
+html body.d096.fltfs #barCat #catMenu,
+html body.d096.listv.fltfs #barCat #catMenu,
+html body.d096.fltfs #catMenu {
+  position: fixed !important;
+  top: calc(var(--sat) + var(--bar) * 2 + var(--gap) * 2) !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: var(--bot) !important;
+  width: auto !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  max-height: none !important;
+  height: auto !important;
+  transform: none !important;
+  margin: 0 !important;
+  z-index: 1200 !important;
+  overflow: auto !important;
+  overscroll-behavior: contain;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background: #fff !important;
+}
+
+.rbtn, .xrow .lbtn, #bLyr, #bGlobe, #bSearch, #bInst {
+  -webkit-appearance: none;
+  appearance: none;
+  aspect-ratio: 1 / 1;
+  align-self: center;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+#bInst svg {
+  flex: 0 0 auto;
+  max-width: 60%;
+  max-height: 60%;
+}
+
+/* dex137: Dex filter hierarchy fields (industry/category, parent, subsidiary)
+   + Ultrevote-style list alignment (icon column, shared name edge, single-line names).
+   Keeps the dex136 Dex filter toggle, fixed #bInst slot, and hidden Directory
+   "[filter institutions]" header row. */
+
+/* Stacked hierarchy fields in the full-screen Dex filter. */
+body.d096.listv.fltfs:not(.srchfs):not(.geofs) .panel {
+  top: calc(var(--sat) + var(--bar) * 2 + var(--gap) * 2) !important;
+}
+body.d096.listv.fltfs.subv:not(.srchfs):not(.geofs) #barSub {
+  display: flex !important;
+  top: calc(var(--sat) + var(--bar) * 2 + var(--gap)) !important;
+  z-index: 1205 !important;
+  padding-right: calc(10px + var(--sar)) !important;
+  box-shadow: inset 0 -2px #1c1917 !important;
+  background: #fff !important;
+}
+body.d096.listv.fltfs.subv:not(.srchfs):not(.geofs) .panel {
+  top: calc(var(--sat) + var(--bar) * 3 + var(--gap) * 2) !important;
+}
+/* When the subsidiary field is stacked, keep #catMenu under all three hierarchy bars. */
+html body.d096.fltfs.subv #barCat #catMenu,
+html body.d096.listv.fltfs.subv #barCat #catMenu,
+html body.d096.fltfs.subv #catMenu {
+  top: calc(var(--sat) + var(--bar) * 3 + var(--gap) * 2) !important;
+}
+
+body.d096.fltfs #barSub:before { display: none !important; }
+
+/* instX: clear the parent field and widen to the category/industry above. */
+body.d096 #instX {
+  flex: 0 0 32px;
+  width: 32px;
+  height: 32px;
+  margin: 0 4px 0 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #444;
+  cursor: pointer;
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+body.d096 #barGeo.hasorg #instX,
+body.d096.fltfs #barGeo.hasorg #instX {
+  display: none !important;
+}
+body.d096 #instX:before { content: "\00d7"; font-size: 22px; line-height: 1; }
+
+/* Full-screen Dex filter lists: one icon column, one name edge, single-line names.
+   12px row inset, 30px icon (x=12..42), 12px gap, name at x=54. */
+body.d096.fltfs #catMenu .mi,
+body.d096.fltfs #catMenu .mi.child,
+body.d096.fltfs #catMenu .mi.lvl2,
+body.d096.fltfs #catMenu .mi.back,
+body.d096 #barCat #catMenu .mi,
+body.d096 #barCat #catMenu .mi.child,
+body.d096 #barCat #catMenu .mi.lvl2,
+body.d096 #orgMenu li.mi,
+body.d096.fltfs #list li,
+body.d096.fltfs #list li.georow,
+body.d096.fltfs #listExtra li,
+body.d096.fltfs #locList .lrow {
+  display: flex !important;
+  align-items: center !important;
+  gap: 0 !important;
+  min-height: 52px;
+  margin: 0 !important;
+  padding: 0 calc(10px + 52px + 12px + var(--sar)) 0 12px !important;
+  box-sizing: border-box !important;
+  text-align: left;
+}
+body.d096.fltfs #locList .lrow { height: 52px; }
+body.d096.fltfs #locList .rk { display: none !important; width: 0 !important; min-width: 0 !important; margin: 0 !important; padding: 0 !important; overflow: hidden !important; }
+
+body.d096.fltfs #catMenu .mi .oic,
+body.d096.fltfs #catMenu .mi .oic.bk,
+body.d096 #barCat #catMenu .mi .oic,
+body.d096 #orgMenu li.mi .oic,
+body.d096.fltfs #list li .th,
+body.d096.fltfs #list li .th.org,
+body.d096.fltfs #list li.georow .th,
+body.d096.fltfs #listExtra li .th,
+body.d096.fltfs #locList .lrow .th,
+body.d096.fltfs #locList .lrow .th.org {
+  flex: 0 0 30px !important;
+  width: 30px !important;
+  min-width: 30px !important;
+  max-width: 30px !important;
+  height: 30px !important;
+  margin: 0 12px 0 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border-radius: 0 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-shadow: none !important;
+}
+body.d096.fltfs #catMenu .mi .oic.bk {
+  font-size: 20px;
+  color: #1c1917;
+  line-height: 1;
+}
+body.d096.fltfs #catMenu .mi .oic img,
+body.d096 #orgMenu li.mi .oic img,
+body.d096.fltfs #list li .th img,
+body.d096.fltfs #list li.georow .th img,
+body.d096.fltfs #locList .lrow .th img {
+  max-width: 30px !important;
+  max-height: 30px !important;
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain;
+  display: block;
+}
+
+body.d096.fltfs #catMenu .mi .lbl,
+body.d096 #barCat #catMenu .mi .lbl,
+body.d096 #orgMenu li.mi .nm,
+body.d096.fltfs #list li .nm,
+body.d096.fltfs #list li.georow .nm,
+body.d096.fltfs #listExtra li .nm,
+body.d096.fltfs #locList .lrow .nm {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-weight: 400;
+  font-size: 16px;
+  color: #1c1917;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+body.d096.fltfs #catMenu .mi.on .lbl,
+body.d096.fltfs #list li .nm { font-weight: 400; }
+body.d096.fltfs #catMenu .mi.on { font-weight: 700; box-shadow: inset 4px 0 #111; }
+
+/* Name column stays put; don't indent children or reserve a number gutter. */
+body.d096.fltfs #catMenu .mi.child,
+body.d096.fltfs #catMenu .mi.lvl2,
+body.d096 #barCat #catMenu .mi.child,
+body.d096 #barCat #catMenu .mi.lvl2 { padding-left: 12px !important; }
+body.d096.fltfs #list li:before,
+body.d096.fltfs #list li.gs:before { content: none !important; width: 0 !important; min-width: 0 !important; flex: 0 0 0 !important; }
+
+body.d096.fltfs #catMenu .mi .n,
+body.d096.fltfs #list li .sub,
+body.d096.fltfs #locList .lrow .sub,
+body.d096 #orgMenu li.mi .n {
+  color: #78716c;
+  font-variant-numeric: tabular-nums;
+  flex: 0 0 auto;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 42%;
+  padding-left: 12px;
+  font-size: 13px;
+}
+body.d096.fltfs #list li .sub,
+body.d096.fltfs #locList .lrow .sub { font-size: .85em; max-width: none; }
+/* The name itself stays one line; keep the subtitle on one line too. */
+body.d096.fltfs #list li .meta,
+body.d096.fltfs #locList .lrow .meta,
+body.d096.fltfs #listExtra li .meta {
+  min-width: 0;
+  flex: 1 1 auto;
+  overflow: hidden;
+}
+body.d096.fltfs #catMenu .mi .dr,
+body.d096.fltfs #list li .dr {
+  color: #a8a29e;
+  padding-left: 16px;
+  font-size: 20px;
+  flex: 0 0 auto;
+  line-height: 1;
+}
+
+body.d096.fltfs #catMenu .mh,
+body.d096 #barCat #catMenu .mh {
+  padding: 12px 16px 6px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: #57534e;
+  background: none;
+}
+body.d096.fltfs #catMenu .empty { display: none !important; }
+
+body.d096.fltfs #catMenu .mi.on,
+body.d096 #barCat #catMenu .mi.on,
+body.d096.fltfs #flt .menu .mi.on {
+  box-shadow: none !important;
+}
+
+
+/* dex138: category/industry/institution row icons in the 30x22 column */
+body.d096.fltfs #catMenu .mi .oic svg,
+body.d096 #barCat #catMenu .mi .oic svg,
+body.d096.fltfs #list li .th svg,
+body.d096.fltfs #locList .lrow .th svg,
+body.d096 #orgMenu li.mi .oic svg {
+  width: 22px !important;
+  height: 22px !important;
+  max-width: 22px !important;
+  max-height: 22px !important;
+  display: block;
+  color: #1c1917;
+  flex: 0 0 22px;
+}
+body.d096.fltfs #catMenu .mi .oic svg[fill="none"],
+body.d096 #barCat #catMenu .mi .oic svg[fill="none"] {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* dex139: the map-view rail sat on --gap (12px) while every
+   other floating button uses --fabRight (10px), leaving it 2px left.
+   Put #rail on the same right edge as search, filter, boundaries and globe. */
+body.d096 #rail { right: var(--fabRight) !important; }
+
+/* dex141: Directory list-view cleanup from G's iPhone markup.
+   Map view, Dex filter, and floating-button slots are otherwise unchanged. */
+body.d096.listv #locList .rk {
+  display: none !important;
+  width: 0 !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+}
+body.d096.listv #rail2 {
+  display: none !important;
+}
+body.d096.listv #thCat {
+  display: none !important;
+  width: 0 !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+}
+
+/* dex143: when an org is selected, put its list-row logo in the old hamburger slot
+   and left-align it with the location-row icons below. */
+body.d096.listv #thCat.hasorg {
+  display: inline-flex !important;
+  flex: 0 0 40px !important;
+  width: 40px !important;
+  min-width: 40px !important;
+  max-width: 40px !important;
+  height: 40px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: visible !important;
+  background: transparent !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+body.d096.listv #thCat.hasorg .dic.logo img,
+body.d096.listv #thCat.hasorg .dic.logo.loclogo img {
+  width: 36px !important;
+  height: 36px !important;
+  object-fit: contain;
+  background: transparent;
+  filter: none;
+  box-shadow: none;
+  display: block;
+}
+
+/* Keep the Companies field; drop the subsidiary/count row in list view
+   (not in the Dex filter sheet) and don't leave a gap above the list. */
+body.d096.listv.subv:not(.srchfs):not(.geofs):not(.fltfs) #barSub {
+  display: none !important;
+}
+body.d096.listv.subv:not(.srchfs):not(.geofs):not(.fltfs) .panel {
+  top: calc(var(--sat) + var(--bar) * 2 + var(--gap) * 2) !important;
+}
+
+/* udx-filter-subtext: filter option rows show the icon or logo and the name.
+   Grey counts, ids, and subtitles (.n) are not drawn. The row stays one line,
+   so its height is the name line rather than a name plus a second grey line. */
+.menu .mi .n,
+#geofs li .n,
+#geofs .mi .n,
+#geofs .gsel .n,
+#orgMenu li .n,
+#orgMenu .mi .n {
+  display: none !important;
+}
+
+/* dex149: on a phone the globe covers the last rows of the directory and the
+   store list (Starbucks OWA's city sits under the button and cannot be tapped).
+   Scroll room is the 52px button, the gap above it, and the home-indicator inset.
+   The list-view bar is only that tall, so this padding is not hidden under a
+   taller bar. Desktop (900px and up) is unchanged. */
+@media (max-width: 899px) {
+  body.d096.listv.sheeton:not(.locopen):not(.fltfs):not(.srchfs):not(.geofs) #barBottom {
+    min-height: calc(52px + var(--gap)) !important;
+  }
+  body.d096.listv.sheeton:not(.locopen):not(.fltfs):not(.srchfs):not(.geofs) .panel {
+    bottom: calc(var(--sab) + var(--nav) + 52px + var(--gap)) !important;
+  }
+  body.d096.listv.sheeton:not(.locopen):not(.fltfs):not(.srchfs):not(.geofs) #list,
+  body.d096.listv.sheeton:not(.locopen):not(.fltfs):not(.srchfs):not(.geofs) #listExtra,
+  body.d096.listv.sheeton:not(.locopen):not(.fltfs):not(.srchfs):not(.geofs) #listExtra ol,
+  body.d096.listv.sheeton:not(.locopen):not(.fltfs):not(.srchfs):not(.geofs) #locList {
+    padding-bottom: calc(52px + var(--gap) + env(safe-area-inset-bottom, 0px)) !important;
+  }
+}
+
+/* dex150: central Dex tab. A few strokes in the same 24 box as the other nav
+   icons, colored with currentColor. The placeholder uses the same sheet card
+   as Saved and News. */
+#navTabs.v3 .nt[data-tab="dex"] svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+body.d096 #dexView .psec {
+  background: #fff;
+  margin: 0 0 12px;
+  border: 0;
+}
+
+/* dex163: the six Directory map institution-type circles match Ultrevote's
+   default round menu buttons and do not shrink on a narrow phone.
+   Ultrevote https://v3.ge0r9b.workers.dev (build 202611191529):
+     :root { --btn: 48px; --gap: 8px }                         (line 109)
+     .rbtn { width/height: var(--btn); border: 3px solid #fff } (line 123)
+     .rbtn svg { width: 55%; height: 55% }                      (line 125)
+     .xrow .lbtn, #bLyr { width/height: var(--btn) } and
+     .xrow { gap: var(--gap) }                                  (line 631)
+   The anchor (#bLyr) is the same 48px circle so the option pinned over it
+   matches the other five. Search, globe, and the Dex filter stay 52px.
+   The boundaries button keeps their right edge, and its bottom edge stays
+   on the same baseline, so the gap above the globe does not change.
+   8px gaps fit six 48px circles once the viewport is at least 338px
+   (6*48 + 5*8 + 10). At 320px that is 18px past the screen, so under 360px
+   the open row uses an even 4px gap and a 4px right inset
+   (6*48 + 5*4 + 4 = 312, 8px left). */
+body.d096 #rail2 .fmwrap,
+body.d096 #rail2 #bLyr,
+body.d096 #rail2 #bLyr.on,
+body.d096 #rail2 #bLyr:not(.on),
+body.d096 #lyrRow.xrow .lbtn,
+body.d096 #lyrRow.xrow .lbtn.on,
+body.d096 #lyrRow.xrow .lbtn:not(.on),
+body.d096 #lyrRow.xrow .lbtn.round-slot {
+  width: 48px !important;
+  height: 48px !important;
+  min-width: 48px !important;
+  max-width: 48px !important;
+  min-height: 48px !important;
+  max-height: 48px !important;
+  flex: 0 0 48px !important;
+  flex-shrink: 0 !important;
+  aspect-ratio: 1 / 1 !important;
+  box-sizing: border-box !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border-radius: 50% !important;
+}
+body.d096 #lyrRow.xrow .lbtn svg {
+  width: 55% !important;
+  height: 55% !important;
+  max-width: 55% !important;
+  max-height: 55% !important;
+  flex: 0 0 auto !important;
+}
+body.d096 #rail2 #lyrRow.xrow {
+  gap: 8px !important;
+  right: calc(100% + 8px) !important;
+}
+body.d096 #lyrRow .lbtn.round-slot {
+  position: fixed !important;
+}
+@media (max-width: 359px) {
+  body.d096 #rail2:has(#lyrRow:not([hidden])) {
+    right: calc(4px + var(--sar, 0px)) !important;
+  }
+  body.d096 #rail2 #lyrRow.xrow {
+    gap: 4px !important;
+    right: calc(100% + 4px) !important;
+  }
+}
+
+/* dex180: Ultrevote geo silhouettes are 30 by 22. The bar thumb rule
+   draws every svg in a .th at 22px, which would squash them. */
+body.d096 #th3 .cic.geo.uv svg,
+body.d096 #thG .oic.uv svg,
+body.d096 #geofs .oic.uv svg,
+body.d096 #geoMenu .oic.uv svg {
+  width: 30px;
+  height: 22px;
+}
+
+/* dex222: Census / Esri credit in the profile info block, not on the map. */
+#udxInfo .crline { margin: 0 0 6px; font-size: .92em; }
+#udxInfo .crlist { padding: 0; max-height: none; overflow: visible; }
+#udxInfo .crlist ul { margin: 0; padding-left: 18px; }
+#udxInfo .crlist li { margin: 3px 0; }
+#udxInfo .crline a, #udxInfo .crlist a { color: #1d4ed8; }
+
+/* dex223: the institution field is the only text input in its picker.
+   The place field stays out of that sheet. Suggestions sit under the
+   field and scroll inside the list, including while the keyboard is open. */
+body.d096.fltfs #barBottom > .fieldwrap {
+  display: none !important;
+}
+body.d096.fltfs #bGlobe {
+  margin-left: auto !important;
+}
+/* dex256: fltfs stays on in Directory so a held institution keeps its name
+   beside the logo. That same class is the full-screen filter sheet, and
+   this lock is what lets suggestions scroll inside #list. Location rows
+   (body.locv) virtualise only on #panel scroll, so the lock stops there. */
+body.d096.fltfs:not(.locv) .panel {
+  overflow: hidden !important;
+  display: flex !important;
+  flex-direction: column !important;
+  bottom: max(var(--bot), var(--udxKb, 0px)) !important;
+}
+body.d096.fltfs:not(.locv) #listView {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+body.d096.fltfs:not(.locv) #list {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+body.d096.fltfs #list li.act {
+  background: #f5f5f4;
+}
+/* dex282: parent row takes the search slot. #bInst stays on row 2.
+   Every header and list row shares a 30px gutter and text at x = 54px. */
+body.d096.fltfs:not(.srchfs) #barSearch { display: none !important; }
+body.d096.fltfs #barCat {
+  display: flex !important;
+  top: var(--sat) !important;
+  z-index: 1206 !important;
+  background: #fff !important;
+}
+html body.d096:not(.srchfs) #barSearch,
+html body.d096 #barCat > #fRowCat,
+html body.d096 #barGeo,
+html body.d096 #barSub {
+  padding-left: calc(12px + var(--sal)) !important;
+  gap: 0 !important;
+}
+html body.d096 #catBtn.fbtn,
+html body.d096 #fRowCat .fbtn {
+  padding: 0 !important;
+  position: relative;
+}
+html body.d096 #catBtn.fbtn:before,
+html body.d096 #fRowCat .fbtn:before,
+html body.d096 #fRowTag .fbtn:before {
+  content: none !important;
+  display: none !important;
+}
+html body.d096:not(.srchfs) #barSearch > #th1,
+html body.d096 #barCat #thCat,
+html body.d096 #barGeo > #th2,
+html body.d096 #barSub > #thSub {
+  display: inline-flex !important;
+  flex: 0 0 30px !important;
+  width: 30px !important;
+  min-width: 30px !important;
+  max-width: 30px !important;
+  height: 30px !important;
+  margin: 0 12px 0 0 !important;
+  padding: 0 !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+html body.d096:not(.srchfs) #barSearch > #th1 img,
+html body.d096 #th2 img,
+html body.d096 #thCat img,
+html body.d096 #thSub img {
+  width: 30px !important;
+  height: 30px !important;
+  max-width: 30px !important;
+  max-height: 30px !important;
+  object-fit: contain !important;
+  background: transparent !important;
+}
+html body.d096 #thCat svg,
+html body.d096 #thSub svg,
+html body.d096 #barSearch > #th1 svg {
+  width: 22px !important;
+  height: 22px !important;
+  max-width: 22px !important;
+  max-height: 22px !important;
+}
+html body.d096 #instX,
+html body.d096 #barGeo.hasorg #instX,
+html body.d096.fltfs #barGeo.hasorg #instX {
+  display: none !important;
+}
+html body.d096.fltfs #subN { display: none !important; }
+html body.d096 #barSub { position: relative; }
+html body.d096 #subQ {
+  position: absolute;
+  left: 54px;
+  right: calc(10px + var(--udx-circle, 48px) + 12px + var(--sar));
+  top: 0;
+  height: 100%;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  font-size: 17px;
+  font-weight: 500;
+  color: #78716c;
+  padding: 0;
+  margin: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+html body.d096 #barSub.typing #subQ { opacity: 1; pointer-events: auto; }
+html body.d096 #barSub.typing #subLbl { visibility: hidden; }
+html body.d096 #dq::placeholder,
+html body.d096 #subQ::placeholder { color: #a8a29e; font-weight: 500; }
+html body.d096.fltfs #list,
+html body.d096.fltfs #locList,
+html body.d096.fltfs #catMenu { background: #f0f0f0 !important; }
+html body.d096.fltfs #list li { min-height: 64px; background: #fff; }
+html body.d096.fltfs #barCat #catMenu .mi,
+html body.d096.fltfs #catMenu .mi,
+html body.d096.fltfs #list > li {
+  height: 64px !important;
+  min-height: 64px !important;
+  max-height: 64px !important;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  box-sizing: border-box !important;
+}
+html body.d096.fltfs #locList .lrow {
+  height: 52px !important;
+  min-height: 52px !important;
+  max-height: 52px !important;
+  padding-left: 54px !important;
+}
+html body.d096.fltfs #barCat #catMenu .mh,
+html body.d096.fltfs #catMenu .mh,
+html body.d096.fltfs #barCat #catMenu .mi[data-a="all"],
+html body.d096.fltfs #catMenu .mi[data-a="all"] { display: none !important; }
+html body.d096.fltfs #barCat #catMenu .mi .n,
+html body.d096.fltfs #catMenu .mi .n { display: none !important; }
+html body.d096.fltfs #list li .n,
+html body.d096.fltfs #list li .dr {
+  margin-left: 0;
+}
+html body.d096.fltfs #list li .n { white-space: nowrap; }
+html body.d096.fltfs #ptsNote { display: none !important; }
+html body.d096.fltfs #list li .dr { padding-left: 8px; }
+/* ?embed=1: nav#navTabs is omitted from the DOM. --nav:0 sits #barBottom, #rail2, and the sheet on the safe area. */
+html.udx-embed { --nav: 0px; --navTotal: 0px; }
+/* Directory only. Saved, News, and Dex never render. An open entity still uses #profile. */
+html.udx-embed #savedView,
+html.udx-embed #newsView,
+html.udx-embed #dexView {
+  display: none !important;
+}
+
+/* The --gap between the directory search bar and the institution (or category)
+   bar was transparent, so map tiles showed through. The search bar grows across
+   that strip and stays opaque, with a hairline at the seam. The next bar's top
+   is unchanged, so #bInst keeps its locked slot. */
+body.d096 #barSearch {
+  height: calc(var(--bar) + var(--gap)) !important;
+  min-height: calc(var(--bar) + var(--gap)) !important;
+  padding-bottom: var(--gap) !important;
+  background: #fff !important;
+  box-shadow: inset 0 -1px rgba(28, 25, 23, .18) !important;
+}
+body.d096 #barGeo,
+body.d096 #barCat {
+  background: #fff !important;
+}
+
+/* #rail2 circles match :root --btn (48px). The anchor box is fixed, and the
+   opening row is absolute, so expanding Boundaries or the location layer
+   (Dots / Heat map / Bubbles) cannot move any anchor on a 390px phone. */
+html body.d096.d096 #rail2,
+html body.d096.d096 #rail2:has(#lyrRow:not([hidden])) {
+  top: auto !important;
+  right: var(--fabRight, calc(10px + var(--sar, 0px))) !important;
+  bottom: calc(var(--sab) + var(--nav) + (var(--barBottomH, calc(var(--bar) + 12px)) + 48px) / 2 + 8px) !important;
+  width: 48px !important;
+  height: 48px !important;
+  min-width: 48px !important;
+  max-width: 48px !important;
+  min-height: 48px !important;
+  max-height: 48px !important;
+  transform: none !important;
+}
+@media (max-width: 899px) {
+  html body.d096.d096 #rail2,
+  html body.d096.d096 #rail2:has(#lyrRow:not([hidden])) {
+    bottom: calc(var(--bot) + 23px) !important;
+  }
+}
+@media (max-width: 359px) {
+  html body.d096.d096 #rail2:has(#lyrRow:not([hidden])) {
+    right: calc(4px + var(--sar, 0px)) !important;
+  }
+}
+html body.d096.d096 #rail2 .fmwrap,
+html body.d096.d096 #rail2 #bLyr,
+html body.d096.d096 #rail2 #bLyr.on,
+html body.d096.d096 #rail2 #bLyr:not(.on),
+html body.d096.d096 #lyrRow.xrow .lbtn,
+html body.d096.d096 #lyrRow.xrow .lbtn.on,
+html body.d096.d096 #lyrRow.xrow .lbtn:not(.on),
+html body.d096.d096 #lyrRow.xrow .lbtn.round-slot,
+html body.d096.d096 #dexLyr,
+html body.d096.d096 #dexLyr .crow,
+html body.d096.d096 #dexLyr #dexLyrBtn,
+html body.d096.d096 #dexLyr #dexLyrBtn.on,
+html body.d096.d096 #dexLyr #dexLyrBtn:not(.on),
+html body.d096.d096 #dexLyr .copts .opt,
+html body.d096.d096 #dexLyr .copts .opt.on,
+html body.d096.d096 #dexLyr .copts .opt:not(.on) {
+  width: 48px !important;
+  height: 48px !important;
+  min-width: 48px !important;
+  max-width: 48px !important;
+  min-height: 48px !important;
+  max-height: 48px !important;
+  flex: 0 0 48px !important;
+  flex-shrink: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  aspect-ratio: 1 / 1 !important;
+  box-sizing: border-box !important;
+  border-radius: 50% !important;
+  transform: none !important;
+}
+html body.d096.d096 #rail2 .xrow,
+html body.d096.d096 #rail2 #lyrRow.xrow {
+  position: absolute !important;
+  top: 0 !important;
+  margin-top: 0 !important;
+}
+html body #dexLyr .copts,
+html body #dexLyr.open .copts {
+  transform: none !important;
+}
+
+/* Directory list, outside the filter sheet: a selected institution is row 2
+   (logo + name + #bInst), the same bar the map already shows. The category
+   row stays for a category with no institution, and it keeps that category's
+   icon rather than a brand mark. */
+html body.d096.listv.orgsel:not(.srchfs):not(.geofs):not(.fltfs) #barGeo {
+  display: flex !important;
+  top: calc(var(--sat) + var(--bar) + var(--gap)) !important;
+}
+html body.d096.listv.orgsel:not(.srchfs):not(.geofs):not(.fltfs) #barCat {
+  display: none !important;
+}
+
+/* Location rows carry no icon (the gutter is reserved, not a logo). The
+   filter sheet already pads them to x=54. List view opened from the map,
+   the directory, or after closing #bInst was still on the 12px row inset,
+   so Phoenix / Surprise / Glendale sat on the left edge. */
+html body.d096 #locList .lrow {
+  gap: 0 !important;
+  padding-left: 54px !important;
+}
+html body.d096.listv #locList .rk,
+html body.d096.locv #locList .rk {
+  display: none !important;
+  width: 0 !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+}
+
+/* Plain directory list (filter sheet closed): the 40px thumb plus the 12px
+   gap put names at x=64. The sheet already uses a 30px mark, so the same
+   mark lines category and company names up at x=54. */
+html body.d096.listv:not(.fltfs) #list > li .th,
+html body.d096.listv:not(.fltfs) #list > li.georow .th {
+  flex: 0 0 30px !important;
+  width: 30px !important;
+  min-width: 30px !important;
+  max-width: 30px !important;
+  height: 30px !important;
+}
+html body.d096.listv:not(.fltfs) #list > li .th img,
+html body.d096.listv:not(.fltfs) #list > li.georow .th img {
+  max-width: 30px !important;
+  max-height: 30px !important;
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain;
+}

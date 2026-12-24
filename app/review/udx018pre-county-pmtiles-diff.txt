@@ -1,0 +1,17 @@
+tiles: 21999 old, 21999 new; byte-identical 21918; tiles with layer/feature-count differences 0; features with geometry/id/type differences 0
+property differences by key: {'name': 259}; unique (key, old, new): 17
+  name: 'DoÃ±a Ana' -> 'Doña Ana' (43 tile features)
+  name: 'MayagÃ¼ez' -> 'Mayagüez' (23 tile features)
+  name: 'Juana DÃ\xadaz' -> 'Juana Díaz' (16 tile features)
+  name: 'AÃ±asco' -> 'Añasco' (15 tile features)
+  name: 'RincÃ³n' -> 'Rincón' (14 tile features)
+  name: 'PeÃ±uelas' -> 'Peñuelas' (14 tile features)
+  name: 'GuÃ¡nica' -> 'Guánica' (14 tile features)
+  name: 'BayamÃ³n' -> 'Bayamón' (13 tile features)
+  name: 'RÃ\xado Grande' -> 'Río Grande' (13 tile features)
+  name: 'San SebastiÃ¡n' -> 'San Sebastián' (12 tile features)
+  name: 'San GermÃ¡n' -> 'San Germán' (12 tile features)
+  name: 'Las MarÃ\xadas' -> 'Las Marías' (12 tile features)
+  name: 'ManatÃ\xad' -> 'Manatí' (12 tile features)
+  name: 'CataÃ±o' -> 'Cataño' (12 tile features)
+  name: 'CanÃ³vanas' -> 'Canóvanas' (12 tile features)

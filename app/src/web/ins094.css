@@ -1,0 +1,36 @@
+/* dex094: Ultrevote v3 #tabBarCss look (ge0r9b/v3 PR #59 @ e01514dd) on PR #6's #navTabs grid of five equal cells.
+   Solid black bar; inactive tabs #8e8e93, active tab #fff; filled 24px glyph over a 500 10px label; 48px row; the bar alone pads
+   for the home indicator. Position, z-index, the empty centre cell and srchfs hiding stay PR #6's. */
+:root { --navTotal: calc(var(--nav) + var(--sab)); }
+#navTabs.v3 { background: #000; color: #8e8e93; border-top: 0; min-height: var(--navTotal); padding: 0 var(--sar) var(--sab) var(--sal); }
+#navTabs.v3 .nt { flex-direction: column; gap: 2px; min-height: var(--nav); padding: 0; color: #8e8e93; font: 500 10px/1.15 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+#navTabs.v3 .nt.on { color: #fff; font-weight: 500; }
+#navTabs.v3 .nt svg { width: 24px; height: 24px; display: block; fill: currentColor; }
+#navTabs.v3 .nt:focus-visible { outline: 2px solid #fff; outline-offset: -3px; border-radius: 8px; }
+/* Insights: inline in Directory (under the list header) and on profiles */
+.dxins { border-bottom: 1px solid #eee; }
+.insbtn { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 44px; padding: 6px 14px; border: 0; background: #fff; cursor: pointer; text-align: left; font-size: .9em; }
+.insbtn svg { flex: 0 0 18px; width: 18px; height: 18px; fill: none; stroke: #111; stroke-width: 2.2; stroke-linecap: round; }
+.insbtn .lbl { font-weight: 600; }
+.insbtn .muted { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: .9em; }
+.insbtn .car { flex: 0 0 auto; transition: transform .15s; }
+.dxins.open .insbtn .car { transform: rotate(180deg); }
+.insbody { padding: 0 14px 12px; font-size: .9em; max-width: 760px; }
+.ins h2 { font-size: .78em; text-transform: uppercase; letter-spacing: .06em; color: #777; margin: 12px 0 6px; }
+.iscope { margin: 2px 0 8px; color: #444; }
+.itot { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 4px; }
+.itot > div { flex: 1 1 90px; min-width: 0; border: 1px solid #eee; border-radius: 10px; padding: 6px 10px; }
+.itot b { display: block; font-size: 1.15em; }
+.itot span { display: block; color: #777; font-size: .85em; line-height: 1.25; }
+.ich h3 { font-size: .78em; text-transform: uppercase; letter-spacing: .06em; color: #777; margin: 14px 0 4px; font-weight: 600; }
+.bars { list-style: none; margin: 0; padding: 0; }
+.bars.clip > li.extra { display: none; }
+.bars .brow { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto 6px; column-gap: 8px; row-gap: 3px; width: 100%; min-height: 40px; padding: 5px 6px; border: 0; border-radius: 8px; background: none; text-align: left; font: inherit; color: inherit; align-content: center; }
+.bars button.brow { cursor: pointer; }
+.bars button.brow:hover { background: #f5f5f4; }
+.bars li.on .brow { background: #eef2ff; font-weight: 600; }
+.bars .bl { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bars .bn { color: #555; font-variant-numeric: tabular-nums; }
+.bars .bb { grid-column: 1 / -1; height: 6px; border-radius: 3px; background: #f0efee; overflow: hidden; }
+.bars .bb i { display: block; height: 100%; background: #111; border-radius: 3px; }
+.imore { min-height: 36px; margin: 6px 0 0 6px; font-size: .85em; }

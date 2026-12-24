@@ -1,0 +1,201 @@
+{
+ "old": "udx028",
+ "new": "udx029",
+ "ledger": "../fixes/ledger-main-20261029.tsv",
+ "listing_added": {
+  "n": 0,
+  "by_kind": {},
+  "by_ledger_country": {},
+  "by_old_country": {}
+ },
+ "listing_removed": {
+  "n": 0,
+  "by_kind": {},
+  "ids": []
+ },
+ "listing_changed": {
+  "ids": 30,
+  "by_field": {
+   "p": 30,
+   "c": 30
+  },
+  "by_field_ledger": {
+   "p": {
+    "fixes-20261029:country:country_from_zz": 20,
+    "exporter brand rule (parent brand's country)": 10
+   },
+   "c": {
+    "fixes-20261029:country:country_from_zz": 20,
+    "exporter brand rule (parent brand's country)": 10
+   }
+  },
+  "examples": {
+   "p": [
+    {
+     "id": "wikidata:Q105702054",
+     "old": "",
+     "new": "United States"
+    },
+    {
+     "id": "wikidata:Q11236082",
+     "old": "",
+     "new": "Japan"
+    },
+    {
+     "id": "wikidata:Q112922067",
+     "old": "",
+     "new": "United States"
+    },
+    {
+     "id": "wikidata:Q115350320",
+     "old": "",
+     "new": "United States"
+    },
+    {
+     "id": "wikidata:Q115350331",
+     "old": "",
+     "new": "United States"
+    },
+    {
+     "id": "wikidata:Q119405196",
+     "old": "",
+     "new": "United States"
+    }
+   ],
+   "c": [
+    {
+     "id": "wikidata:Q105702054",
+     "old": null,
+     "new": "us"
+    },
+    {
+     "id": "wikidata:Q11236082",
+     "old": null,
+     "new": "jp"
+    },
+    {
+     "id": "wikidata:Q112922067",
+     "old": null,
+     "new": "us"
+    },
+    {
+     "id": "wikidata:Q115350320",
+     "old": null,
+     "new": "us"
+    },
+    {
+     "id": "wikidata:Q115350331",
+     "old": null,
+     "new": "us"
+    },
+    {
+     "id": "wikidata:Q119405196",
+     "old": null,
+     "new": "us"
+    }
+   ]
+  }
+ },
+ "profiles_added": {
+  "n": 0
+ },
+ "profiles_removed": {
+  "n": 0,
+  "ids": []
+ },
+ "profiles_changed": {
+  "ids": 30,
+  "by_field": {
+   "country": 30,
+   "place": 30,
+   "country_name": 30
+  },
+  "by_field_ledger": {
+   "country": {
+    "fixes-20261029:country:country_from_zz": 20,
+    "exporter brand rule (parent brand's country)": 10
+   },
+   "place": {
+    "fixes-20261029:country:country_from_zz": 20,
+    "exporter brand rule (parent brand's country)": 10
+   },
+   "country_name": {
+    "fixes-20261029:country:country_from_zz": 20,
+    "exporter brand rule (parent brand's country)": 10
+   }
+  },
+  "examples": {
+   "country": [
+    {
+     "id": "wikidata:Q105702054",
+     "old": "None",
+     "new": "us"
+    },
+    {
+     "id": "wikidata:Q11236082",
+     "old": "None",
+     "new": "jp"
+    },
+    {
+     "id": "wikidata:Q112922067",
+     "old": "None",
+     "new": "us"
+    },
+    {
+     "id": "wikidata:Q115350320",
+     "old": "None",
+     "new": "us"
+    }
+   ],
+   "place": [
+    {
+     "id": "wikidata:Q105702054",
+     "old": "",
+     "new": "United States"
+    },
+    {
+     "id": "wikidata:Q11236082",
+     "old": "",
+     "new": "Japan"
+    },
+    {
+     "id": "wikidata:Q112922067",
+     "old": "",
+     "new": "United States"
+    },
+    {
+     "id": "wikidata:Q115350320",
+     "old": "",
+     "new": "United States"
+    }
+   ],
+   "country_name": [
+    {
+     "id": "wikidata:Q105702054",
+     "old": "None",
+     "new": "United States"
+    },
+    {
+     "id": "wikidata:Q11236082",
+     "old": "None",
+     "new": "Japan"
+    },
+    {
+     "id": "wikidata:Q112922067",
+     "old": "None",
+     "new": "United States"
+    },
+    {
+     "id": "wikidata:Q115350320",
+     "old": "None",
+     "new": "United States"
+    }
+   ]
+  }
+ },
+ "changed_ids_without_ledger_row": [],
+ "unexplained": {
+  "listing": {},
+  "profiles": {}
+ }
+}

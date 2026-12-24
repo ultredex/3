@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.*
+.neon
+# udx.033: precompressed variants are generated at build time (tools/build_web.mjs, tools/precompress.mjs), never committed
+public/**/*.br
+public/*.gz
+public/lib/*.gz

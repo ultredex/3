@@ -1,0 +1,2 @@
+church_id,level,denomination,name,parent_id,country,state,city,states_covered,website,source_url
+church:tec-bethlehem,diocese,episcopal,Episcopal Diocese of Bethlehem,church:tec-province-iii,US,PA,Bethlehem,PA,https://www.diobeth.org/,https://www.episcopalassetmap.org/dioceses

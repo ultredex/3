@@ -1,0 +1,14 @@
+{
+ "old": "udx015",
+ "new": "udx018pre",
+ "identical": 941,
+ "changed": 55,
+ "binary_changed": [
+  "tiles/county_2024.pmtiles"
+ ],
+ "only_old": [],
+ "only_new": [],
+ "non_string_differences": [],
+ "string_changes": [],
+ "string_changes_by_file": {}
+}

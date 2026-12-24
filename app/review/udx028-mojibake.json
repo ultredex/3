@@ -1,0 +1,10 @@
+{
+ "rule": "encode latin-1 then strict decode utf-8; only strings that round-trip are changed",
+ "unique_strings": 1,
+ "values_by_source": {
+  "db:dex.org.name": 1
+ },
+ "repairs": {
+  "Colegio de CinematografÃ­a Artes y Television": "Colegio de Cinematografía Artes y Television"
+ }
+}

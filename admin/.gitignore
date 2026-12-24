@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.dev.vars
+.dev.vars.*
+.wrangler/
+.env
+.env.*
+*.pem
+.secrets/
+../.secrets/

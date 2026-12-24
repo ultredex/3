@@ -1,0 +1,16 @@
+udx034 -> udx035: 1030 common files: 975 identical, 54 changed; only in udx034: 0, only in udx035: 1
+string leaf changes: 0 values, 0 unique old->new pairs, in 0 files
+non-string differences: 11; binary files changed (bytes only): []
+  OTHER ('manifest.json', ['db_schema'], 'key only in old')
+  OTHER ('manifest.json', ['brand_country'], 'key only in old')
+  OTHER ('manifest.json', ['dex_head_rule'], 'key only in old')
+  OTHER ('manifest.json', ['us_territories'], 'key only in old')
+  OTHER ('manifest.json', ['bbox_rules'], 'key only in old')
+  OTHER ('manifest.json', ['bbox_rule'], 'key only in old')
+  OTHER ('manifest.json', ['meta'], 'key only in new')
+  OTHER ('manifest.json', ['geo_issues'], 'key only in old')
+  OTHER ('manifest.json', ['gov_funcstat'], 'key only in old')
+  OTHER ('manifest.json', ['name_ws'], 'key only in old')
+  OTHER ('manifest.json', ['bbox_fixes'], 'key only in old')
+  only old: [] 
+  only new: ['meta.json']

@@ -1,0 +1,71 @@
+diocese_id,diocese_name,expected_parishes,expected_source,found_parish_churches,found_missions,found_other_sites,found_total,coverage_pct
+church:rcc-ca-diocese-of-chicoutimi,Diocese of Chicoutimi,65,https://en.wikipedia.org/wiki/Diocese_of_Chicoutimi,16,0,27,43,24.6
+church:rcc-ca-diocese-of-trois-rivieres,Diocese of Trois-Rivières,62,https://en.wikipedia.org/wiki/Diocese_of_Trois-Rivières,17,0,45,62,27.4
+church:rcc-ca-diocese-of-saint-jean-longueuil,Diocese of Saint-Jean-Longueuil,45,https://en.wikipedia.org/wiki/Diocese_of_Saint-Jean–Longueuil,14,0,3,17,31.1
+church:rcc-ca-maronite-eparchy-of-saint-maron-of-montreal,Maronite Catholic Eparchy of Saint Maron of Montreal,17,https://en.wikipedia.org/wiki/Maronite_Catholic_Eparchy_of_Saint_Maron_of_Montreal,6,0,3,9,35.3
+church:rcc-ca-archdiocese-of-keewatin-le-pas,Archdiocese of Keewatin-Le Pas,49,https://en.wikipedia.org/wiki/Archdiocese_of_Keewatin–Le_Pas,18,1,9,28,36.7
+church:rcc-ca-diocese-of-valleyfield,Diocese of Valleyfield,23,https://en.wikipedia.org/wiki/Diocese_of_Valleyfield,9,1,18,28,39.1
+church:rcc-ca-diocese-of-saint-john,Diocese of Saint John,58,"https://en.wikipedia.org/wiki/Diocese_of_Saint_John,_New_Brunswick",26,0,35,61,44.8
+church:rcc-ca-diocese-of-amos,Diocese of Amos,58,https://en.wikipedia.org/wiki/Diocese_of_Amos,30,2,8,40,51.7
+church:rcc-ca-archdiocese-of-edmonton,Archdiocese of Edmonton,116,https://en.wikipedia.org/wiki/Archdiocese_of_Edmonton,64,1,33,98,55.2
+church:rcc-ca-diocese-of-saint-hyacinthe,Diocese of Saint-Hyacinthe,88,https://en.wikipedia.org/wiki/Diocese_of_Saint-Hyacinthe,50,0,14,64,56.8
+church:rcc-ca-ukrainian-eparchy-of-edmonton,Ukrainian Catholic Eparchy of Edmonton,81,https://en.wikipedia.org/wiki/Ukrainian_Catholic_Eparchy_of_Edmonton,51,0,11,62,63.0
+church:rcc-ca-diocese-of-saint-jerome-mont-laurier,Diocese of Saint-Jérôme-Mont-Laurier,35,https://en.wikipedia.org/wiki/Diocese_of_Saint-Jérôme–Mont-Laurier,23,0,26,49,65.7
+church:rcc-ca-diocese-of-hearst-moosonee,Diocese of Hearst-Moosonee,25,https://en.wikipedia.org/wiki/Diocese_of_Hearst–Moosonee,19,0,5,24,76.0
+church:rcc-ca-archdiocese-of-gatineau,Archdiocese of Gatineau,61,https://en.wikipedia.org/wiki/Archdiocese_of_Gatineau,47,2,18,67,77.0
+church:rcc-ca-archdiocese-of-regina,Archdiocese of Regina,158,https://en.wikipedia.org/wiki/Archdiocese_of_Regina,125,3,19,147,79.1
+church:rcc-ca-diocese-of-corner-brook-and-labrador,Diocese of Corner Brook and Labrador,28,https://en.wikipedia.org/wiki/Diocese_of_Corner_Brook_and_Labrador,23,3,2,28,82.1
+church:rcc-ca-chaldean-eparchy-of-mar-addai-of-toronto,Chaldean Catholic Eparchy of Mar Addai of Toronto,7,https://en.wikipedia.org/wiki/Chaldean_Catholic_Eparchy_of_Mar_Addai_of_Toronto,6,0,0,6,85.7
+church:rcc-ca-diocese-of-charlottetown,Diocese of Charlottetown,52,https://en.wikipedia.org/wiki/Diocese_of_Charlottetown,49,0,3,52,94.2
+church:rcc-ca-diocese-of-peterborough,Diocese of Peterborough,40,https://en.wikipedia.org/wiki/Roman_Catholic_Diocese_of_Peterborough,38,1,12,51,95.0
+church:rcc-ca-archdiocese-of-ottawa-cornwall,Archdiocese of Ottawa-Cornwall,129,https://en.wikipedia.org/wiki/Archdiocese_of_Ottawa–Cornwall,123,4,40,167,95.3
+church:rcc-ca-archdiocese-of-moncton,Archdiocese of Moncton,48,https://en.wikipedia.org/wiki/Archdiocese_of_Moncton,46,0,5,51,95.8
+church:rcc-ca-archdiocese-of-quebec,Archdiocese of Québec,40,https://en.wikipedia.org/wiki/Archdiocese_of_Quebec,39,1,129,169,97.5
+church:rcc-ca-diocese-of-joliette,Diocese of Joliette,23,https://en.wikipedia.org/wiki/Diocese_of_Joliette,23,0,17,40,100.0
+church:rcc-ca-archdiocese-of-toronto,Archdiocese of Toronto,226,https://en.wikipedia.org/wiki/Archdiocese_of_Toronto,227,6,54,287,100.4
+church:rcc-ca-diocese-of-london,Diocese of London,104,"https://en.wikipedia.org/wiki/Diocese_of_London,_Ontario",110,1,38,149,105.8
+church:rcc-ca-diocese-of-grand-falls,Diocese of Grand Falls,30,https://en.wikipedia.org/wiki/Diocese_of_Grand_Falls,32,0,17,49,106.7
+church:rcc-ca-archdiocese-of-winnipeg,Archdiocese of Winnipeg,88,https://en.wikipedia.org/wiki/Archdiocese_of_Winnipeg,96,4,32,132,109.1
+church:rcc-ca-diocese-of-calgary,Diocese of Calgary,67,https://en.wikipedia.org/wiki/Roman_Catholic_Diocese_of_Calgary,75,3,11,89,111.9
+church:rcc-ca-archdiocese-of-grouard-mclennan,Archdiocese of Grouard-McLennan,,,29,6,10,45,
+church:rcc-ca-archdiocese-of-halifax-yarmouth,Archdiocese of Halifax-Yarmouth,,,22,0,48,70,
+church:rcc-ca-archdiocese-of-kingston,Archdiocese of Kingston,,,53,1,29,83,
+church:rcc-ca-archdiocese-of-montreal,Archdiocese of Montréal,,,239,17,132,388,
+church:rcc-ca-archdiocese-of-rimouski,Archdiocese of Rimouski,,,77,0,17,94,
+church:rcc-ca-archdiocese-of-saint-boniface,Archdiocese of Saint-Boniface,,,54,0,4,58,
+church:rcc-ca-archdiocese-of-sherbrooke,Archdiocese of Sherbrooke,,,41,0,60,101,
+church:rcc-ca-archdiocese-of-st-johns,Archdiocese of St. John's,,,57,0,23,80,
+church:rcc-ca-archdiocese-of-vancouver,Archdiocese of Vancouver,,,75,2,15,92,
+church:rcc-ca-diocese-of-antigonish,Diocese of Antigonish,,,59,0,42,101,
+church:rcc-ca-diocese-of-baie-comeau,Diocese of Baie-Comeau,,,27,1,22,50,
+church:rcc-ca-diocese-of-bathurst,Diocese of Bathurst,,,48,2,5,55,
+church:rcc-ca-diocese-of-churchill-hudson-bay,Diocese of Churchill-Hudson Bay,,,0,0,8,8,
+church:rcc-ca-diocese-of-edmundston,Diocese of Edmundston,,,30,0,8,38,
+church:rcc-ca-diocese-of-gaspe,Diocese of Gaspé,,,48,2,24,74,
+church:rcc-ca-diocese-of-hamilton,Diocese of Hamilton,,,121,3,36,160,
+church:rcc-ca-diocese-of-kamloops,Diocese of Kamloops,,,28,3,10,41,
+church:rcc-ca-diocese-of-mackenzie-fort-smith,Diocese of Mackenzie-Fort Smith,,,3,0,14,17,
+church:rcc-ca-diocese-of-nelson,Diocese of Nelson,,,31,1,6,38,
+church:rcc-ca-diocese-of-nicolet,Diocese of Nicolet,,,19,1,27,47,
+church:rcc-ca-diocese-of-pembroke,Diocese of Pembroke,,,48,5,21,74,
+church:rcc-ca-diocese-of-prince-albert,Diocese of Prince Albert,,,66,3,10,79,
+church:rcc-ca-diocese-of-prince-george,Diocese of Prince George,,,17,1,11,29,
+church:rcc-ca-diocese-of-rouyn-noranda,Diocese of Rouyn-Noranda,,,46,1,6,53,
+church:rcc-ca-diocese-of-sainte-anne-de-la-pocatiere,Diocese of Sainte-Anne-de-la-Pocatière,,,64,0,18,82,
+church:rcc-ca-diocese-of-saint-paul,Diocese of Saint-Paul,,,45,1,8,54,
+church:rcc-ca-diocese-of-saskatoon,Diocese of Saskatoon,,,79,2,9,90,
+church:rcc-ca-diocese-of-sault-sainte-marie,Diocese of Sault Ste. Marie,,,74,3,13,90,
+church:rcc-ca-diocese-of-st-catharines,Diocese of St. Catharines,,,44,0,6,50,
+church:rcc-ca-diocese-of-thunder-bay,Diocese of Thunder Bay,,,41,1,8,50,
+church:rcc-ca-diocese-of-timmins,Diocese of Timmins,,,20,0,7,27,
+church:rcc-ca-diocese-of-victoria,Diocese of Victoria,,,24,2,15,41,
+church:rcc-ca-diocese-of-whitehorse,Diocese of Whitehorse,,,6,8,6,20,
+church:rcc-ca-ukrainian-archeparchy-of-winnipeg,Ukrainian Catholic Archeparchy of Winnipeg,,,41,1,8,50,
+church:rcc-ca-ukrainian-eparchy-of-new-westminster,Ukrainian Catholic Eparchy of New Westminster,,,9,0,2,11,
+church:rcc-ca-ukrainian-eparchy-of-saskatoon,Ukrainian Catholic Eparchy of Saskatoon,,,45,0,8,53,
+church:rcc-ca-ukrainian-eparchy-of-toronto-and-eastern-canada,Ukrainian Catholic Eparchy of Toronto and Eastern Canada,,,38,1,22,61,
+church:rcc-ca-slovak-eparchy-of-saints-cyril-and-methodius-of-toronto,Slovak Greek Catholic Eparchy of Saints Cyril and Methodius of Toronto,,,1,2,8,11,
+church:rcc-ca-melkite-eparchy-of-saint-sauveur-de-montreal,Melkite Greek Catholic Eparchy of Saint-Sauveur de Montréal,,,3,1,3,7,
+church:rcc-ca-syro-malabar-eparchy-of-mississauga,Syro-Malabar Catholic Eparchy of Mississauga,,,8,0,2,10,
+church:rcc-ca-military-ordinariate-of-canada,Military Ordinariate of Canada,,,6,0,2,8,
+church:rcc-us-syro-malankara-eparchy-of-saint-mary-queen-of-peace-in-usa-and-canada,,,,3,1,3,4,

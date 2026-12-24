@@ -1,0 +1,267 @@
+id,name,old_country,new_country,reason,first_store_country,top_store_country,n_stores,parents,via_parent_brand,changed
+wikidata:Q5653536,AC Hotels,es,es,own hq_in location,es,us,290,,,no
+wikidata:Q3268010,Circle K,ca,ca,own hq_in location,us,us,7859,,,no
+wikidata:Q5254663,Delta Hotels,ca,ca,own hq_in location,us,us,145,,,no
+wikidata:Q16994722,IHG Army Hotels,gb,gb,own hq_in location,us,us,61,,,no
+wikidata:Q151954,Lidl,de,de,own hq_in location,us,us,203,,,no
+wikidata:Q1751979,Radisson Hotels,be,be,own hq_in location,ca,us,76,,,no
+wikidata:Q4545749,1-800-FREE-411,us,us,own hq_in location,,,0,,,no
+wikidata:Q229329,3Com,us,us,own hq_in location,,,0,,,no
+wikidata:Q4654504,AT&T Alascom,us,us,own hq_in location,,,0,,,no
+wikidata:Q85739040,AT&T Communications Inc.,us,us,parent company hq_in location,,,0,parent_org:wikidata:Q35476 AT&T (company),,no
+wikidata:Q4654522,"AT&T Communications, LLC",us,us,parent company hq_in location,,,0,parent_org:wikidata:Q35476 AT&T (company),,no
+wikidata:Q2843047,AT&T Corporation,us,us,parent company hq_in location,,,0,parent_org:wikidata:Q35476 AT&T (company),,no
+wikidata:Q64536154,AT&T Latin American,us,us,own hq_in location,,,0,parent_org:wikidata:Q35476 AT&T (company),,no
+wikidata:Q298594,AT&T Mobility,us,us,own hq_in location,,,0,parent_org:wikidata:Q35476 AT&T (company),,no
+wikidata:Q4654562,AT&T U-verse,us,us,parent company hq_in location,,,0,parent_org:wikidata:Q35476 AT&T (company),,no
+wikidata:Q136654852,Access Wireless,us,us,parent brand's country,,,0,parent_org:wikidata:Q153417 Kroger (brand); parent_org:wikidata:Q3511885 T-Mobile US (brand),wikidata:Q153417 Kroger (us: own hq_in location); wikidata:Q3511885 T-Mobile US (us: own hq_in location),no
+wikidata:Q341975,Acme Markets,us,us,own hq_in location,us,us,156,parent_org:wikidata:Q2831861 Albertsons (brand),,no
+wikidata:Q136654907,Affinity Cellular,us,us,parent brand's country,,,0,parent_org:wikidata:Q919641 Verizon (brand),wikidata:Q919641 Verizon (us: own hq_in location),no
+wikidata:Q136654917,Airvoice Wireless,us,us,parent brand's country,,,0,parent_org:wikidata:Q2843047 AT&T Corporation (brand),wikidata:Q2843047 AT&T Corporation (us: parent company hq_in location),no
+wikidata:Q2831861,Albertsons,us,us,own hq_in location,us,us,362,,,no
+wikidata:Q115350320,Albertsons Market,us,us,parent brand's country,us,us,24,parent_org:wikidata:Q17108901 United Supermarkets (brand),wikidata:Q17108901 United Supermarkets (us: own hq_in location),no
+wikidata:Q28975931,Alcatel-Lucent USA,us,us,own hq_in location,,,0,,,no
+wikidata:Q4732610,Allied Wireless,us,us,own hq_in location,,,0,parent_org:wikidata:Q298594 AT&T Mobility (brand),,no
+wikidata:Q4734166,Aloft Hotels,us,us,own hq_in location,cn,us,246,,,no
+wikidata:Q5120216,Altafiber,us,us,own hq_in location,,,0,,,no
+wikidata:Q117858656,American Telegraph & Cable Company,us,us,own hq_in location,,,0,parent_org:wikidata:Q861042 Western Union (company),,no
+wikidata:Q115350331,Amigos,us,us,parent brand's country,us,us,3,parent_org:wikidata:Q17108901 United Supermarkets (brand),wikidata:Q17108901 United Supermarkets (us: own hq_in location),no
+wikidata:Q4759491,Andronico's,us,us,own hq_in location,us,us,7,,,no
+wikidata:Q19872869,Autograph Collection Hotels,us,us,own hq_in location,gr,us,309,,,no
+wikidata:Q4835754,BJ's Wholesale Club,us,us,own hq_in location,us,us,261,,,no
+wikidata:Q4849080,Baker's Supermarkets,us,us,parent brand's country,us,us,11,parent_org:wikidata:Q5276954 Dillons (brand),wikidata:Q5276954 Dillons (us: own hq_in location),no
+wikidata:Q4866786,Bashas',us,us,own hq_in location,us,us,53,parent_org:wikidata:Q7286970 Raley's Supermarkets (brand),,no
+wikidata:Q3637059,Bay Networks,us,us,own hq_in location,,,0,parent_org:wikidata:Q464996 Nortel (brand),,no
+wikidata:Q112922067,Bel Air,us,us,parent brand's country,us,us,21,parent_org:wikidata:Q7286970 Raley's Supermarkets (brand),wikidata:Q7286970 Raley's Supermarkets (us: own hq_in location),no
+wikidata:Q4883277,Bell Telephone Company,us,us,parent brand's country,,,0,parent_org:wikidata:Q2843047 AT&T Corporation (brand),wikidata:Q2843047 AT&T Corporation (us: parent company hq_in location),no
+wikidata:Q815668,BellSouth,us,us,own hq_in location,,,0,parent_org:wikidata:Q35476 AT&T (company),,no
+wikidata:Q533415,Best Buy,us,us,own hq_in location,us,us,1200,,,no
+wikidata:Q4816318,Breezeline,us,us,own hq_in location,,,0,parent_org:wikidata:Q7887664 Cogeco (company),,no
+wikidata:Q4982335,Buc-ee's,us,us,own hq_in location,us,us,50,,,no
+wikidata:Q5013858,CREDO Mobile,us,us,own hq_in location,,,0,,,no
+wikidata:Q2078880,CVS Pharmacy,us,us,own hq_in location,us,us,8831,,,no
+wikidata:Q136695801,CVS Pharmacy y más,us,us,parent brand's country,us,us,170,brand_of:wikidata:Q2078880 CVS Pharmacy (brand),wikidata:Q2078880 CVS Pharmacy (us: own hq_in location),no
+wikidata:Q5046735,Carrs-Safeway,us,us,own hq_in location,us,us,10,,,no
+wikidata:Q5123299,City Market,us,us,parent brand's country,us,us,35,parent_org:wikidata:Q153417 Kroger (brand),wikidata:Q153417 Kroger (us: own hq_in location),no
+wikidata:Q5127725,Claro Puerto Rico,us,mx,parent company hq_in location,,,0,parent_org:wikidata:Q482267 América Móvil (company),,yes
+wikidata:Q16829921,Comcast Business,us,us,own hq_in location,,,0,parent_org:wikidata:Q1113804 Comcast (company),,no
+wikidata:Q1122074,CompuServe,us,us,own hq_in location,,,0,parent_org:wikidata:Q29231846 Yahoo Inc. (brand),,no
+wikidata:Q855525,Conrad Hotels & Resorts,us,us,own hq_in location,us,cn,53,,,no
+wikidata:Q715583,Costco,us,us,own hq_in location,us,us,660,,,no
+wikidata:Q1053170,Courtyard by Marriott,us,us,own hq_in location,gb,us,1396,,,no
+wikidata:Q5179879,Cox Communications,us,us,own hq_in location,,,0,parent_org:wikidata:Q2961234 Charter Communications (company),,no
+wikidata:Q5184987,Cricket Wireless,us,us,own hq_in location,,,0,parent_org:wikidata:Q35476 AT&T (company),,no
+wikidata:Q5203035,D&W Fresh Market,us,us,own hq_in location,us,us,10,,,no
+wikidata:Q109591345,Defined Technologies,us,us,own hq_in location,,,0,parent_org:wikidata:Q16829921 Comcast Business (brand),,no
+wikidata:Q5276954,Dillons,us,us,own hq_in location,us,us,69,parent_org:wikidata:Q153417 Kroger (brand),,no
+wikidata:Q11322656,DoCoMo Pacific,us,us,own hq_in location,,,0,parent_org:wikidata:Q853958 NTT DoCoMo (brand),,no
+wikidata:Q2504643,DoubleTree by Hilton,us,us,own hq_in location,us,us,604,,,no
+wikidata:Q5310380,Duane Reade,us,us,own hq_in location,us,us,92,brand_of:wikidata:Q1591889 Walgreens (brand),,no
+wikidata:Q5434998,Fareway,us,us,own hq_in location,us,us,143,,,no
+wikidata:Q5445707,Festival Foods,us,us,own hq_in location,us,us,42,,,no
+wikidata:Q5465282,Food 4 Less,us,us,own hq_in location,us,us,115,parent_org:wikidata:Q153417 Kroger (brand),,no
+wikidata:Q130253202,Food City,us,us,parent brand's country,us,us,45,parent_org:wikidata:Q4866786 Bashas' (brand),wikidata:Q4866786 Bashas' (us: own hq_in location),no
+wikidata:Q16981107,Food City,us,us,own hq_in location,us,us,152,,,no
+wikidata:Q1435950,Food Lion,us,us,own hq_in location,us,us,1145,,,no
+wikidata:Q5495932,Fred Meyer,us,us,own hq_in location,us,us,126,parent_org:wikidata:Q153417 Kroger (brand),,no
+wikidata:Q5506547,Fry's Food and Drug,us,us,own hq_in location,us,us,131,parent_org:wikidata:Q153417 Kroger (brand),,no
+wikidata:Q3099664,Gaylord Hotels,us,us,own hq_in location,us,us,7,,,no
+wikidata:Q110482254,Gen Mobile,us,us,parent company hq_in location,,,0,parent_org:wikidata:Q1280748 EchoStar (company),,no
+wikidata:Q5553766,GetGo,us,us,own hq_in location,us,us,14,parent_org:wikidata:Q1522721 Giant Eagle (brand),,no
+wikidata:Q1522721,Giant Eagle,us,us,own hq_in location,us,us,190,,,no
+wikidata:Q5558336,Giant Food,us,us,own hq_in location,us,us,163,,,no
+wikidata:Q5558332,Giant Food Stores,us,us,own hq_in location,us,us,168,,,no
+wikidata:Q1202533,Globalstar,us,us,own hq_in location,,,0,parent_org:wikidata:Q544847 Qualcomm (company),,no
+wikidata:Q17049234,GlobeCast World TV,us,us,own hq_in location,,,0,parent_org:wikidata:Q3109006 Globecast (brand),,no
+wikidata:Q64590669,GoSmart Mobile,us,us,parent brand's country,,,0,parent_org:wikidata:Q9089355 TracFone WirelessICR (brand),wikidata:Q9089355 TracFone WirelessICR (us: own hq_in location),no
+wikidata:Q21614062,Google Fi,us,us,parent brand's country,,,0,parent_org:wikidata:Q3511885 T-Mobile US (brand),wikidata:Q3511885 T-Mobile US (us: own hq_in location),no
+wikidata:Q51712,Google Voice,us,us,own hq_in location,,,0,,,no
+wikidata:Q5595305,Grande Communications,us,us,own hq_in location,,,0,parent_org:wikidata:Q2401492 RCN Corporation (company),,no
+wikidata:Q5609934,Grocery Outlet,us,us,own hq_in location,us,us,563,,,no
+wikidata:Q830621,H-E-B,us,us,own hq_in location,us,us,346,,,no
+wikidata:Q5638683,Haggen Food & Pharmacy,us,us,own hq_in location,us,us,15,parent_org:wikidata:Q2831861 Albertsons (brand),,no
+wikidata:Q5646230,Hampton by Hilton,us,us,own hq_in location,us,us,2574,,,no
+wikidata:Q5648760,Hannaford Bros. Co.,us,us,own hq_in location,us,us,188,,,no
+wikidata:Q5684575,Hawaiian Telcom,us,us,own hq_in location,,,0,parent_org:wikidata:Q5120216 Altafiber (brand),,no
+wikidata:Q13636126,Hilton Grand Vacations,us,us,own hq_in location,us,us,80,,,no
+wikidata:Q598884,Hilton Hotels & Resorts,us,us,own hq_in location,us,us,525,,,no
+wikidata:Q5887912,Home2 Suites by Hilton,us,us,own hq_in location,us,us,730,,,no
+wikidata:Q1639719,Hy-Vee,us,us,own hq_in location,us,us,251,,,no
+wikidata:Q5999344,Illinois Bell,us,us,own hq_in location,,,0,parent_org:wikidata:Q35476 AT&T (company),,no
+wikidata:Q6023068,Indiana Bell,us,us,own hq_in location,,,0,parent_org:wikidata:Q35476 AT&T (company),,no
+wikidata:Q6032595,Ingles,us,us,own hq_in location,us,us,188,,,no
+wikidata:Q1067636,JW Marriott Hotels,us,us,own hq_in location,mx,us,142,,,no
+wikidata:Q6166302,JayC Food Stores,us,us,own hq_in location,us,us,21,,,no
+wikidata:Q3178470,Jewel-Osco,us,us,own hq_in location,us,us,190,parent_org:wikidata:Q2831861 Albertsons (brand),,no
+wikidata:Q16997963,Juno Online Services,us,us,own hq_in location,,,0,,,no
+wikidata:Q6327703,KDDI Mobile,us,jp,parent brand's country,,,0,parent_org:wikidata:Q971946 KDDI (brand),wikidata:Q971946 KDDI (jp: own hq_in location),yes
+wikidata:Q6410248,Kimpton Hotels & Restaurants,us,us,own hq_in location,mx,us,91,,,no
+wikidata:Q6412065,King Soopers,us,us,own hq_in location,us,us,122,parent_org:wikidata:Q153417 Kroger (brand),,no
+wikidata:Q6412914,Kings Food Markets,us,us,own hq_in location,us,us,18,,,no
+wikidata:Q6422999,Knology,us,us,own hq_in location,,,0,parent_org:wikidata:Q7954024 WOW! (company),,no
+wikidata:Q153417,Kroger,us,us,own hq_in location,us,us,1234,,,no
+wikidata:Q16846423,Kroger Wireless,us,us,own hq_in location,,,0,parent_org:wikidata:Q153417 Kroger (brand); parent_org:wikidata:Q3511885 T-Mobile US (brand),,no
+wikidata:Q261077,Le Méridien,us,us,own hq_in location,in,cn,126,,,no
+wikidata:Q966613,Leap Wireless,us,us,own hq_in location,,,0,parent_org:wikidata:Q35476 AT&T (company),,no
+wikidata:Q5598606,Lively,us,us,own hq_in location,,,0,parent_org:wikidata:Q533415 Best Buy (brand),,no
+wikidata:Q1373493,Lowe's,us,us,own hq_in location,us,us,1761,,,no
+wikidata:Q6698032,Lucky Stores,us,us,own hq_in location,us,us,4,,,no
+wikidata:Q19903424,Lunds and Byerlys,us,us,own hq_in location,us,us,28,,,no
+wikidata:Q136655357,Lycamobile USA,us,gb,parent company hq_in location,,,0,parent_org:wikidata:Q2357706 Lyca Mobile (company),,yes
+wikidata:Q1881291,MCI Inc.,us,us,own hq_in location,,,0,parent_org:wikidata:Q467752 Verizon (company),,no
+wikidata:Q98550869,Market District,us,us,parent brand's country,us,us,25,parent_org:wikidata:Q1522721 Giant Eagle (brand),wikidata:Q1522721 Giant Eagle (us: own hq_in location),no
+wikidata:Q119405196,Market Street,us,us,parent brand's country,us,us,21,parent_org:wikidata:Q17108901 United Supermarkets (brand),wikidata:Q17108901 United Supermarkets (us: own hq_in location),no
+wikidata:Q3918608,Marriott Hotels & Resorts,us,us,own hq_in location,cn,us,650,,,no
+wikidata:Q6772996,Marriott Vacation Club International,us,us,own hq_in location,gb,us,88,,,no
+wikidata:Q38076,McDonald's,us,us,own hq_in location,us,us,34826,,,no
+wikidata:Q1917753,Meijer,us,us,own hq_in location,us,us,205,,,no
+wikidata:Q1925685,Metro by T-Mobile,us,us,own hq_in location,,,0,parent_org:wikidata:Q3511885 T-Mobile US (brand),,no
+wikidata:Q6837460,Michigan Bell,us,us,own hq_in location,,,0,,,no
+wikidata:Q30595490,Mint Mobile,us,us,own hq_in location,,,0,parent_org:wikidata:Q105702054 Ultra Mobile (brand),,no
+wikidata:Q136359486,MobileX,us,us,own hq_in location,,,0,parent_org:wikidata:Q919641 Verizon (brand),,no
+wikidata:Q934853,Motorola Mobility,us,us,own hq_in location,,,0,,,no
+wikidata:Q64590589,NET10 Wireless,us,us,parent brand's country,,,0,parent_org:wikidata:Q9089355 TracFone WirelessICR (brand),wikidata:Q9089355 TracFone WirelessICR (us: own hq_in location),no
+wikidata:Q11236082,NTT Docomo USA,us,jp,parent brand's country,,,0,parent_org:wikidata:Q853958 NTT DoCoMo (brand),wikidata:Q853958 NTT DoCoMo (jp: own hq_in location),yes
+wikidata:Q85634526,New Jersey Bell Telephone,us,us,own hq_in location,,,0,,,no
+wikidata:Q7014759,New York Telephone Company,us,us,parent brand's country,,,0,parent_org:wikidata:Q4883277 Bell Telephone Company (brand),wikidata:Q4883277 Bell Telephone Company (us: parent brand's country),no
+wikidata:Q136657362,Noble Mobile,us,us,parent brand's country,,,0,parent_org:wikidata:Q3511885 T-Mobile US (brand),wikidata:Q3511885 T-Mobile US (us: own hq_in location),no
+wikidata:Q7060286,Northwestern Bell Telephone Company,us,us,own hq_in location,,,0,,,no
+wikidata:Q7092381,OneLink Communications,us,us,own hq_in location,,,0,,,no
+wikidata:Q85791087,Optimum,us,us,parent company hq_in location,,,0,parent_org:wikidata:Q644289 Optimum Communications (company),,no
+wikidata:Q7122309,Pacific Bell,us,us,own hq_in location,,,0,,,no
+wikidata:Q7124263,Page Plus Cellular,us,us,own hq_in location,,,0,parent_org:wikidata:Q9089355 TracFone WirelessICR (brand),,no
+wikidata:Q7156587,Pay Less Super Markets,us,us,parent brand's country,us,us,9,parent_org:wikidata:Q153417 Kroger (brand),wikidata:Q153417 Kroger (us: own hq_in location),no
+wikidata:Q7165838,PeoplePC,us,us,parent company hq_in location,,,0,parent_org:wikidata:Q919511 EarthLink (company),,no
+wikidata:Q3388303,Piggly Wiggly,us,us,own hq_in location,us,us,481,,,no
+wikidata:Q672170,Publix,us,us,own hq_in location,us,us,1451,,,no
+wikidata:Q7265425,QFC,us,us,own hq_in location,us,us,58,parent_org:wikidata:Q153417 Kroger (brand),,no
+wikidata:Q765680,Qwest,us,us,own hq_in location,,,0,,,no
+wikidata:Q7286970,Raley's Supermarkets,us,us,own hq_in location,us,us,77,,,no
+wikidata:Q3929820,Ralphs,us,us,own hq_in location,us,us,182,parent_org:wikidata:Q153417 Kroger (brand),,no
+wikidata:Q7291489,Randall's Food Markets,us,us,own hq_in location,us,us,25,,,no
+wikidata:Q498804,Redback Networks,us,us,own hq_in location,,,0,,,no
+wikidata:Q782200,Ritz-Carlton,us,us,own hq_in location,om,us,127,,,no
+wikidata:Q7356709,Rodeway Inn,us,us,own hq_in location,ca,us,379,,,no
+wikidata:Q7371288,"Roundy's Supermarkets, Inc. (Milwaukee)",us,us,own hq_in location,us,us,77,parent_org:wikidata:Q153417 Kroger (brand),,no
+wikidata:Q7388937,SBC Long Distance,us,us,own hq_in location,,,0,parent_org:wikidata:Q35476 AT&T (company),,no
+wikidata:Q64590617,SafeLink Wireless,us,us,parent brand's country,,,0,parent_org:wikidata:Q9089355 TracFone WirelessICR (brand),wikidata:Q9089355 TracFone WirelessICR (us: own hq_in location),no
+wikidata:Q1508234,Safeway,us,us,own hq_in location,us,us,911,,,no
+wikidata:Q1972120,Sam's Club,us,us,own hq_in location,us,us,602,parent_org:wikidata:Q483551 Walmart (brand),,no
+wikidata:Q7427972,Save-A-Lot,us,us,own hq_in location,us,us,604,,,no
+wikidata:Q578387,Shaw's and Star Market,us,us,parent brand's country,us,us,126,parent_org:wikidata:Q2831861 Albertsons (brand),wikidata:Q2831861 Albertsons (us: own hq_in location),no
+wikidata:Q634831,Sheraton Hotels and Resorts,us,us,own hq_in location,it,us,440,,,no
+wikidata:Q7501097,ShopRite,us,us,own hq_in location,us,us,304,,,no
+wikidata:Q140696150,Silicon Prairie Communications,us,us,own hq_in location,,,0,,,no
+wikidata:Q7520717,Simple Mobile,us,us,own hq_in location,,,0,parent_org:wikidata:Q9089355 TracFone WirelessICR (brand),,no
+wikidata:Q7543916,Smart & Final,us,us,own hq_in location,us,us,253,,,no
+wikidata:Q7544856,Smith's Food and Drug,us,us,own hq_in location,us,us,145,parent_org:wikidata:Q153417 Kroger (brand),,no
+wikidata:Q17141630,Southern Bell Telephone and Telegraph Company,us,us,own hq_in location,,,0,,,no
+wikidata:Q7569564,Southern Linc,us,us,own hq_in location,,,0,,,no
+wikidata:Q3301294,Southwestern Bell,us,us,own hq_in location,,,0,,,no
+wikidata:Q7805197,Spectrum,us,us,parent company hq_in location,,,0,parent_org:wikidata:Q2961234 Charter Communications (company),,no
+wikidata:Q136655445,Spectrum Mobile,us,us,parent company hq_in location,,,0,parent_org:wikidata:Q2961234 Charter Communications (company); parent_org:wikidata:Q919641 Verizon (brand),,no
+wikidata:Q301965,Sprint Corporation,us,us,own hq_in location,,,0,,,no
+wikidata:Q7581369,Sprouts Farmers Market,us,us,own hq_in location,us,us,519,,,no
+wikidata:Q37158,Starbucks,us,us,own hq_in location,ae,us,34979,,,no
+wikidata:Q3658429,Stop & Shop,us,us,own hq_in location,us,us,362,,,no
+wikidata:Q53046716,Straight Talk Wireless,us,us,parent brand's country,,,0,parent_org:wikidata:Q9089355 TracFone WirelessICR (brand),wikidata:Q9089355 TracFone WirelessICR (us: own hq_in location),no
+wikidata:Q7633610,Suddenlink Communications,us,us,own hq_in location,,,0,parent_org:wikidata:Q15944611 Altice (company),,no
+wikidata:Q136030640,Sunflower Broadband,us,us,own hq_in location,,,0,,,no
+wikidata:Q3511885,T-Mobile US,us,us,own hq_in location,,,0,,,no
+wikidata:Q1046951,Target Corporation,us,us,own hq_in location,us,us,2026,,,no
+wikidata:Q7696761,Teleport Communications Group,us,us,parent brand's country,,,0,"parent_org:wikidata:Q4654522 AT&T Communications, LLC (brand)","wikidata:Q4654522 AT&T Communications, LLC (us: parent company hq_in location)",no
+wikidata:Q7697636,Tellme Networks,us,us,own hq_in location,,,0,,,no
+wikidata:Q60794335,Tello Mobile,us,us,parent brand's country,,,0,parent_org:wikidata:Q3511885 T-Mobile US (brand),wikidata:Q3511885 T-Mobile US (us: own hq_in location),no
+wikidata:Q864407,The Home Depot,us,us,own hq_in location,us,us,2208,,,no
+wikidata:Q2412604,The Luxury Collection,us,us,own hq_in location,ae,us,142,,,no
+wikidata:Q1885099,Time Warner Cable,us,us,own hq_in location,,,0,parent_org:wikidata:Q2961234 Charter Communications (company),,no
+wikidata:Q7817826,Tom Thumb Food & Pharmacy,us,us,own hq_in location,us,us,70,,,no
+wikidata:Q7825137,Tops Friendly Markets,us,us,own hq_in location,us,us,146,,,no
+wikidata:Q64590606,Total Wireless,us,us,parent brand's country,,,0,parent_org:wikidata:Q9089355 TracFone WirelessICR (brand),wikidata:Q9089355 TracFone WirelessICR (us: own hq_in location),no
+wikidata:Q9089355,TracFone WirelessICR,us,us,own hq_in location,,,0,parent_org:wikidata:Q919641 Verizon (brand),,no
+wikidata:Q688825,Trader Joe's,us,us,own hq_in location,us,us,666,,,no
+wikidata:Q7875944,US West,us,us,own hq_in location,,,0,parent_org:wikidata:Q2843047 AT&T Corporation (brand),,no
+wikidata:Q105702054,Ultra Mobile,us,us,parent brand's country,,,0,parent_org:wikidata:Q3511885 T-Mobile US (brand),wikidata:Q3511885 T-Mobile US (us: own hq_in location),no
+wikidata:Q17108901,United Supermarkets,us,us,own hq_in location,us,us,52,parent_org:wikidata:Q2831861 Albertsons (brand),,no
+wikidata:Q919641,Verizon,us,us,own hq_in location,,,0,parent_org:wikidata:Q467752 Verizon (company),,no
+wikidata:Q17088539,Verizon Pennsylvania,us,us,own hq_in location,,,0,parent_org:wikidata:Q467752 Verizon (company),,no
+wikidata:Q24060823,Verizon Virginia,us,us,own hq_in location,,,0,parent_org:wikidata:Q467752 Verizon (company),,no
+wikidata:Q98686778,Visible by Verizon,us,us,parent brand's country,,,0,parent_org:wikidata:Q919641 Verizon (brand),wikidata:Q919641 Verizon (us: own hq_in location),no
+wikidata:Q7941609,Vons,us,us,own hq_in location,us,us,185,parent_org:wikidata:Q2831861 Albertsons (brand),,no
+wikidata:Q28015715,Vrio,us,us,own hq_in location,,,0,parent_org:wikidata:Q1056839 DirecTV (company),,no
+wikidata:Q1591889,Walgreens,us,us,own hq_in location,us,us,7899,,,no
+wikidata:Q483551,Walmart,us,us,own hq_in location,us,us,4257,,,no
+wikidata:Q64590664,Walmart Family Mobile,us,us,parent brand's country,,,0,parent_org:wikidata:Q9089355 TracFone WirelessICR (brand),wikidata:Q9089355 TracFone WirelessICR (us: own hq_in location),no
+wikidata:Q191715,WarnerMedia,us,us,parent company hq_in location,,,0,parent_org:wikidata:Q35476 AT&T (company),,no
+wikidata:Q11288478,Wegmans,us,us,own hq_in location,us,us,114,,,no
+wikidata:Q1969162,Westin Hotels & Resorts,us,us,own hq_in location,ca,us,253,,,no
+wikidata:Q1809448,Whole Foods Market,us,us,own hq_in location,us,us,535,,,no
+wikidata:Q1264366,Winn-Dixie,us,us,own hq_in location,us,us,254,parent_org:wikidata:Q41171672 Aldi Süd (brand),,no
+wikidata:Q61889291,Xfinity Mobile,us,us,parent company hq_in location,,,0,parent_org:wikidata:Q919641 Verizon (brand); parent_org:wikidata:Q5151002 Xfinity (company),,no
+wikidata:Q5628829,h2o Wireless,us,us,own hq_in location,,,0,parent_org:wikidata:Q971946 KDDI (brand),,no
+wikidata:Q5980246,iWireless,us,us,own hq_in location,,,0,parent_org:wikidata:Q3511885 T-Mobile US (brand),,no
+wikidata:Q113152464,Ascend Hotel Collection,ca,,no hq_in location for the brand or a parent company or brand in our data,ca,us,248,,,yes
+wikidata:Q109329542,City Express,ni,,no hq_in location for the brand or a parent company or brand in our data,ni,mx,181,,,yes
+wikidata:Q113152349,Comfort Inn,ca,,no hq_in location for the brand or a parent company or brand in our data,ca,us,1254,,,yes
+wikidata:Q2746220,Crowne Plaza,gb,,no hq_in location for the brand or a parent company or brand in our data,cn,cn,442,,,yes
+wikidata:Q5333330,Econo Lodge,ca,,no hq_in location for the brand or a parent company or brand in our data,ca,us,530,,,yes
+wikidata:Q5430314,Fairfield by Marriott,vn,,no hq_in location for the brand or a parent company or brand in our data,vn,us,1470,,,yes
+wikidata:Q1439966,Four Points by Sheraton,de,,no hq_in location for the brand or a parent company or brand in our data,de,cn,538,,,yes
+wikidata:Q136125302,Garner Hotels,de,,no hq_in location for the brand or a parent company or brand in our data,de,us,147,,,yes
+wikidata:Q2717882,Holiday Inn,sa,,no hq_in location for the brand or a parent company or brand in our data,sa,us,1095,,,yes
+wikidata:Q5911596,Hotel Indigo,cn,,no hq_in location for the brand or a parent company or brand in our data,cn,us,209,,,yes
+wikidata:Q70287020,Moxy Hotels,dk,,no hq_in location for the brand or a parent company or brand in our data,dk,us,193,,,yes
+wikidata:Q113152195,Quality Inn,ca,,no hq_in location for the brand or a parent company or brand in our data,ca,us,1551,,,yes
+wikidata:Q7830092,TownePlace Suites,ca,,no hq_in location for the brand or a parent company or brand in our data,ca,us,626,,,yes
+wikidata:Q92021343,Tribute Portfolio,gb,,no hq_in location for the brand or a parent company or brand in our data,gb,us,219,,,yes
+wikidata:Q259340,7-Eleven,us,,no hq_in location for the brand or a parent company or brand in our data,us,jp,54073,,,yes
+wikidata:Q41171672,Aldi Süd,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,2748,,,yes
+wikidata:Q60749907,Avid Hotels,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,93,,,yes
+wikidata:Q4975085,Brookshire Grocery Company,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,106,,,yes
+wikidata:Q113152476,Cambria Hotels,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,77,,,yes
+wikidata:Q5032010,Candlewood Suites,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,445,,,yes
+wikidata:Q30632909,Canopy by Hilton,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,45,,,yes
+wikidata:Q10454567,Clarion Hotels,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,210,,,yes
+wikidata:Q55525150,Comfort Suites,us,,no hq_in location for the brand or a parent company or brand in our data,ca,us,532,,,yes
+wikidata:Q19903229,Curio Collection by Hilton,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,190,,,yes
+wikidata:Q91948072,Element Hotels,us,,no hq_in location for the brand or a parent company or brand in our data,dk,us,134,,,yes
+wikidata:Q5369524,Embassy Suites Hotels,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,173,,,yes
+wikidata:Q5416522,Even Hotels,us,,no hq_in location for the brand or a parent company or brand in our data,us,cn,49,,,yes
+wikidata:Q19868045,Family Fare,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,87,,,yes
+wikidata:Q85846030,Graduate by Hilton,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,29,,,yes
+wikidata:Q1162859,Hilton Garden Inn,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,991,,,yes
+wikidata:Q111485843,Holiday Inn Club Vacations,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,25,,,yes
+wikidata:Q5880423,Holiday Inn Express,us,,no hq_in location for the brand or a parent company or brand in our data,tw,us,3268,,,yes
+wikidata:Q5890701,Homewood Suites by Hilton,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,408,,,yes
+wikidata:Q122814168,Kinetic,us,,no hq_in location for the brand or a parent company or brand in our data,,,0,,,yes
+wikidata:Q64605184,LXR Hotels & Resorts,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,18,,,yes
+wikidata:Q113152432,MainStay Suites,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,140,,,yes
+wikidata:Q55622168,Mariano's,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,39,,,yes
+wikidata:Q2079198,Market Basket,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,92,,,yes
+wikidata:Q123028492,Martin's,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,34,,,yes
+wikidata:Q112144350,Motto by Hilton,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,10,,,yes
+wikidata:Q13974,NBC,us,,no hq_in location for the brand or a parent company or brand in our data,,,0,,,yes
+wikidata:Q60711675,Park Inn by Radisson,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,30,,,yes
+wikidata:Q2052550,Park Plaza Hotels & Resorts,us,,no hq_in location for the brand or a parent company or brand in our data,br,br,1,,,yes
+wikidata:Q7155886,Pavilions,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,30,,,yes
+wikidata:Q28233721,Radisson Red,us,,no hq_in location for the brand or a parent company or brand in our data,us,br,4,,,yes
+wikidata:Q2143252,Renaissance Hotels,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,183,,,yes
+wikidata:Q7315394,Residence Inn by Marriott,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,979,,,yes
+wikidata:Q7431920,Schnucks,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,112,,,yes
+wikidata:Q112144335,Signia by Hilton,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,7,,,yes
+wikidata:Q69588194,Sleep Inn,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,384,,,yes
+wikidata:Q7580351,SpringHill Suites,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,601,,,yes
+wikidata:Q7600795,Star Market,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,21,,,yes
+wikidata:Q7605116,Staybridge Suites,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,365,,,yes
+wikidata:Q113152401,Suburban Studios,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,115,,,yes
+wikidata:Q109275422,Tapestry Collection by Hilton,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,172,,,yes
+wikidata:Q112144357,Tempo by Hilton,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,8,,,yes
+wikidata:Q113715159,Ting Mobile,us,,no hq_in location for the brand or a parent company or brand in our data,,,0,parent_org:wikidata:Q4943790 Boost Mobile (company),,yes
+wikidata:Q24907770,Tru by Hilton,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,265,,,yes
+wikidata:Q60750454,Voco,us,,no hq_in location for the brand or a parent company or brand in our data,us,cn,168,,,yes
+wikidata:Q7958488,W Hotels,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,70,,,yes
+wikidata:Q3239392,Waldorf Astoria Hotels and Resorts,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,41,,,yes
+wikidata:Q7975272,"WaveDivision Holdings, LLC",us,,no hq_in location for the brand or a parent company or brand in our data,,,0,parent_org:wikidata:Q4811127 Astound Broadband (company),,yes
+wikidata:Q5936320,Wawa,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,1318,,,yes
+wikidata:Q30672853,WoodSpring Suites,us,,no hq_in location for the brand or a parent company or brand in our data,us,us,71,,,yes
+wikidata:Q29231846,Yahoo Inc.,us,,no hq_in location for the brand or a parent company or brand in our data,,,0,,,yes

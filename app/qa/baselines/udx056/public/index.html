@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ultredex · local mockup</title>
+<!-- UDX-PRELOAD -->
+<script>window.__udxPre={};["/current.json","/snap/udx045/manifest.af0f6044.json","/snap/udx045/search/dex-head.49cb9ff8.json","/snap/udx045/topics.7fd1dd10.json","/snap/udx045/geo-index.501575c8.boot.json"].forEach(function(u){var p=fetch(u);p.catch(function(){});window.__udxPre[u]=p})</script>
+<!-- /UDX-PRELOAD -->
+<link rel="stylesheet" href="/app.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<div id="map" aria-label="Map"></div>
+
+<div id="barSearch" class="v2bar">
+  <div class="fieldwrap grow">
+    <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search the Dex" aria-label="Search">
+    <button id="qx" class="x" aria-label="Clear search" hidden>×</button>
+  </div>
+  <div class="menuwrap">
+    <button id="dexBtn" class="chip" aria-haspopup="true" aria-expanded="false">All Dex ▾</button>
+    <button id="dexX" class="x" aria-label="Clear Dex type" hidden>×</button>
+    <div id="dexMenu" class="menu" hidden></div>
+  </div>
+</div>
+
+<div id="barGeo" class="v2bar">
+  <div id="crumbs" class="crumbs"></div>
+  <span id="pcPick" class="pcpick" hidden><span class="lbl"></span><button id="pcX" class="x" aria-label="Clear postal code">×</button></span>
+  <div class="fieldwrap grow">
+    <input id="gq" type="search" autocomplete="off" spellcheck="false" placeholder="State or county" aria-label="Geo search">
+    <div id="geoMenu" class="menu" hidden></div>
+  </div>
+  <button id="geoX" class="x" aria-label="Clear geo" hidden>×</button>
+</div>
+
+<div id="barTopic" class="v2bar">
+  <div class="menuwrap">
+    <button id="topicBtn" class="chip" aria-haspopup="true" aria-expanded="false">Topic ▾</button>
+    <div id="topicMenu" class="menu" hidden></div>
+  </div>
+  <div id="topicCur" class="grow topiccur"></div>
+  <button id="topicX" class="x" aria-label="Clear topic" hidden>×</button>
+</div>
+
+<div id="rail" class="rail">
+  <button id="bFit" class="rbtn" aria-label="Zoom to geo" title="Zoom to geo"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+  <button id="bList" class="rbtn on" aria-label="Show or hide list" title="List"><svg viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h14"/></svg></button>
+</div>
+
+<section id="panel" class="panel" aria-live="polite">
+  <div id="listView">
+    <div id="listHead" class="listhead"></div>
+    <ol id="list"></ol>
+    <div id="listMore" class="listmore"></div>
+  </div>
+  <article id="profile" hidden></article>
+</section>
+
+<div id="barBottom" class="v2bar">
+  <div class="seg" role="tablist">
+    <button id="tDex" class="chip on" role="tab">Dex</button>
+    <button id="tPeople" class="chip" role="tab">People</button>
+  </div>
+  <div id="count" class="bottomlbl grow"></div>
+  <span class="build" id="build" title="Local mockup, static snapshot"></span>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>

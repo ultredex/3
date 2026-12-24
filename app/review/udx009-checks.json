@@ -1,0 +1,105 @@
+{
+ "geo_index_check": {
+  "us-county-2024": {
+   "geo_index": 3235,
+   "snapshot": 3235,
+   "missing": [],
+   "extra": [],
+   "ct_regions": [
+    "09110",
+    "09120",
+    "09130",
+    "09140",
+    "09150",
+    "09160",
+    "09170",
+    "09180",
+    "09190"
+   ]
+  },
+  "us-cd-118": {
+   "geo_index": 441,
+   "snapshot": 441,
+   "missing": [],
+   "extra": [],
+   "no_alias": true
+  },
+  "us-cd-119": {
+   "geo_index": 441,
+   "snapshot": 441,
+   "missing": [],
+   "extra": [],
+   "alias_cd": true
+  },
+  "us-sldl-2024": {
+   "geo_index": 4873,
+   "snapshot": 4873,
+   "missing": [],
+   "extra": [],
+   "ne_dc_rows": 0,
+   "sldu_ids_in_sldl": 0
+  },
+  "us-sldu-2024": {
+   "geo_index": 1958,
+   "snapshot": 1958,
+   "missing": [],
+   "extra": []
+  },
+  "us-place-2024": {
+   "geo_index": 32612,
+   "snapshot": 32612,
+   "missing": [],
+   "extra": []
+  },
+  "us-cousub-2024": {
+   "geo_index": 36354,
+   "snapshot": 36354,
+   "missing": [],
+   "extra": []
+  },
+  "ct_note_in_geo": true,
+  "geo_issues": [],
+  "PASS": true
+ },
+ "base_size": {
+  "udx008": {
+   "boot_files": 5,
+   "boot_bytes": 3654732,
+   "boot_gzip_bytes": 365688,
+   "manifest_bytes": 115284,
+   "total_bytes": 52922227,
+   "files_on_disk": 831
+  },
+  "udx009": {
+   "boot_files": 5,
+   "boot_bytes": 3724142,
+   "boot_gzip_bytes": 376582,
+   "manifest_bytes": 140812,
+   "total_bytes": 87592410,
+   "lazy_muni_bytes": 2448765,
+   "files_on_disk": 997
+  }
+ },
+ "layer4_mapping": {
+  "dex_muni_entities_national": 37601,
+  "dex_muni_with_no_geo_unit": 0,
+  "pa_base_mapped": {
+   "muni:place": 1013,
+   "town:cousub": 1547
+  },
+  "lazy_rows": 61889,
+  "lazy_states": 56,
+  "cousub_folded_into_coextensive_place": 4517,
+  "cousub_undefined_00000_skipped": 138,
+  "lazy": {
+   "place_gov_dex": 18454,
+   "place_gov_new": 77,
+   "place_nongov": 13010,
+   "place_nongov_dex": 58,
+   "cousub_gov_dex": 16232,
+   "cousub_gov_new": 42,
+   "cousub_nongov": 13719,
+   "cousub_nongov_dex": 297
+  }
+ }
+}

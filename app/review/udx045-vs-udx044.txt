@@ -1,0 +1,43 @@
+udx044 -> udx045: 1031 common files: 963 identical, 67 changed; only in udx044: 0, only in udx045: 0
+string leaf changes: 36 values, 10 unique old->new pairs, in 14 files
+non-string differences: 165; binary files changed (bytes only): []
+  OTHER ('meta.json', ['sha256', 'members/05.ba98ad3e.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'p/fc.57ff1059.json'], 'key only in new')
+  OTHER ('meta.json', ['sha256', 'members/47.a1640576.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/16.a8f1f921.json'], 'key only in new')
+  OTHER ('meta.json', ['sha256', 'search/dex.3fd195b6.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/51.0f90a010.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/54.c431c16a.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'p/fc.2f7837a7.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/34.2bf4dfe1.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/13.3ef4a88b.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'p/96.9721a80f.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/13.c2684ae9.json'], 'key only in new')
+  OTHER ('meta.json', ['sha256', 'members/31.695db1a8.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'p/e0.c0e02484.json'], 'key only in new')
+  OTHER ('meta.json', ['sha256', 'members/18.f04fb09d.json'], 'key only in new')
+  OTHER ('meta.json', ['sha256', 'p/f5.303f2d9a.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/06.361b894f.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'p/18.fadee8fc.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/02.ae4cd19e.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'p/e0.9c3dc4aa.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/23.284511dc.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/21.51e889c0.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/18.bb33dcd7.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/16.c6160779.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/19.fe0b22c5.json'], 'key only in new')
+  OTHER ('meta.json', ['sha256', 'members/51.a8c90011.json'], 'key only in new')
+  OTHER ('meta.json', ['sha256', 'members/20.157c204c.json'], 'key only in new')
+  OTHER ('meta.json', ['sha256', 'members/41.db231eed.json'], 'key only in new')
+  OTHER ('meta.json', ['sha256', 'members/31.e5a92b06.json'], 'key only in new')
+  OTHER ('meta.json', ['sha256', 'members/53.89ab64fe.json'], 'key only in new')
+  "brand country = own hq_in location country (udx.044: always wins; several own hq_in countries -> none), else a parent company's hq_in country, else a parent brand's country by this rule (udx.029), else none (dex.org.country for brands is the store-based country of udx.025)" -> "brand country = own country: its own hq_in location country or (udx.045) its own sourced high/medium-confidence dex.change country correction, same tier (udx.044: always wins; several own countries -> none; low-confidence corrections are not own and lose to a parent), else a parent company's hq_in country, else a parent brand's country by this rule (udx.029), else none (dex.org.country for brands is the store-based country of udx.025)" x1
+  'review/udx044-brand-country.csv' -> 'review/udx045-brand-country.csv' x1
+  '' -> 'United States' x14
+  'Japan' -> 'United States' x6
+  'jp' -> 'us' x4
+  '' -> 'United Kingdom' x2
+  'mx' -> 'us' x2
+  'Mexico' -> 'United States' x1
+  'United Kingdom' -> 'United States' x3
+  'gb' -> 'us' x2

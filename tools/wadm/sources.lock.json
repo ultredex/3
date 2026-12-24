@@ -1,0 +1,1477 @@
+{
+ "retrieved": "2026-11-26",
+ "geoboundaries": {
+  "AD/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/AND/ADM1/geoBoundaries-AND-ADM1_simplified.geojson",
+   "sha256": "77c24684fe19b6dcc3ec6739037899ae4df22c4748af04f28dc0f9d1ed35a025",
+   "license": "Public Domain",
+   "source": "geoBoundaries, Wikimedia Commons",
+   "year": "2007",
+   "canonical": "Parish",
+   "units": "7",
+   "boundaryID": "AND-ADM1-23515209"
+  },
+  "AL/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ALB/ADM1/geoBoundaries-ALB-ADM1_simplified.geojson",
+   "sha256": "049a2e85f9bcde72ef8fcb6b19524be00b8e42fc9dfc9986b3ab1abf44c26028",
+   "license": "Public Domain",
+   "source": "geoBoundaries, Wikipedia",
+   "year": "2021",
+   "canonical": "Qarqet",
+   "units": "12",
+   "boundaryID": "ALB-ADM1-10019604"
+  },
+  "AL/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ALB/ADM2/geoBoundaries-ALB-ADM2_simplified.geojson",
+   "sha256": "b1a3287e1eadba2813df9fefdf29f60852cde78fd79beda2b463c5d28d3b2d45",
+   "license": "Creative Commons Attribution 2.5 Generic",
+   "source": "geoBoundaries, Albania districts blank 2.svg",
+   "year": "2021",
+   "canonical": "rrethe",
+   "units": "37",
+   "boundaryID": "ALB-ADM2-67620474"
+  },
+  "AT/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/AUT/ADM1/geoBoundaries-AUT-ADM1_simplified.geojson",
+   "sha256": "cc99ec7e7bcb8133a2e73216b6c49e84509cb38aaa9e1dd61d16d2afb19f78dc",
+   "license": "Creative Commons Attribution-ShareAlike 2.0",
+   "source": "geoBoundaries, Federal Office for Metrology and Survey, Austria",
+   "year": "2017",
+   "canonical": "Bundesländer",
+   "units": "9",
+   "boundaryID": "AUT-ADM1-97560089"
+  },
+  "AT/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/AUT/ADM2/geoBoundaries-AUT-ADM2_simplified.geojson",
+   "sha256": "1857240b2bbb0e7138303f8ca2fe40cac77c6f57283e6869587bd3088c1f4b2f",
+   "license": "Creative Commons Attribution-ShareAlike 2.0",
+   "source": "Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer",
+   "year": "2017",
+   "canonical": "",
+   "units": "94",
+   "boundaryID": "AUT-ADM2-14549572"
+  },
+  "BA/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BIH/ADM1/geoBoundaries-BIH-ADM1_simplified.geojson",
+   "sha256": "0d8bab843c8d574f9b28f4ea43e21bf4f6c89d0750198c9e1798669a4e7eb59b",
+   "license": "Public Domain",
+   "source": "Wikimedia Commons",
+   "year": "2013",
+   "canonical": "gbOpen",
+   "units": "3",
+   "boundaryID": "BIH-ADM1-54001226"
+  },
+  "BA/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BIH/ADM2/geoBoundaries-BIH-ADM2_simplified.geojson",
+   "sha256": "97630e39193254e9bd7f4c0f1bf2ffee06bc3c32d8a98bd15b98a033ec293ed0",
+   "license": "Public Domain",
+   "source": "Wikimedia Commons",
+   "year": "2013",
+   "canonical": "gbOpen",
+   "units": "12",
+   "boundaryID": "BIH-ADM2-40542155"
+  },
+  "BE/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BEL/ADM1/geoBoundaries-BEL-ADM1_simplified.geojson",
+   "sha256": "e9d71cfd55133368a47602394857d33a5f593a5a02f9f6b99aa0ef611bc8e259",
+   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+   "source": "Eurostat- European Commission",
+   "year": "2022",
+   "canonical": "Region",
+   "units": "3",
+   "boundaryID": "BEL-ADM1-27649430"
+  },
+  "BE/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BEL/ADM2/geoBoundaries-BEL-ADM2_simplified.geojson",
+   "sha256": "7b4f6bf7490fefdcccbd8524430b68462cd370cf3d3f78e38d4568c36588f720",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "Statistics Belgium",
+   "year": "2015",
+   "canonical": "",
+   "units": "11",
+   "boundaryID": "BEL-ADM2-21686613"
+  },
+  "BG/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BGR/ADM1/geoBoundaries-BGR-ADM1_simplified.geojson",
+   "sha256": "b6b2f099d000cf856f97c9cf64f6b357768dc74283e8950ae9ca7d74cd95202b",
+   "license": "Public Domain",
+   "source": "geoBoundaries, Wikimedia",
+   "year": "2019",
+   "canonical": "Province",
+   "units": "28",
+   "boundaryID": "BGR-ADM1-22928101"
+  },
+  "BG/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BGR/ADM2/geoBoundaries-BGR-ADM2_simplified.geojson",
+   "sha256": "f4cea3c803e1af2e2f4ac5d2ffd3e299355c93b3fb03de8f4b79b1b94ffa61a5",
+   "license": "Public Domain",
+   "source": "geoBoundaries, Wikimedia",
+   "year": "2019",
+   "canonical": "Municipality",
+   "units": "265",
+   "boundaryID": "BGR-ADM2-11073933"
+  },
+  "BY/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BLR/ADM1/geoBoundaries-BLR-ADM1_simplified.geojson",
+   "sha256": "10585d9e555962178e49f58daad9901f6cd8e70f95b4bcfe15346d00d9539434",
+   "license": "Creative Commons Attribution 3.0 License",
+   "source": "geoBoundaries, CIESIN",
+   "year": "2005",
+   "canonical": "Oblast",
+   "units": "7",
+   "boundaryID": "BLR-ADM1-45462678"
+  },
+  "BY/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BLR/ADM2/geoBoundaries-BLR-ADM2_simplified.geojson",
+   "sha256": "92a211a95ba75da62533d5de72c5b875e5384ff9f33d497b6e551690a6452295",
+   "license": "Creative Commons Attribution 3.0 License",
+   "source": "geoBoundaries, CIESIN",
+   "year": "2005",
+   "canonical": "Raion",
+   "units": "118",
+   "boundaryID": "BLR-ADM2-67162791"
+  },
+  "CH/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CHE/ADM1/geoBoundaries-CHE-ADM1_simplified.geojson",
+   "sha256": "7021245fc30720f9442224bc61b1a8a476dea7c34f7de74d6cecc134a3416662",
+   "license": "Federal Office of Topography swisstopo License",
+   "source": "Federal Office of Topography swisstopo",
+   "year": "2022",
+   "canonical": "Canton",
+   "units": "26",
+   "boundaryID": "CHE-ADM1-70761945"
+  },
+  "CH/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CHE/ADM2/geoBoundaries-CHE-ADM2_simplified.geojson",
+   "sha256": "9be96b5b0a96810edd6486d8d2ccc45f0c7cfba82258ad65a3db844eaff5d9ed",
+   "license": "Federal Office of Topography swisstopo License",
+   "source": "Federal Office of Topography swisstopo",
+   "year": "2022",
+   "canonical": "District",
+   "units": "169",
+   "boundaryID": "CHE-ADM2-98125504"
+  },
+  "CY/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CYP/ADM1/geoBoundaries-CYP-ADM1_simplified.geojson",
+   "sha256": "3b4343d5d89ba49779e78c602291cc804dec2574232f94b2a375577eb9771d50",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "",
+   "units": "6",
+   "boundaryID": "CYP-ADM1-96831152"
+  },
+  "CY/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CYP/ADM2/geoBoundaries-CYP-ADM2_simplified.geojson",
+   "sha256": "3950e2800a7c4a1b416dc39b646d4e9873d9031c75b68cab79f22cde30c1b49e",
+   "license": "Creative Commons Attribution-ShareAlike 3.0 Unported",
+   "source": "Wikipedia, Cyprus Department of Land Registry and Geometry",
+   "year": "2009",
+   "canonical": "",
+   "units": "612",
+   "boundaryID": "CYP-ADM2-46923920"
+  },
+  "CZ/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CZE/ADM1/geoBoundaries-CZE-ADM1_simplified.geojson",
+   "sha256": "0f4bd4e28f85e5100b3c4644081f22590a95239abf392cca6b2b0415a64db23c",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "source": "Czech Office for Surveying",
+   "year": "2021",
+   "canonical": "regions",
+   "units": "14",
+   "boundaryID": "CZE-ADM1-73172107"
+  },
+  "CZ/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CZE/ADM2/geoBoundaries-CZE-ADM2_simplified.geojson",
+   "sha256": "2bd750d9db260757de55bba340dbf45f352961381dfba31128dbe6b99057612b",
+   "license": "Public Domain",
+   "source": "geoBoundaries, Wikimedia Commons",
+   "year": "2010",
+   "canonical": "District",
+   "units": "77",
+   "boundaryID": "CZE-ADM2-57006924"
+  },
+  "DE/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/DEU/ADM1/geoBoundaries-DEU-ADM1_simplified.geojson",
+   "sha256": "5985ca220f58a7b2e0feee02200e77bd5b67f52a6d7de6fbe6c3ad61de3ff010",
+   "license": "Data license Germany - Attribution - Version 2.0",
+   "source": "Federal Agency for Cartography and Geodesy",
+   "year": "2021",
+   "canonical": "Länder",
+   "units": "16",
+   "boundaryID": "DEU-ADM1-10402087"
+  },
+  "DE/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/DEU/ADM2/geoBoundaries-DEU-ADM2_simplified.geojson",
+   "sha256": "ead6fcd5b995cf7917fd974ee203b915d1670b4430492d20e2caf81cb30e1011",
+   "license": "Data license Germany - Attribution - Version 2.0",
+   "source": "Federal Agency for Cartography and Geodesy",
+   "year": "2021",
+   "canonical": "Government District",
+   "units": "38",
+   "boundaryID": "DEU-ADM2-9070358"
+  },
+  "DK/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/DNK/ADM1/geoBoundaries-DNK-ADM1_simplified.geojson",
+   "sha256": "24a50a87a6b75ecae0886d4589ba927ec3e6a60b49c152fe1ce4e00d42bd0229",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "source": "geoBoundaries, Web Vectors Map",
+   "year": "2021",
+   "canonical": "",
+   "units": "5",
+   "boundaryID": "DNK-ADM1-84455774"
+  },
+  "DK/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/DNK/ADM2/geoBoundaries-DNK-ADM2_simplified.geojson",
+   "sha256": "ee716e69374e75c0c25ae4daca900feaed3499d32b90de222b16e027668cb1ac",
+   "license": "Public Domain",
+   "source": "geoBoundaries, Wikimedia Commons",
+   "year": "2018",
+   "canonical": "kommune",
+   "units": "98",
+   "boundaryID": "DNK-ADM2-71786716"
+  },
+  "EE/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/EST/ADM1/geoBoundaries-EST-ADM1_simplified.geojson",
+   "sha256": "3bf43de1d0694ae3e58682135489f732924f71572ec84d0a0d2d27ca9f0d45d3",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2016",
+   "canonical": "",
+   "units": "15",
+   "boundaryID": "EST-ADM1-21999144"
+  },
+  "EE/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/EST/ADM2/geoBoundaries-EST-ADM2_simplified.geojson",
+   "sha256": "43433e20b2f36ec146297ae7bd873e9b93da0285de057a6fa3c9993c30acc06a",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "",
+   "units": "215",
+   "boundaryID": "EST-ADM2-1311010"
+  },
+  "ES/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ESP/ADM1/geoBoundaries-ESP-ADM1_simplified.geojson",
+   "sha256": "ef76eb3488ffb32553da5437baeab880a8835087f1d3cc3cfc4268d0107edd42",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "source": "Instituto de Geografico Nacional",
+   "year": "2017",
+   "canonical": "",
+   "units": "19",
+   "boundaryID": "ESP-ADM1-25490228"
+  },
+  "ES/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ESP/ADM2/geoBoundaries-ESP-ADM2_simplified.geojson",
+   "sha256": "53c4d74a790cc685587845b80e724ae963ff10e690f85f4079c88668888da6cb",
+   "license": "National Institute of Statistics (INE) Data License",
+   "source": "El Instituto Nacional de Estadstica",
+   "year": "2018",
+   "canonical": "Province",
+   "units": "52",
+   "boundaryID": "ESP-ADM2-93216281"
+  },
+  "FI/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/FIN/ADM1/geoBoundaries-FIN-ADM1_simplified.geojson",
+   "sha256": "c6ada8b02c1a95faf7231612f2ebc01b75fa2d9a136413c9569036462abf71d8",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "",
+   "units": "19",
+   "boundaryID": "FIN-ADM1-49019192"
+  },
+  "FI/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/FIN/ADM2/geoBoundaries-FIN-ADM2_simplified.geojson",
+   "sha256": "ea96525065ea952b0630b283d0ddbe852ea5ad78eee87090f784268aef6319d6",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2016",
+   "canonical": "",
+   "units": "70",
+   "boundaryID": "FIN-ADM2-99834313"
+  },
+  "FR/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/FRA/ADM1/geoBoundaries-FRA-ADM1_simplified.geojson",
+   "sha256": "cb05d9ec15c3e5aac4a2d0605bb6e8779132afb4615cd1446abbe4d3ba441dca",
+   "license": "Etalab Open License 2.0",
+   "source": "Institut national de l'information géographique et forestière (IGN-F)",
+   "year": "2022",
+   "canonical": "Region",
+   "units": "13",
+   "boundaryID": "FRA-ADM1-19338628"
+  },
+  "FR/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/FRA/ADM2/geoBoundaries-FRA-ADM2_simplified.geojson",
+   "sha256": "75307e33d333227c6fd4735075cf7a0fdb860e621d1dbd6300287f717b76bdd2",
+   "license": "Etalab Open License 2.0",
+   "source": "Institut national de l'information géographique et forestière (IGN-F)",
+   "year": "2022",
+   "canonical": "Department",
+   "units": "96",
+   "boundaryID": "FRA-ADM2-29444166"
+  },
+  "GB/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/GBR/ADM1/geoBoundaries-GBR-ADM1_simplified.geojson",
+   "sha256": "3382cb6c584bf0623c2825077995ee551b5bbd8cc8e3f25083a56eeba9654ec1",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "source": "Eurostat- European Commission",
+   "year": "2021",
+   "canonical": "Country",
+   "units": "4",
+   "boundaryID": "GBR-ADM1-14339913"
+  },
+  "GB/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/GBR/ADM2/geoBoundaries-GBR-ADM2_simplified.geojson",
+   "sha256": "6f7e1d27fcefb9a828aa6f54cef7aef8756dd5504c75deeef02e209eb0d15f56",
+   "license": "Open Government Licence v3.0",
+   "source": "Office for National Statistics Open Geography Portal",
+   "year": "2019",
+   "canonical": "Counties and Unitary Authorities",
+   "units": "216",
+   "boundaryID": "GBR-ADM2-9080712"
+  },
+  "GR/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/GRC/ADM1/geoBoundaries-GRC-ADM1_simplified.geojson",
+   "sha256": "d3d3194c3ca6f3ae45946cae6625faeaa8860de2f734c73edc2f1d39e0a8e0dd",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "source": "EuroGeoGraphics, Regional IM Working Group - Europe",
+   "year": "2016",
+   "canonical": "Decentralized administration",
+   "units": "8",
+   "boundaryID": "GRC-ADM1-93993887"
+  },
+  "GR/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/GRC/ADM2/geoBoundaries-GRC-ADM2_simplified.geojson",
+   "sha256": "0ebf4e07316bf78501173f7ef88be5c8de6219883f33cc7ed60c824de61a2b95",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "source": "EuroGeoGraphics, Regional IM Working Group - Europe",
+   "year": "2016",
+   "canonical": "",
+   "units": "14",
+   "boundaryID": "GRC-ADM2-26713481"
+  },
+  "HR/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/HRV/ADM1/geoBoundaries-HRV-ADM1_simplified.geojson",
+   "sha256": "01d85455bdea5373aa753a8864d4c0017db53addaa2cb044a8a0ff88b5debadc",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "Croatia",
+   "units": "21",
+   "boundaryID": "HRV-ADM1-27960609"
+  },
+  "HR/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/HRV/ADM2/geoBoundaries-HRV-ADM2_simplified.geojson",
+   "sha256": "8e03411f7ac2b8d9a136756ec1b2470932a197ac9ddf0d5484842d5a5034020d",
+   "license": "Creative Commons Attribution-ShareAlike 2.0",
+   "source": "Open Street Map, geoBoundaries",
+   "year": "2021",
+   "canonical": "Municipalities and Towns",
+   "units": "560",
+   "boundaryID": "HRV-ADM2-41942358"
+  },
+  "HU/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/HUN/ADM1/geoBoundaries-HUN-ADM1_simplified.geojson",
+   "sha256": "898e256917bb7d01fbcdf1e320ebf3d3429a6f9aa3c7c5d2e01b1c9fe3c77ae4",
+   "license": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+   "source": "geoBoundaries, Wikimedia Commons",
+   "year": "2011",
+   "canonical": "County",
+   "units": "20",
+   "boundaryID": "HUN-ADM1-22733592"
+  },
+  "HU/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/HUN/ADM2/geoBoundaries-HUN-ADM2_simplified.geojson",
+   "sha256": "2813664949b6fc0e218bc7ab9bce87e4032b92c6e4ddbe8e531fd2ea07dcb59d",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "",
+   "units": "198",
+   "boundaryID": "HUN-ADM2-29324351"
+  },
+  "IE/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IRL/ADM1/geoBoundaries-IRL-ADM1_simplified.geojson",
+   "sha256": "8a500a1b125ffa0ab7978c9739244010fd3edb53f7bc0bf11c7cc4a4c5a26c70",
+   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+   "source": "Ordnance Survey Ireland",
+   "year": "2024",
+   "canonical": "County",
+   "units": "26",
+   "boundaryID": "IRL-ADM1-98446701"
+  },
+  "IE/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IRL/ADM2/geoBoundaries-IRL-ADM2_simplified.geojson",
+   "sha256": "cff2d041be57f539ea1980a2f03ce62a16bfc8fd8890795ede38a2660dd40c88",
+   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+   "source": "Ordnance Survey Ireland",
+   "year": "2024",
+   "canonical": "Municipal District, Borough District, City Council",
+   "units": "106",
+   "boundaryID": "IRL-ADM2-88711030"
+  },
+  "IS/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ISL/ADM1/geoBoundaries-ISL-ADM1_simplified.geojson",
+   "sha256": "e96852f47e51a9f12077b23070c14e13094f35f80e33fb03642c7e60e490824b",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "",
+   "units": "8",
+   "boundaryID": "ISL-ADM1-53860390"
+  },
+  "IS/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ISL/ADM2/geoBoundaries-ISL-ADM2_simplified.geojson",
+   "sha256": "2a2af2c157beb216a23b3e9c4b6320daccf8a3e319bc2a9da4ed68edffe22ccc",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "source": "National Land Survey of Iceland",
+   "year": "2016",
+   "canonical": "Municipalities",
+   "units": "74",
+   "boundaryID": "ISL-ADM2-244011"
+  },
+  "IT/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ITA/ADM1/geoBoundaries-ITA-ADM1_simplified.geojson",
+   "sha256": "2a35f363c1be57972b15de02ebb148cb5160a844c989c8a76e76ea61ff3288fe",
+   "license": "Creative Commons Attribution 3.0 License",
+   "source": "ISTAT, National Institute of Statistics",
+   "year": "2023",
+   "canonical": "",
+   "units": "5",
+   "boundaryID": "ITA-ADM1-72843720"
+  },
+  "IT/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ITA/ADM2/geoBoundaries-ITA-ADM2_simplified.geojson",
+   "sha256": "a5f5bfa3b40c925372d82ec5daf69dab825ad353127f9023a397530947cc54b6",
+   "license": "Creative Commons Attribution 3.0 License",
+   "source": "ISTAT, National Institute of Statistics",
+   "year": "2023",
+   "canonical": "",
+   "units": "20",
+   "boundaryID": "ITA-ADM2-23120603"
+  },
+  "LI/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/LIE/ADM1/geoBoundaries-LIE-ADM1_simplified.geojson",
+   "sha256": "d9e2580c8de31bb95955be0674e84aced583f139913dc70734ae0197dc422f1b",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "",
+   "units": "11",
+   "boundaryID": "LIE-ADM1-41692755"
+  },
+  "LT/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/LTU/ADM1/geoBoundaries-LTU-ADM1_simplified.geojson",
+   "sha256": "2238d0e2c37021e5f7755442a0dedfb5d2f211ccdcabcfcecb78cae327bc1dc1",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "Counties",
+   "units": "10",
+   "boundaryID": "LTU-ADM1-39236102"
+  },
+  "LT/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/LTU/ADM2/geoBoundaries-LTU-ADM2_simplified.geojson",
+   "sha256": "430c7100ec4ed3eecd859b63889c5d9c99c5d94c2dabb1538800532ce87f9fe8",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "",
+   "units": "60",
+   "boundaryID": "LTU-ADM2-59024439"
+  },
+  "LU/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/LUX/ADM1/geoBoundaries-LUX-ADM1_simplified.geojson",
+   "sha256": "3fead2ddaaa5664665acd825c03732e3d2c12f2a321102e4cd74d3c85e63e3e0",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "",
+   "units": "12",
+   "boundaryID": "LUX-ADM1-76397094"
+  },
+  "LU/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/LUX/ADM2/geoBoundaries-LUX-ADM2_simplified.geojson",
+   "sha256": "540380927f2e71b14e92da8201d64dab14479ae674a6b85fea7c5791ab5cdf55",
+   "license": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+   "source": "Le Gouvernement du Grande Duche de Luxembourg",
+   "year": "2018",
+   "canonical": "commune",
+   "units": "102",
+   "boundaryID": "LUX-ADM2-39973317"
+  },
+  "LV/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/LVA/ADM1/geoBoundaries-LVA-ADM1_simplified.geojson",
+   "sha256": "85448f3cd26cb9e5defb820cb34ba4f556c0342d298a0b5292c2780b0be0e0af",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "source": "Geoportal of Latvia",
+   "year": "2021",
+   "canonical": "Administratīvās teritorijas",
+   "units": "43",
+   "boundaryID": "LVA-ADM1-71098776"
+  },
+  "LV/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/LVA/ADM2/geoBoundaries-LVA-ADM2_simplified.geojson",
+   "sha256": "74e8cacb241ec30ad85f2c61297da3e2ec4e0203aae5caeaee61e0bcc1a988b3",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "source": "Valsts zemes dienests",
+   "year": "2021",
+   "canonical": "pilsētās un pagastos",
+   "units": "589",
+   "boundaryID": "LVA-ADM2-27541924"
+  },
+  "MC/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MCO/ADM1/geoBoundaries-MCO-ADM1_simplified.geojson",
+   "sha256": "ba52695b1fcbfc8447238b2a4efa81858b830d4ce09e947f3baef593b49855c0",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "",
+   "units": "1",
+   "boundaryID": "MCO-ADM1-64170238"
+  },
+  "MC/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MCO/ADM2/geoBoundaries-MCO-ADM2_simplified.geojson",
+   "sha256": "4c61dcf3a52db7ec47346da165a35f346f23c62b98769c9a78aba3bf5c645c9b",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "",
+   "units": "9",
+   "boundaryID": "MCO-ADM2-19026983"
+  },
+  "MD/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MDA/ADM1/geoBoundaries-MDA-ADM1_simplified.geojson",
+   "sha256": "1eb35a79e7dc1f358574f35efc57a71d5ea6e97f1d98804824c2943e153d6a26",
+   "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+   "source": "UNHCR, OCHA FISS",
+   "year": "2020",
+   "canonical": "Districts",
+   "units": "37",
+   "boundaryID": "MDA-ADM1-25212430"
+  },
+  "ME/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MNE/ADM1/geoBoundaries-MNE-ADM1_simplified.geojson",
+   "sha256": "dae710167950cbbbfb2f54765169af2321d68bfeda3878b778f0cb4b2239aaa8",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "",
+   "units": "23",
+   "boundaryID": "MNE-ADM1-59799669"
+  },
+  "MK/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MKD/ADM1/geoBoundaries-MKD-ADM1_simplified.geojson",
+   "sha256": "0839d5f9fe00dd8ba4a195ab3458afbdab0198ba35c9f7fe1e9c62eb036e6adf",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "source": "EuroGeographics and NTES (Nomenclature of Territorial Units for Statistics - Republic of Macedonia State Statistical Office), Regional IM Working Group - Europe",
+   "year": "2016",
+   "canonical": "Statistical Region",
+   "units": "8",
+   "boundaryID": "MKD-ADM1-19869673"
+  },
+  "MK/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MKD/ADM2/geoBoundaries-MKD-ADM2_simplified.geojson",
+   "sha256": "5ea3452e50701587640fc87c0716a9c49274673388ebc525c11a77f836ae9dae",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "source": "EuroGeographics, Regional IM Working Group - Europe",
+   "year": "2016",
+   "canonical": "Opštini",
+   "units": "84",
+   "boundaryID": "MKD-ADM2-65306769"
+  },
+  "MT/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MLT/ADM1/geoBoundaries-MLT-ADM1_simplified.geojson",
+   "sha256": "ab2809748d54fd4e6a6d4e7581122cc015b5f16a6487de19d7a48b8b5450df41",
+   "license": "Public Domain",
+   "source": "geoBoundaries, d-maps.com",
+   "year": "2022",
+   "canonical": "Local Council",
+   "units": "68",
+   "boundaryID": "MLT-ADM1-83640313"
+  },
+  "NL/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/NLD/ADM1/geoBoundaries-NLD-ADM1_simplified.geojson",
+   "sha256": "0ab20aea79dc819bdf910b104699a58dfd6d8075a57d57b009eec7d1c7aab196",
+   "license": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+   "source": "National Georegister",
+   "year": "2022",
+   "canonical": "Province",
+   "units": "12",
+   "boundaryID": "NLD-ADM1-6811986"
+  },
+  "NL/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/NLD/ADM2/geoBoundaries-NLD-ADM2_simplified.geojson",
+   "sha256": "c6789f99bfddbc370755473f89f07e0c9bc38ce9779986c6ca797b011efb3288",
+   "license": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+   "source": "National Georegister",
+   "year": "2022",
+   "canonical": "Municipality",
+   "units": "344",
+   "boundaryID": "NLD-ADM2-6326949"
+  },
+  "NO/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/NOR/ADM1/geoBoundaries-NOR-ADM1_simplified.geojson",
+   "sha256": "2c2d01f2cc246a7bf29253219112980b7d981791742472873b41b41b3c3e0ce0",
+   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+   "source": "Kartverket",
+   "year": "2022",
+   "canonical": "Fylke",
+   "units": "11",
+   "boundaryID": "NOR-ADM1-71437522"
+  },
+  "NO/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/NOR/ADM2/geoBoundaries-NOR-ADM2_simplified.geojson",
+   "sha256": "07457cfc4b6a26237a41345634889b2f371b2460c412de8ad2c83d6b80791cfa",
+   "license": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+   "source": "2021",
+   "year": "2021",
+   "canonical": "Kommuner",
+   "units": "363",
+   "boundaryID": "NOR-ADM2-32940066"
+  },
+  "PL/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/POL/ADM1/geoBoundaries-POL-ADM1_simplified.geojson",
+   "sha256": "149668b6553741decfcc347f50904e621a8593e268704fec0bdd8f35012091c7",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "",
+   "units": "16",
+   "boundaryID": "POL-ADM1-17162690"
+  },
+  "PL/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/POL/ADM2/geoBoundaries-POL-ADM2_simplified.geojson",
+   "sha256": "fdeae1e950d20c6ff4cb7f788773375bca7d4f99d0a4992f234eee44d029721f",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "Geoboundaries, OpenStreetMap",
+   "year": "2017",
+   "canonical": "",
+   "units": "380",
+   "boundaryID": "POL-ADM2-97123803"
+  },
+  "PT/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PRT/ADM1/geoBoundaries-PRT-ADM1_simplified.geojson",
+   "sha256": "0f7fe5706b08e70a02a40cec16f3cd3f1d34119692761506c2942189a181cb2a",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "DG Territory",
+   "year": "2016",
+   "canonical": "",
+   "units": "20",
+   "boundaryID": "PRT-ADM1-24955722"
+  },
+  "PT/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PRT/ADM2/geoBoundaries-PRT-ADM2_simplified.geojson",
+   "sha256": "710bdaac87461c6d2eabc809371f88705ebf46660bcf9452b5e993fd3f8544ad",
+   "license": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+   "source": "Wikipedia",
+   "year": "2020",
+   "canonical": "gbOpen",
+   "units": "311",
+   "boundaryID": "PRT-ADM2-2272694"
+  },
+  "RO/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ROU/ADM1/geoBoundaries-ROU-ADM1_simplified.geojson",
+   "sha256": "9aaab3efe25658167b88ec0bffeee30211f3fd9a14e3e3373bc94baf9aaf84d2",
+   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+   "source": "World Bank",
+   "year": "2017",
+   "canonical": "Counties",
+   "units": "42",
+   "boundaryID": "ROU-ADM1-60013409"
+  },
+  "RO/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ROU/ADM2/geoBoundaries-ROU-ADM2_simplified.geojson",
+   "sha256": "dd0abd2411547cc7a95fa4b2fea6c000003f601befccca34e4c981fc5d41649e",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "source": "Agentia Nationala de Cadastru si Publicitate Imobiliara",
+   "year": "2016",
+   "canonical": "municipalities",
+   "units": "3235",
+   "boundaryID": "ROU-ADM2-2599482"
+  },
+  "RS/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SRB/ADM1/geoBoundaries-SRB-ADM1_simplified.geojson",
+   "sha256": "ff6e23ae9b7615d5a9a0aee6fa0804f66770bc1bc509084d08f4238dc4dcf38e",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "district",
+   "units": "25",
+   "boundaryID": "SRB-ADM1-41074048"
+  },
+  "RS/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SRB/ADM2/geoBoundaries-SRB-ADM2_simplified.geojson",
+   "sha256": "b680321cbcf1733e60ac564fe80d585c7cb0c7599daac539c8922f18e1f69a43",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "",
+   "units": "145",
+   "boundaryID": "SRB-ADM2-33768554"
+  },
+  "RU/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/RUS/ADM1/geoBoundaries-RUS-ADM1_simplified.geojson",
+   "sha256": "54cf96e95d8444b9692fe8a8d7b8bc452254377c145f5041fae67a38ff8bfff8",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "",
+   "units": "83",
+   "boundaryID": "RUS-ADM1-28173009"
+  },
+  "RU/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/RUS/ADM2/geoBoundaries-RUS-ADM2_simplified.geojson",
+   "sha256": "dde31145fc49ed5379b5a0019b2cfdf6485153619f6a6e8b3fc16216f8fb37a8",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "Raion",
+   "units": "2328",
+   "boundaryID": "RUS-ADM2-50074027"
+  },
+  "SE/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SWE/ADM1/geoBoundaries-SWE-ADM1_simplified.geojson",
+   "sha256": "d234790fec728a271afc0af7500520ee10e2744e5f717d0039971dc92f046bc1",
+   "license": "Creative Commons Attribution 3.0 License",
+   "source": "geoBoundaries, Erik Frohne",
+   "year": "2009",
+   "canonical": "County",
+   "units": "21",
+   "boundaryID": "SWE-ADM1-68755315"
+  },
+  "SE/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SWE/ADM2/geoBoundaries-SWE-ADM2_simplified.geojson",
+   "sha256": "aaf64a503364f543faffa4316491ebb2c1b33b369150abe9620e56ff7d7515b0",
+   "license": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+   "source": "geoBoundaries, Wikimedia Commons",
+   "year": "2017",
+   "canonical": "Municipality",
+   "units": "290",
+   "boundaryID": "SWE-ADM2-70781695"
+  },
+  "SI/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SVN/ADM1/geoBoundaries-SVN-ADM1_simplified.geojson",
+   "sha256": "59e13691bba0391116cb0737f70083f6e687f7e01295a09cf1c838987789003e",
+   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+   "source": "Eurostat- European Commission",
+   "year": "2021",
+   "canonical": "Macroregions",
+   "units": "2",
+   "boundaryID": "SVN-ADM1-3739544"
+  },
+  "SI/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SVN/ADM2/geoBoundaries-SVN-ADM2_simplified.geojson",
+   "sha256": "321dc135e3769b97b7c4f250c40643bde079645a1b30ddd02ba23e3455220198",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "",
+   "units": "213",
+   "boundaryID": "SVN-ADM2-79292919"
+  },
+  "SK/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SVK/ADM1/geoBoundaries-SVK-ADM1_simplified.geojson",
+   "sha256": "bb0021e6165ffec25174df923613f170a057dd38f4d19034889d5a5969067597",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "",
+   "units": "8",
+   "boundaryID": "SVK-ADM1-25762395"
+  },
+  "SK/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SVK/ADM2/geoBoundaries-SVK-ADM2_simplified.geojson",
+   "sha256": "e1d49462647ff4772304c1d467ae07faf4e9f5a34b30d5401441950ddd2805c1",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "Okres",
+   "units": "79",
+   "boundaryID": "SVK-ADM2-56367889"
+  },
+  "SM/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SMR/ADM1/geoBoundaries-SMR-ADM1_simplified.geojson",
+   "sha256": "fb3bc45f4f50982b0f0917daf0eef5b24ba7cf5cda3a2fa73ee37f33c5e72832",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "",
+   "units": "9",
+   "boundaryID": "SMR-ADM1-276375"
+  },
+  "UA/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/UKR/ADM1/geoBoundaries-UKR-ADM1_simplified.geojson",
+   "sha256": "6027f04295e84f88f9db067e5ba686a0239fc944b50d3d633c0f420845119ee0",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "",
+   "units": "27",
+   "boundaryID": "UKR-ADM1-14850775"
+  },
+  "UA/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/UKR/ADM2/geoBoundaries-UKR-ADM2_simplified.geojson",
+   "sha256": "015533860a9ca829d54e8062c4faabc0f886c274a962e407807498676aab6957",
+   "license": "Public Domain",
+   "source": "geoBoundaries, Wikimedia Commons",
+   "year": "2006",
+   "canonical": "Raions",
+   "units": "495",
+   "boundaryID": "UKR-ADM2-74538382"
+  },
+  "XK/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/XKX/ADM1/geoBoundaries-XKX-ADM1_simplified.geojson",
+   "sha256": "52f8597324e6e6a8a13b419dc9dc6d91b1a34a3c28ea6a6edd07fb44db94f06f",
+   "license": "Creative Commons Attribution-ShareAlike 2.0",
+   "source": "Open Street Map",
+   "year": "2021",
+   "canonical": "Municipalities",
+   "units": "48",
+   "boundaryID": "XKX-ADM1-2360587"
+  },
+  "XK/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/XKX/ADM2/geoBoundaries-XKX-ADM2_simplified.geojson",
+   "sha256": "d4f0f884794712231b1e2b4ac39ac6b28292121847dc40ff470093bc11e9651b",
+   "license": "Creative Commons Attribution-ShareAlike 2.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "Municipality",
+   "units": "38",
+   "boundaryID": "XKX-ADM2-46174442"
+  },
+  "MX/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MEX/ADM1/geoBoundaries-MEX-ADM1_simplified.geojson",
+   "sha256": "b423203a468351f334077096fc28a2e3cc6851c68d7a0710e341e780955b8425",
+   "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+   "source": "Instituto Nacional de Estadística y Geografía (INEGI)",
+   "year": "2020",
+   "canonical": "gbOpen",
+   "units": "32",
+   "boundaryID": "MEX-ADM1-31927357"
+  },
+  "MX/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MEX/ADM2/geoBoundaries-MEX-ADM2_simplified.geojson",
+   "sha256": "9972ead8a63a67032e2484007a6286a5ccca0df6e4883b822c08cc25e12b4c71",
+   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+   "source": "World Bank",
+   "year": "2012",
+   "canonical": "municipios",
+   "units": "2457",
+   "boundaryID": "MEX-ADM2-50627088"
+  },
+  "GT/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/GTM/ADM1/geoBoundaries-GTM-ADM1_simplified.geojson",
+   "sha256": "13b7df202c7dadd3b5c025fc1370f2afa26a4e31c89e8cfaeb57ddb1f5d12d11",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "",
+   "units": "22",
+   "boundaryID": "GTM-ADM1-53557124"
+  },
+  "GT/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/GTM/ADM2/geoBoundaries-GTM-ADM2_simplified.geojson",
+   "sha256": "6d38c3342eedd975cf793c30361b0c5b89167b78156648e8eb6eb53ae76839ca",
+   "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+   "source": "Coordinadora Nacional Para La Reducción De Desastres, OCHA FISS",
+   "year": "2021",
+   "canonical": "Municipio",
+   "units": "342",
+   "boundaryID": "GTM-ADM2-79465075"
+  },
+  "BZ/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BLZ/ADM1/geoBoundaries-BLZ-ADM1_simplified.geojson",
+   "sha256": "4542cf9437a9572096b8da2f24491db063fae6fc908b0fc9e83e3b9eea76fbe4",
+   "license": "Creative Commons Attribution 2.5 Generic",
+   "source": "geoBoundaries, Wikimedia Commons",
+   "year": "2006",
+   "canonical": "Districts",
+   "units": "6",
+   "boundaryID": "BLZ-ADM1-66346737"
+  },
+  "BZ/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BLZ/ADM2/geoBoundaries-BLZ-ADM2_simplified.geojson",
+   "sha256": "6448a6e40b6b5a5ff91d2b2db42477e104c1d8fa98cc372f319cb05c70c8afaf",
+   "license": "Public Domain",
+   "source": "geoBoundaries, Wikipedia",
+   "year": "2008",
+   "canonical": "Constituencies",
+   "units": "31",
+   "boundaryID": "BLZ-ADM2-1456440"
+  },
+  "SV/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SLV/ADM1/geoBoundaries-SLV-ADM1_simplified.geojson",
+   "sha256": "97a96ff14181819dd0c47620fcf6990ef8e86101c06dc22603f28a5a146eb812",
+   "license": "Creative Commons Attribution-ShareAlike 2.0",
+   "source": "Open Street Map",
+   "year": "2021",
+   "canonical": "Departments",
+   "units": "14",
+   "boundaryID": "SLV-ADM1-98794003"
+  },
+  "SV/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SLV/ADM2/geoBoundaries-SLV-ADM2_simplified.geojson",
+   "sha256": "2ac41ce82cff95e5f945f3bbf4af0f555d18945cc2f01c9d1cf69e66101ac9ee",
+   "license": "Public Domain",
+   "source": "geoBoundaries",
+   "year": "2007",
+   "canonical": "Municipalities",
+   "units": "272",
+   "boundaryID": "SLV-ADM2-79315794"
+  },
+  "HN/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/HND/ADM1/geoBoundaries-HND-ADM1_simplified.geojson",
+   "sha256": "a433f85d1fbb07513e4256185f2c18b44b4431c10ddde7436c2e65ce9f5550b2",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "Departments",
+   "units": "18",
+   "boundaryID": "HND-ADM1-10453824"
+  },
+  "HN/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/HND/ADM2/geoBoundaries-HND-ADM2_simplified.geojson",
+   "sha256": "8019d03077d11aff0530d0a27debe35e88302080b3ced8a01de81d90e29d74f3",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "source": "Gobierno de la República de Honduras, Red Honduras",
+   "year": "2019",
+   "canonical": "Municipalities",
+   "units": "298",
+   "boundaryID": "HND-ADM2-96931356"
+  },
+  "NI/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/NIC/ADM1/geoBoundaries-NIC-ADM1_simplified.geojson",
+   "sha256": "65ef77165e95718d4370b0e124bedd3c28efae3f5622b3c8c31bf94c12b10477",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "Departamentos",
+   "units": "17",
+   "boundaryID": "NIC-ADM1-94367503"
+  },
+  "NI/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/NIC/ADM2/geoBoundaries-NIC-ADM2_simplified.geojson",
+   "sha256": "94c35551ab07fd29d35a9d07ee984e63afd4d177dfa20f7b1634c04beb2851f5",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "",
+   "units": "153",
+   "boundaryID": "NIC-ADM2-1004716"
+  },
+  "CR/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CRI/ADM1/geoBoundaries-CRI-ADM1_simplified.geojson",
+   "sha256": "ca9ccc57eae936ac80f7cc9ca6099631ff8f39d74c434536843f4cb3906acf3c",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "",
+   "units": "7",
+   "boundaryID": "CRI-ADM1-80129987"
+  },
+  "CR/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CRI/ADM2/geoBoundaries-CRI-ADM2_simplified.geojson",
+   "sha256": "68dfe8272f25ecbaeec54d5f503a2345c993ae6dd206165d1e0c1fe3923be041",
+   "license": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+   "source": "geoBoundaries, Wikimedia Commons",
+   "year": "2020",
+   "canonical": "Cantons",
+   "units": "83",
+   "boundaryID": "CRI-ADM2-36466004"
+  },
+  "PA/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PAN/ADM1/geoBoundaries-PAN-ADM1_simplified.geojson",
+   "sha256": "26748eb8e91cd6ce4282b90e1919c30136749dc157789780b9d9bf7afc738554",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "",
+   "units": "13",
+   "boundaryID": "PAN-ADM1-82927092"
+  },
+  "PA/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PAN/ADM2/geoBoundaries-PAN-ADM2_simplified.geojson",
+   "sha256": "be78165d0da9234c2aadbfee29191a5517eabd3f2dce887349bd9904baf8d60c",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "source": "Milton Solano, of the Smithsonian Tropical Research Institute, on ArcGIS online, GIS Laboratory. Smithsonian Tropical Research Institute, Panama, 2012",
+   "year": "2012",
+   "canonical": "",
+   "units": "76",
+   "boundaryID": "PAN-ADM2-35544464"
+  },
+  "CU/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CUB/ADM1/geoBoundaries-CUB-ADM1_simplified.geojson",
+   "sha256": "34831bd691c3a76b622b4c4948837b9413978a8bd3618bf1559c731c1f28ae64",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "",
+   "units": "16",
+   "boundaryID": "CUB-ADM1-62585838"
+  },
+  "CU/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CUB/ADM2/geoBoundaries-CUB-ADM2_simplified.geojson",
+   "sha256": "0fc76cc96fa77b3ef5dc7d6ab96019f743406badbdc7b1d496e1eb87f0a228dc",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "",
+   "units": "168",
+   "boundaryID": "CUB-ADM2-75667366"
+  },
+  "JM/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/JAM/ADM1/geoBoundaries-JAM-ADM1_simplified.geojson",
+   "sha256": "a4e2184db84fb660970d5193177cc891ac4e321f5de41b03cbaa5a56d1b55c8f",
+   "license": "Creative Commons Attribution-ShareAlike 2.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2011",
+   "canonical": "parish",
+   "units": "14",
+   "boundaryID": "JAM-ADM1-11528761"
+  },
+  "JM/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/JAM/ADM2/geoBoundaries-JAM-ADM2_simplified.geojson",
+   "sha256": "0d89f2837366cf89b10fe891fc6b185cf499691abf9652540ea57c11ddc08362",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "Justin Meyers, Planning Office of Jamaica",
+   "year": "2017",
+   "canonical": "community",
+   "units": "827",
+   "boundaryID": "JAM-ADM2-35162164"
+  },
+  "HT/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/HTI/ADM1/geoBoundaries-HTI-ADM1_simplified.geojson",
+   "sha256": "9704b8ae119363da051b973a06535e3412e08264f971b3184ffb5502d6035d8d",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "Departments",
+   "units": "10",
+   "boundaryID": "HTI-ADM1-49955354"
+  },
+  "HT/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/HTI/ADM2/geoBoundaries-HTI-ADM2_simplified.geojson",
+   "sha256": "323022fc8bba4d0342caa7f91ebe4ea71ebfa0a602e8ddd3a79f8a282aaa035d",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "",
+   "units": "42",
+   "boundaryID": "HTI-ADM2-57096268"
+  },
+  "DO/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/DOM/ADM1/geoBoundaries-DOM-ADM1_simplified.geojson",
+   "sha256": "544e946d4ad579a9d4c756d06654f21cbf794bd1128d9c71afeffd3cf59dc690",
+   "license": "Public Domain",
+   "source": "Natural Earth",
+   "year": "2022",
+   "canonical": "Province",
+   "units": "32",
+   "boundaryID": "DOM-ADM1-93820187"
+  },
+  "DO/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/DOM/ADM2/geoBoundaries-DOM-ADM2_simplified.geojson",
+   "sha256": "d93f2520dfcbee08f0417ca9e7570a42d2e36d8ebeb10f34f80d115c990790ab",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "source": "Caribbean GeoPortal, N/A",
+   "year": "2020",
+   "canonical": "Municipalities",
+   "units": "155",
+   "boundaryID": "DOM-ADM2-3306468"
+  },
+  "BS/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BHS/ADM1/geoBoundaries-BHS-ADM1_simplified.geojson",
+   "sha256": "d8dc4d9ab332e90a7bf777813d7c98819a04f6d2e64458801be156f9e85ca8c0",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "source": "Haiti GeoPortal",
+   "year": "09-09-2017 to 24-08-2020",
+   "canonical": "Districts",
+   "units": "32",
+   "boundaryID": "BHS-ADM1-57655419"
+  },
+  "BS/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BHS/ADM2/geoBoundaries-BHS-ADM2_simplified.geojson",
+   "sha256": "45c539b70b01a6c8eafe3b970bb3a594d73fb0bd7dbd34e6ef03c0a693e0e52d",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "Second Schedule Districts & Third Schedule Districts",
+   "units": "34",
+   "boundaryID": "BHS-ADM2-86173395"
+  },
+  "BB/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BRB/ADM1/geoBoundaries-BRB-ADM1_simplified.geojson",
+   "sha256": "d4c4d9eb00ef39fbc5ed1af6a172c5b884621a1be587a30212485360d5bccb5e",
+   "license": "Creative Commons Attribution 2.5 Generic",
+   "source": "geoBoundaries, Wikimedia",
+   "year": "2005",
+   "canonical": "Parish",
+   "units": "11",
+   "boundaryID": "BRB-ADM1-18249212"
+  },
+  "TT/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/TTO/ADM1/geoBoundaries-TTO-ADM1_simplified.geojson",
+   "sha256": "62964b70a16dc6624cb29f55d167554dc1b10b6d156094c16e88bcb7130a5b0f",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "",
+   "units": "14",
+   "boundaryID": "TTO-ADM1-22272344"
+  },
+  "AG/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ATG/ADM1/geoBoundaries-ATG-ADM1_simplified.geojson",
+   "sha256": "1e3259dbfdd9558ada55f01649f899d0c12bae6cb0cc55b7ed60cecacb988bae",
+   "license": "Public Domain",
+   "source": "geoBoundaries, Wikimedia",
+   "year": "2009",
+   "canonical": "Parish and Dependency",
+   "units": "8",
+   "boundaryID": "ATG-ADM1-74100532"
+  },
+  "DM/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/DMA/ADM1/geoBoundaries-DMA-ADM1_simplified.geojson",
+   "sha256": "97d635f6381a598e9f4f3d749a26902357552695eb06bd2c43b9d1b8d343e8a5",
+   "license": "Creative Commons Attribution 2.5 Generic",
+   "source": "geoBoundaries, Wikimedia Commons",
+   "year": "2005",
+   "canonical": "Parish",
+   "units": "10",
+   "boundaryID": "DMA-ADM1-96108325"
+  },
+  "GD/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/GRD/ADM1/geoBoundaries-GRD-ADM1_simplified.geojson",
+   "sha256": "f045639f2717bedda393514d9ac67ec86f697b416f5d37768822c4ebbdfd8faf",
+   "license": "Creative Commons Attribution-ShareAlike 2.0",
+   "source": "OpenStreetMap, Wikipedia",
+   "year": "2017",
+   "canonical": "Parish",
+   "units": "7",
+   "boundaryID": "GRD-ADM1-93511190"
+  },
+  "KN/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/KNA/ADM1/geoBoundaries-KNA-ADM1_simplified.geojson",
+   "sha256": "160325a4e73509da930eb3b80c94193e5d57009c5070f5fd1579403b7dd65e4f",
+   "license": "Creative Commons Attribution-ShareAlike 2.0",
+   "source": "OpenStreetMap",
+   "year": "2021",
+   "canonical": "parish",
+   "units": "14",
+   "boundaryID": "KNA-ADM1-52472329"
+  },
+  "LC/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/LCA/ADM1/geoBoundaries-LCA-ADM1_simplified.geojson",
+   "sha256": "ec089406801f0bebbd796672a512831894ca13e04236cbe2ea40a6fefc84bd53",
+   "license": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+   "source": "Wikimedia Commons, Wikimedia Commons",
+   "year": "2015",
+   "canonical": "District",
+   "units": "10",
+   "boundaryID": "LCA-ADM1-63095687"
+  },
+  "LC/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/LCA/ADM2/geoBoundaries-LCA-ADM2_simplified.geojson",
+   "sha256": "e94c86cb10d71edaf103fa7dd3e2eec39f7738d5242e7f066fe3284ac9025093",
+   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+   "source": "Department of Physical Planning, Saint Lucia Open Data",
+   "year": "2019",
+   "canonical": "Communities",
+   "units": "547",
+   "boundaryID": "LCA-ADM2-8701671"
+  },
+  "VC/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/VCT/ADM1/geoBoundaries-VCT-ADM1_simplified.geojson",
+   "sha256": "79633cf11759cd1d3332d69c22d1d73ffb8187eed1e743cafbe57f28159e8a86",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "Parishes",
+   "units": "6",
+   "boundaryID": "VCT-ADM1-94954027"
+  },
+  "GL/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/GRL/ADM1/geoBoundaries-GRL-ADM1_simplified.geojson",
+   "sha256": "7ecce50fa52ff4d2bcc3d0b7799b02b2f4479b0471867db15ad0202883ff3c50",
+   "license": "Creative Commons Attribution-ShareAlike 3.0 Unported",
+   "source": "GeoBoundaries, Wikipedia",
+   "year": "2020",
+   "canonical": "Municipalities",
+   "units": "6",
+   "boundaryID": "GRL-ADM1-42512837"
+  },
+  "AR/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ARG/ADM1/geoBoundaries-ARG-ADM1_simplified.geojson",
+   "sha256": "d6272023694c7b8e9c3cc745fb2cb13754e8281b76781f2f26bf9c0b46c77952",
+   "license": "Creative Commons Attribution 2.5 Generic",
+   "source": "Wikimedia",
+   "year": "2006",
+   "canonical": "Province",
+   "units": "24",
+   "boundaryID": "ARG-ADM1-28365195"
+  },
+  "AR/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ARG/ADM2/geoBoundaries-ARG-ADM2_simplified.geojson",
+   "sha256": "b46f5ca16e05290d4014b74f95bed1aa6116de87ac66fd2da2d5d6edb52e880d",
+   "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+   "source": "Instituto Geografico Nacional and UNHCR, OCHA ROLAC",
+   "year": "2020",
+   "canonical": "departments",
+   "units": "526",
+   "boundaryID": "ARG-ADM2-61730980"
+  },
+  "BO/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BOL/ADM1/geoBoundaries-BOL-ADM1_simplified.geojson",
+   "sha256": "de0178b8b268657715df0132639891cd67568af98eddd6a823ad693241ff21c0",
+   "license": "Public Domain",
+   "source": "GeoBolivia, Derived from ADM3 layer",
+   "year": "2015",
+   "canonical": "",
+   "units": "9",
+   "boundaryID": "BOL-ADM1-26024454"
+  },
+  "BO/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BOL/ADM2/geoBoundaries-BOL-ADM2_simplified.geojson",
+   "sha256": "143b23f9d15ae3699bbfb43a58fa9762b41808510609e3cb5d222d4cb3d5040b",
+   "license": "Public Domain",
+   "source": "GeoBolivia, Derived from ADM3 layer",
+   "year": "2015",
+   "canonical": "",
+   "units": "110",
+   "boundaryID": "BOL-ADM2-80513517"
+  },
+  "BR/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BRA/ADM1/geoBoundaries-BRA-ADM1_simplified.geojson",
+   "sha256": "581d8e89276fbdf9f904cedf2f95281852b8347e920c1f3e0af4dc6970a79c95",
+   "license": "Creative Commons Attribution 2.5 Generic",
+   "source": "geoBoundaries, Wikimedia Commons",
+   "year": "2006",
+   "canonical": "State",
+   "units": "27",
+   "boundaryID": "BRA-ADM1-14911670"
+  },
+  "BR/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BRA/ADM2/geoBoundaries-BRA-ADM2_simplified.geojson",
+   "sha256": "b07128fc50c635a60b2c6bef90be3d4604e846990f0b4863ebb7c337fc2478cf",
+   "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+   "source": "Instituto Brasileiro de Geografia e Estatística (IBGE), OCHA ROLAC",
+   "year": "2020",
+   "canonical": "municipality",
+   "units": "5570",
+   "boundaryID": "BRA-ADM2-56859067"
+  },
+  "CL/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CHL/ADM1/geoBoundaries-CHL-ADM1_simplified.geojson",
+   "sha256": "7ebc5833ecc1542493e9ec73085f95572dc8ab06057eccad4cb3c029967f9e0d",
+   "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+   "source": "La Biblioteca del Congreso Nacional de Chile (BCN), OCHA ROLAC",
+   "year": "2020",
+   "canonical": "Regions",
+   "units": "16",
+   "boundaryID": "CHL-ADM1-47653553"
+  },
+  "CL/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CHL/ADM2/geoBoundaries-CHL-ADM2_simplified.geojson",
+   "sha256": "b55913f64cf7c1f7461ef36a806549416f408b3636e7e6040fc5f21f3ab80428",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "",
+   "units": "56",
+   "boundaryID": "CHL-ADM2-35621905"
+  },
+  "CO/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/COL/ADM1/geoBoundaries-COL-ADM1_simplified.geojson",
+   "sha256": "d4d1dc2161e5d36a4cb3de12efa34a136848ed6a6edca71806956246f9a345f0",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "source": "Instituto Geográfico Agustín Codazzi - IGAC",
+   "year": "2024",
+   "canonical": "Departamentos",
+   "units": "33",
+   "boundaryID": "COL-ADM1-41075838"
+  },
+  "CO/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/COL/ADM2/geoBoundaries-COL-ADM2_simplified.geojson",
+   "sha256": "0ad370873d3aeb08b4ea6d0e1e1e337a7854440d0b8ea2b6c78f3d4bdade31a4",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "source": "Departamento Administrativo Nacional de Estadistica",
+   "year": "2020",
+   "canonical": "",
+   "units": "1122",
+   "boundaryID": "COL-ADM2-7082276"
+  },
+  "EC/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ECU/ADM1/geoBoundaries-ECU-ADM1_simplified.geojson",
+   "sha256": "d54569c905a41fa51f5777fe4b13a9eeb58b38b5404065f9e3d71f3ce574185e",
+   "license": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+   "source": "geoBoundaries, Wikimedia Commons",
+   "year": "2011",
+   "canonical": "Province",
+   "units": "24",
+   "boundaryID": "ECU-ADM1-780006"
+  },
+  "EC/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ECU/ADM2/geoBoundaries-ECU-ADM2_simplified.geojson",
+   "sha256": "66fbf8e27c0b7f322aa11045b7228ba62825fcdda13f04728b76563354cdbcce",
+   "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+   "source": "INEC - Instituto Nacional de Estadística y Censos, OCHA ROLAC",
+   "year": "2019",
+   "canonical": "Cantons",
+   "units": "224",
+   "boundaryID": "ECU-ADM2-8360857"
+  },
+  "GY/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/GUY/ADM1/geoBoundaries-GUY-ADM1_simplified.geojson",
+   "sha256": "7ecb123d44594fae568736f422688d4f6fea435b3ab61bcd0e0f623cc2c02201",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "Regions",
+   "units": "10",
+   "boundaryID": "GUY-ADM1-73500413"
+  },
+  "GY/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/GUY/ADM2/geoBoundaries-GUY-ADM2_simplified.geojson",
+   "sha256": "f15364f7ed5e887c244d6693b26f38940794212364013544a2c14d4edd956de3",
+   "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+   "source": "DEVInfo LAC project, OCHA FISS",
+   "year": "2019",
+   "canonical": "Neighbourhood Councils",
+   "units": "27",
+   "boundaryID": "GUY-ADM2-73187651"
+  },
+  "PY/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PRY/ADM1/geoBoundaries-PRY-ADM1_simplified.geojson",
+   "sha256": "118b56a3d773f0dfac282ed117e8ab5e8548fafd88688b56130b096b1d03ee0b",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "source": "Direcion General de Estadica, Encuestas y Censos",
+   "year": "2012",
+   "canonical": "",
+   "units": "18",
+   "boundaryID": "PRY-ADM1-63826900"
+  },
+  "PY/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PRY/ADM2/geoBoundaries-PRY-ADM2_simplified.geojson",
+   "sha256": "113866ae78152d055dfeef0b9381d0ddb2f8b1590d1641453aefad6e156e000e",
+   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+   "source": "Direcion General de Estadica, Encuestas y Censos",
+   "year": "2012",
+   "canonical": "gbOpen",
+   "units": "247",
+   "boundaryID": "PRY-ADM2-47425931"
+  },
+  "PE/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PER/ADM1/geoBoundaries-PER-ADM1_simplified.geojson",
+   "sha256": "49e44f3c3844f9267735f39fa139044f506d6e05ccd4f77660a8bc7c205540f6",
+   "license": "Public Domain",
+   "source": "Wikimedia Commons",
+   "year": "2008",
+   "canonical": "gbOpen",
+   "units": "26",
+   "boundaryID": "PER-ADM1-1875124"
+  },
+  "PE/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PER/ADM2/geoBoundaries-PER-ADM2_simplified.geojson",
+   "sha256": "9aca98d58f03f751599b2ca2abeefc5e7424ef7a94ea7a6aef90f977f4bcbb6a",
+   "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+   "source": "Instituto Geográfico Nacional - IGN, OCHA ROLAC",
+   "year": "2020",
+   "canonical": "Provinces",
+   "units": "196",
+   "boundaryID": "PER-ADM2-86281439"
+  },
+  "SR/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SUR/ADM1/geoBoundaries-SUR-ADM1_simplified.geojson",
+   "sha256": "e42204d4f2e3e64e90d86bf27914afa4eb0e9587d432b5a70c3a070643efe68d",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "",
+   "units": "10",
+   "boundaryID": "SUR-ADM1-93550828"
+  },
+  "SR/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SUR/ADM2/geoBoundaries-SUR-ADM2_simplified.geojson",
+   "sha256": "e55fc7649d78fc9fc85913867743350b6be802e8a360bd965991db425cfc98f2",
+   "license": "Public Domain",
+   "source": "geoBoundaries, Wikimedia Commons",
+   "year": "2021",
+   "canonical": "Ressorten",
+   "units": "62",
+   "boundaryID": "SUR-ADM2-93971198"
+  },
+  "UY/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/URY/ADM1/geoBoundaries-URY-ADM1_simplified.geojson",
+   "sha256": "20dd04cea2d1a7f82846ddf0dbb07163ef2b5cbaaf9a2856f7d2c3a6697dbedf",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "canonical": "",
+   "units": "19",
+   "boundaryID": "URY-ADM1-27058087"
+  },
+  "UY/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/URY/ADM2/geoBoundaries-URY-ADM2_simplified.geojson",
+   "sha256": "20616d5434ae9d6cd37e94a55f0a82f207e4d7dd3ab5d415f6561e5bd87f5364",
+   "license": "Creative Commons Attribution-ShareAlike 3.0 Unported",
+   "source": "geoBoundaries, Wikimedia Commons",
+   "year": "2013",
+   "canonical": "Municipalities",
+   "units": "124",
+   "boundaryID": "URY-ADM2-84410073"
+  },
+  "VE/ADM1": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/VEN/ADM1/geoBoundaries-VEN-ADM1_simplified.geojson",
+   "sha256": "8f2587d0ff62b8a93c97947c36e299fe9740012b7558e18eb71a72426e2f7943",
+   "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+   "source": "OCHA Venezuela, Instituto Nacional de Estadística",
+   "year": "2020",
+   "canonical": "Estados",
+   "units": "25",
+   "boundaryID": "VEN-ADM1-42786344"
+  },
+  "VE/ADM2": {
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/VEN/ADM2/geoBoundaries-VEN-ADM2_simplified.geojson",
+   "sha256": "dfc3466fbb9c2351a10b37ee64aaa3300318aa751675cee3669b08491c605017",
+   "license": "Open Data Commons Open Database License 1.0",
+   "source": "Efrain Porto Tapiquen Geografia, SIG y Estudios Ambientales",
+   "year": "2015",
+   "canonical": "Municipios",
+   "units": "335",
+   "boundaryID": "VEN-ADM2-92452058"
+  }
+ },
+ "official": {
+  "gb_ctry_2024.geojson": {
+   "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Countries_December_2024_Boundaries_UK_BUC/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+   "sha256": "742d4693509c8ec4907a94b65948949fae432b51bf01928a36877892e669ae49",
+   "license": "Open Government Licence v3.0",
+   "title": "ONS Countries (December 2024) Boundaries UK BUC"
+  },
+  "gb_ctyua_2025.geojson": {
+   "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Counties_and_Unitary_Authorities_December_2025_Boundaries_UK_BUC/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+   "sha256": "5c3b7502913bf3467bd3522cac140b4a42e3d24f831daf81e98a42a260d96303",
+   "license": "Open Government Licence v3.0",
+   "title": "ONS Counties and Unitary Authorities (December 2025) Boundaries UK BUC"
+  },
+  "vg2500_01-01-2026.utm32s.shape.zip": {
+   "url": "https://daten.gdz.bkg.bund.de/produkte/vg/vg2500/aktuell/vg2500_01-01-2026.utm32s.shape.zip",
+   "sha256": "b2c3497cb27264a7fe6d20189e046e4cce51f130a0660fc8d61249d3cc06bc57",
+   "license": "Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0); (c) BKG (2026)",
+   "title": "BKG VG2500 Verwaltungsgebiete 1:2.500.000, 01.01.2026 (LAN, KRS)"
+  },
+  "it_2026.zip": {
+   "url": "https://www.istat.it/storage/cartografia/confini_amministrativi/generalizzati/2026/Limiti01012026_g.zip",
+   "sha256": "b011a590656c3a3ebc297fba80726a376aa843b6f164641cf6a4a990021a81d6",
+   "license": "CC BY 4.0",
+   "title": "ISTAT Confini delle unità amministrative a fini statistici al 1 gennaio 2026, generalizzati (Reg, ProvCM)"
+  },
+  "no_fylker_2024.zip": {
+   "url": "https://nedlasting.geonorge.no/geonorge/Basisdata/Fylker2024/GeoJSON/Basisdata_0000_Norge_4258_Fylker2024_GeoJSON.zip",
+   "sha256": "a059553ea17b076b8dae3fbc839d9e056f8fc235e5de1a35eb78e8a4a3d05820",
+   "license": "CC BY 4.0",
+   "title": "Kartverket, Administrative enheter fylker, historiske data 2024 (EPSG:4258, datauttak 2024-03-04). 15 fylker, inndelingen som gjelder fra 2024-01-01."
+  }
+ }
+}

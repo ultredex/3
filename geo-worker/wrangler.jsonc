@@ -1,0 +1,10 @@
+// ultredex-geo: assets-only Worker for large static geo packs (no script; static asset requests are free and do not
+// count as Worker invocations). Kept apart from the ultredex Worker so packs can ship without rebuilding its full
+// asset manifest. The packs under public/wadm-2026/geo are derived and gitignored.
+// Build them with `sh geo-worker/stage.sh`, then: cd geo-worker && npx wrangler deploy
+{
+  "name": "ultredex-geo",
+  "compatibility_date": "2026-11-09",
+  "workers_dev": true,
+  "assets": { "directory": "./public", "not_found_handling": "none" }
+}

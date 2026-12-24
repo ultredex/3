@@ -1,0 +1,65 @@
+/snap/*
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+/*.gz
+  Content-Type: application/gzip
+/
+  Cache-Control: no-cache
+/index.html
+  Cache-Control: no-cache
+/current.json
+  Cache-Control: no-cache
+/valid-to.json
+  Cache-Control: no-cache
+/app.js
+  Cache-Control: no-cache
+/app.css
+  Cache-Control: no-cache
+/packs/parishes.json
+  Cache-Control: no-cache
+/packs/parishes.*.json
+  Cache-Control: public, max-age=31536000, immutable
+# Content-addressed shell. One splat, and the pattern requires the dot in
+# app.<build>.<hash>.js, so /app.js, /app.css, and /wadm.js stay revalidated.
+/app.*.js
+  Cache-Control: public, max-age=31536000, immutable
+/app.*.css
+  Cache-Control: public, max-age=31536000, immutable
+/wadm.*.js
+  Cache-Control: public, max-age=31536000, immutable
+# Filename is not the md5 of wadm.js. The page loads 2b563360… instead.
+/wadm.dex197.39cb25b27a8cd2bb2bbd775e46f2fc45.js
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate
+# Stable names. Fresh for an hour, then reusable for a day while revalidating.
+# Hashed logo rules below still win for <stem>.<sha256-8>.svg|webp.
+/img/flags/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+/img/stateflags/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+/img/shapes/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+/lib/leaflet.css
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+/lib/leaflet.js
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+/listpts.js
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+/uv-usstates.js
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+/img/logos/:name.:hash.svg
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+/img/logos/:name.:hash.webp
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+/img/logos/mcdonalds-golden-arches.svg
+  ! Cache-Control
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+/cand-photos.json
+  Cache-Control: no-cache
+/img/cand/fallback.json
+  ! Cache-Control
+  Cache-Control: no-cache
+/img/cand/*
+  Cache-Control: public, max-age=31536000, immutable

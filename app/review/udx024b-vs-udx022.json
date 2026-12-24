@@ -1,0 +1,234 @@
+{
+ "old": "udx022",
+ "new": "udx024b",
+ "identical": 974,
+ "changed": 54,
+ "binary_changed": [],
+ "only_old": [],
+ "only_new": [],
+ "non_string_differences": [
+  [
+   "world/countries.json.gz",
+   [
+    "rows",
+    3,
+    "fb"
+   ],
+   "key only in new"
+  ],
+  [
+   "world/countries.json.gz",
+   [
+    "rows",
+    43,
+    "fb"
+   ],
+   "key only in new"
+  ],
+  [
+   "world/countries.json.gz",
+   [
+    "rows",
+    47,
+    "fb"
+   ],
+   "key only in new"
+  ],
+  [
+   "world/countries.json.gz",
+   [
+    "rows",
+    52,
+    "fb"
+   ],
+   "key only in new"
+  ],
+  [
+   "world/countries.json.gz",
+   [
+    "rows",
+    63,
+    "fb"
+   ],
+   "key only in new"
+  ],
+  [
+   "world/countries.json.gz",
+   [
+    "rows",
+    66,
+    "fb"
+   ],
+   "key only in new"
+  ],
+  [
+   "world/countries.json.gz",
+   [
+    "rows",
+    73,
+    "fb"
+   ],
+   "key only in new"
+  ],
+  [
+   "world/countries.json.gz",
+   [
+    "rows",
+    75,
+    "fb"
+   ],
+   "key only in new"
+  ],
+  [
+   "world/countries.json.gz",
+   [
+    "rows",
+    78,
+    "fb"
+   ],
+   "key only in new"
+  ],
+  [
+   "world/countries.json.gz",
+   [
+    "rows",
+    111,
+    "fb"
+   ],
+   "key only in new"
+  ],
+  [
+   "world/countries.json.gz",
+   [
+    "rows",
+    137,
+    "fb"
+   ],
+   "key only in new"
+  ],
+  [
+   "world/countries.json.gz",
+   [
+    "rows",
+    140,
+    "fb"
+   ],
+   "key only in new"
+  ],
+  [
+   "world/countries.json.gz",
+   [
+    "rows",
+    156,
+    "fb"
+   ],
+   "key only in new"
+  ],
+  [
+   "world/countries.json.gz",
+   [
+    "rows",
+    157,
+    "fb"
+   ],
+   "key only in new"
+  ],
+  [
+   "world/countries.json.gz",
+   [
+    "rows",
+    168,
+    "fb"
+   ],
+   "key only in new"
+  ],
+  [
+   "world/countries.json.gz",
+   [
+    "rows",
+    175,
+    "fb"
+   ],
+   "key only in new"
+  ],
+  [
+   "world/countries.json.gz",
+   [
+    "rows",
+    177,
+    "fb"
+   ],
+   "key only in new"
+  ],
+  [
+   "world/countries.json.gz",
+   [
+    "rows",
+    203,
+    "fb"
+   ],
+   "key only in new"
+  ],
+  [
+   "world/countries.json.gz",
+   [
+    "rows",
+    205,
+    "fb"
+   ],
+   "key only in new"
+  ],
+  [
+   "world/countries.json.gz",
+   [
+    "rows",
+    206,
+    "fb"
+   ],
+   "key only in new"
+  ],
+  [
+   "world/countries.json.gz",
+   [
+    "rows",
+    208,
+    "fb"
+   ],
+   "key only in new"
+  ],
+  [
+   "world/countries.json.gz",
+   [
+    "rows",
+    212,
+    "fb"
+   ],
+   "key only in new"
+  ],
+  [
+   "world/countries.json.gz",
+   [
+    "rows",
+    216,
+    "fb"
+   ],
+   "key only in new"
+  ],
+  [
+   "manifest.json",
+   [
+    "bbox_rules"
+   ],
+   "key only in new"
+  ],
+  [
+   "manifest.json",
+   [
+    "bbox_fixes"
+   ],
+   "list length 13 -> 36"
+  ]
+ ],
+ "string_changes": [],
+ "string_changes_by_file": {}
+}

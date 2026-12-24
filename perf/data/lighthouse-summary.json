@@ -1,0 +1,74 @@
+[
+ {
+  "run": "ultredex-desktop-1.json",
+  "score": 79.0,
+  "fcp": 477,
+  "lcp": 1536,
+  "tti": 1536,
+  "tbt": 0,
+  "cls": 0.314,
+  "si": 885,
+  "bytes": 1631657,
+  "reqs": 131
+ },
+ {
+  "run": "ultredex-desktop-2.json",
+  "score": 79.0,
+  "fcp": 489,
+  "lcp": 1534,
+  "tti": 1536,
+  "tbt": 15,
+  "cls": 0.314,
+  "si": 907,
+  "bytes": 1631739,
+  "reqs": 131
+ },
+ {
+  "run": "ultredex-desktop-3.json",
+  "score": 80.0,
+  "fcp": 407,
+  "lcp": 1439,
+  "tti": 1440,
+  "tbt": 14,
+  "cls": 0.314,
+  "si": 820,
+  "bytes": 1631773,
+  "reqs": 131
+ },
+ {
+  "run": "ultredex-mobile-1.json",
+  "score": 56.00000000000001,
+  "fcp": 1796,
+  "lcp": 6501,
+  "tti": 6501,
+  "tbt": 132,
+  "cls": 0.394,
+  "si": 2961,
+  "bytes": 1569538,
+  "reqs": 129
+ },
+ {
+  "run": "ultredex-mobile-2.json",
+  "score": 56.00000000000001,
+  "fcp": 1860,
+  "lcp": 6145,
+  "tti": 6146,
+  "tbt": 144,
+  "cls": 0.394,
+  "si": 2609,
+  "bytes": 1503412,
+  "reqs": 128
+ },
+ {
+  "run": "ultredex-mobile-3.json",
+  "score": 55.00000000000001,
+  "fcp": 1785,
+  "lcp": 6577,
+  "tti": 6899,
+  "tbt": 152,
+  "cls": 0.394,
+  "si": 2786,
+  "bytes": 1569387,
+  "reqs": 129
+ }
+]

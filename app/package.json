@@ -1,0 +1,32 @@
+{
+  "name": "ultredex-app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:data": ".venv/bin/python tools/export_snapshot.py && node tools/precompress.mjs",
+    "build:web": "node tools/build_web.mjs",
+    "build:cities": "python3 tools/build_global_cities.py",
+    "build:candidates": "python3 tools/build_candidates.py",
+    "build": "node tools/build_web.mjs && tsc -p tsconfig.json",
+    "mockup": "node tools/build_web.mjs && PORT=8890 tsx src/server.ts",
+    "start": "PORT=8890 node dist/server.js",
+    "qa": "cd qa && PLAYWRIGHT_BROWSERS_PATH=/workspace/ms-playwright node qa.mjs",
+    "test:dex145": "node tools/check_dex145.mjs"
+  },
+  "dependencies": {
+    "@hono/node-server": "^2.1.5",
+    "@neon/config": "^1.9.5",
+    "@neon/env": "^1.6.6",
+    "@neondatabase/serverless": "^1.2.0",
+    "hono": "^4.13.14"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "playwright": "^1.65.2",
+    "playwright-core": "^1.65.2",
+    "terser": "^5.44.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

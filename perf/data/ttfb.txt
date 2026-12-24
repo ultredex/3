@@ -1,0 +1,11 @@
+https://ultredex.ultredex.workers.dev/ n=30 ttfb_med=56 ttfb_p90=72 total_med=56 total_p90=72 bytes=2281
+https://ultredex.ultredex.workers.dev/app.dex249.0b65d3348cc019a22930f84db3af5f07.js n=30 ttfb_med=59 ttfb_p90=71 total_med=66 total_p90=77 bytes=123206
+https://ultredex.ultredex.workers.dev/app.dex232.72057700c5e9861b2d0bccec07e6df8b.css n=30 ttfb_med=54 ttfb_p90=64 total_med=55 total_p90=64 bytes=19321
+https://ultredex.ultredex.workers.dev/snap/udx046/manifest.efd95514142520be9c5b3ab2850c5d06.json n=30 ttfb_med=54 ttfb_p90=69 total_med=55 total_p90=70 bytes=18574
+https://ultredex.ultredex.workers.dev/snap/udx046/tiles/states_2024.7fe16384.pmtiles.r/000000 n=30 ttfb_med=56 ttfb_p90=63 total_med=58 total_p90=65 bytes=65536
+https://v1.ultredex.workers.dev/ n=30 ttfb_med=61 ttfb_p90=72 total_med=61 total_p90=72 bytes=2281
+https://v1.ultredex.workers.dev/app.dex249.0b65d3348cc019a22930f84db3af5f07.js n=30 ttfb_med=73 ttfb_p90=97 total_med=77 total_p90=102 bytes=123245
+https://v1.ultredex.workers.dev/app.dex232.72057700c5e9861b2d0bccec07e6df8b.css n=30 ttfb_med=59 ttfb_p90=79 total_med=60 total_p90=79 bytes=19347
+https://v1.ultredex.workers.dev/snap/udx046/manifest.efd95514142520be9c5b3ab2850c5d06.json n=30 ttfb_med=58 ttfb_p90=72 total_med=59 total_p90=73 bytes=18574
+https://v1.ultredex.workers.dev/snap/udx046/tiles/states_2024.7fe16384.pmtiles.r/000000 n=30 ttfb_med=56 ttfb_p90=71 total_med=58 total_p90=74 bytes=65536
+https://ultredex-geo.ultredex.workers.dev/wadm-2026/wadm/index.c0dfb7aa.json n=20 ttfb_med=63 ttfb_p90=109 total_med=64 total_p90=110 bytes=39842

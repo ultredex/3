@@ -1,0 +1,193 @@
+league_or_code	kind	name	qid	website	city	admin1	country	lat	lon
+NFL	league	National Football League	Q1215884	https://www.nfl.com	Manhattan	us-ny	us	40.7578	-73.9725
+NBA	league	National Basketball Association	Q155223	https://www.nba.com			us		
+MLB	league	Major League Baseball	Q1163715	https://www.mlb.com	New York City	us-ny	us	40.71277777777778	-74.00611111111111
+NHL	league	National Hockey League	Q1215892	https://www.nhl.com	New York City	us-ny	us	40.71277777777778	-74.00611111111111
+MLS	league	Major League Soccer	Q18543	https://www.mlssoccer.com			us		
+WNBA	league	Women's National Basketball Association	Q2593221	https://www.wnba.com			us		
+NWSL	league	National Women's Soccer League	Q1101443	https://www.nwslsoccer.com			us		
+NFL	club	Arizona Cardinals	Q224164	https://www.azcardinals.com	Glendale	us-az	us	33.5275	-112.2625
+NFL	club	Atlanta Falcons	Q272059	https://www.atlantafalcons.com	Atlanta	us-ga	us	33.75527777777778	-84.40083333333334
+NFL	club	Carolina Panthers	Q330120	https://www.panthers.com	Charlotte	us-nc	us	35.225833333333	-80.852777777778
+NFL	club	Chicago Bears	Q205033	https://www.chicagobears.com	Chicago	us-il	us	41.8625	-87.616666666667
+NFL	club	Dallas Cowboys	Q204862	https://www.dallascowboys.com	Arlington	us-tx	us	32.74769	-97.09288
+NFL	club	Detroit Lions	Q271880	https://www.detroitlions.com	Detroit	us-mi	us	42.34	-83.045555555556
+NFL	club	Green Bay Packers	Q213837	https://www.packers.com	Green Bay	us-wi	us	44.501388888889	-88.062222222222
+NFL	club	Los Angeles Rams	Q337377	https://www.therams.com	Inglewood	us-ca	us	33.9504	-118.338
+NFL	club	Minnesota Vikings	Q221150	https://www.vikings.com	Minneapolis	us-mn	us	44.973889	-93.258056
+NFL	club	New Orleans Saints	Q172435	https://www.neworleanssaints.com	New Orleans	us-la	us	29.950833333333	-90.081111111111
+NFL	club	New York Giants	Q190618	https://www.giants.com	East Rutherford	us-nj	us	40.81361111111111	-74.07444444444444
+NFL	club	Philadelphia Eagles	Q219714	https://www.philadelphiaeagles.com	Philadelphia	us-pa	us	39.90089	-75.16776
+NFL	club	San Francisco 49ers	Q337758	https://www.49ers.com	Santa Clara	us-ca	us	37.4034	-121.97
+NFL	club	Seattle Seahawks	Q221878	https://www.seahawks.com	Seattle	us-wa	us	47.595277777778	-122.33166666667
+NFL	club	Tampa Bay Buccaneers	Q320476	https://www.buccaneers.com	Tampa	us-fl	us	27.975833333333	-82.503333333333
+NFL	club	Washington Commanders	Q212654	https://www.commanders.com		us-md	us	38.907777777778	-76.864444444444
+NFL	club	Baltimore Ravens	Q276539	https://www.baltimoreravens.com	Baltimore	us-md	us	39.278055555556	-76.622777777778
+NFL	club	Buffalo Bills	Q221626	https://www.buffalobills.com	Orchard Park	us-ny	us	42.773611111111	-78.786944444444
+NFL	club	Cincinnati Bengals	Q223511	https://www.bengals.com	Cincinnati	us-oh	us	39.095444444444	-84.516038888889
+NFL	club	Cleveland Browns	Q223527	https://www.clevelandbrowns.com	Cleveland	us-oh	us	41.506111111111	-81.699444444444
+NFL	club	Denver Broncos	Q223507	https://www.denverbroncos.com	Denver	us-co	us	39.743888888889	-105.02
+NFL	club	Houston Texans	Q223514	https://www.houstontexans.com	Houston	us-tx	us	29.762777777778	-95.383055555556
+NFL	club	Indianapolis Colts	Q193753	https://www.colts.com	Indianapolis	us-in	us	39.760056	-86.163806
+NFL	club	Jacksonville Jaguars	Q272223	https://www.jaguars.com	Jacksonville	us-fl	us	30.323889	-81.6375
+NFL	club	Kansas City Chiefs	Q223522	https://www.chiefs.com	Kansas City	us-mo	us	39.048888888889	-94.483888888889
+NFL	club	Las Vegas Raiders	Q324523	https://www.raiders.com	Las Vegas	us-nv	us	36.16722222222222	-115.14861111111111
+NFL	club	Los Angeles Chargers	Q272220	https://www.chargers.com	Inglewood	us-ca	us	33.9504	-118.338
+NFL	club	Miami Dolphins	Q223243	https://www.miamidolphins.com	Miami	us-fl	us	25.958055555556	-80.238888888889
+NFL	club	New England Patriots	Q193390	https://www.patriots.com	Foxborough	us-ma	us	42.090944444444	-71.264344444444
+NFL	club	New York Jets	Q219602	https://www.newyorkjets.com	East Rutherford	us-nj	us	40.81361111111111	-74.07444444444444
+NFL	club	Pittsburgh Steelers	Q191477	https://www.steelers.com	Pittsburgh	us-pa	us	40.446666666667	-80.015833333333
+NFL	club	Tennessee Titans	Q320484	https://www.tennesseetitans.com	Nashville	us-tn	us	36.166388888889	-86.771388888889
+NBA	club	Washington Wizards	Q169165	https://www.nba.com/wizards	Washington	us-dc	us	38.898055555556	-77.020833333333
+NBA	club	Utah Jazz	Q170649	https://www.nba.com/jazz	Utah	us-ut	us	40.768333	-111.901111
+NBA	club	Toronto Raptors	Q132880	https://www.nba.com/raptors	Toronto	ca-on	ca	43.643333333333	-79.379166666667
+NBA	club	San Antonio Spurs	Q159729	https://www.nba.com/spurs	San Antonio	us-tx	us	29.426944444444	-98.4375
+NBA	club	Sacramento Kings	Q166105	https://www.nba.com/kings	Sacramento	us-ca	us	38.58	-121.5
+NBA	club	Portland Trail Blazers	Q167253	https://www.nba.com/blazers	Portland	us-or	us	45.531666666667	-122.66666666667
+NBA	club	Phoenix Suns	Q164177	https://www.nba.com/suns	Phoenix	us-az	us	33.445833333333	-112.07138888889
+NBA	club	Philadelphia 76ers	Q138089	https://www.nba.com/sixers	Philadelphia	us-pa	us	39.90115	-75.17197
+NBA	club	Orlando Magic	Q161337	https://www.nba.com/magic	Orlando	us-fl	us	28.539167	-81.383611
+NBA	club	Oklahoma City Thunder	Q180950	https://www.nba.com/thunder	Oklahoma City	us-ok	us	35.463333	-97.515
+NBA	club	New York Knicks	Q131364	https://www.nba.com/knicks	New York	us-ny	us	40.750501	-73.993453
+NBA	club	New Orleans Pelicans	Q172339	https://www.nba.com/pelicans	New Orleans	us-la	us	29.948888888889	-90.081944444444
+NBA	club	Minnesota Timberwolves	Q170558	https://www.nba.com/timberwolves	Minnesota	us-mn	us	44.979444444444	-93.276111111111
+NBA	club	Milwaukee Bucks	Q169637	https://www.nba.com/bucks	Milwaukee	us-wi	us	43.0451	-87.9182
+NBA	club	Miami Heat	Q169138	https://www.nba.com/heat	Miami	us-fl	us	25.781388888889	-80.188055555556
+NBA	club	Memphis Grizzlies	Q165529	https://www.nba.com/grizzlies	Memphis	us-tn	us	35.14611111111111	-90.05194444444444
+NBA	club	Los Angeles Lakers	Q121783	https://www.nba.com/lakers	Los Angeles	us-ca	us	34.043055555556	-118.26722222222
+NBA	club	LA Clippers	Q976396	https://www.nba.com/clippers	LA	us-ca	us	33.945127	-118.343102
+NBA	club	Indiana Pacers	Q170329	https://www.nba.com/pacers	Indiana	us-in	us	39.763888888889	-86.155555555556
+NBA	club	Houston Rockets	Q161345	https://www.nba.com/rockets	Houston	us-tx	us	29.750833333333	-95.362222222222
+NBA	club	Golden State Warriors	Q157376	https://www.nba.com/warriors	Golden State	us-ca	us	37.767833333333336	-122.38738888888889
+NBA	club	Detroit Pistons	Q169661	https://www.nba.com/pistons	Detroit	us-mi	us	42.3412	-83.0549
+NBA	club	Denver Nuggets	Q162954	https://www.nba.com/nuggets	Denver	us-co	us	39.748611111111	-105.0075
+NBA	club	Dallas Mavericks	Q132893	https://www.nba.com/mavericks	Dallas	us-tx	us	32.772777777778	-96.808055555556
+NBA	club	Cleveland Cavaliers	Q162990	https://www.nba.com/cavaliers	Cleveland	us-oh	us	41.496388888889	-81.688055555556
+NBA	club	Chicago Bulls	Q128109	https://www.nba.com/bulls	Chicago	us-il	us	41.88194444444444	-87.62777777777778
+NBA	club	Charlotte Hornets	Q163480	https://www.nba.com/hornets	Charlotte	us-nc	us	35.225	-80.839166666667
+NBA	club	Brooklyn Nets	Q572134	https://www.nba.com/nets	Brooklyn	us-ny	us	40.68265	-73.974689
+NBA	club	Boston Celtics	Q131371	https://www.nba.com/celtics	Boston	us-ma	us	42.36638888888889	-71.06222222222222
+NBA	club	Atlanta Hawks	Q159893	https://www.nba.com/hawks	Atlanta	us-ga	us	33.754444444444445	-84.38972222222222
+MLB	club	Athletics	Q131926583	https://www.mlb.com/athletics	Sacramento	us-ca	us	38.57994	-121.51246
+MLB	club	Pittsburgh Pirates	Q653772	https://www.mlb.com/pirates	Pittsburgh	us-pa	us	40.446904	-80.005753
+MLB	club	San Diego Padres	Q721134	https://www.mlb.com/padres	San Diego	us-ca	us	32.707861	-117.157278
+MLB	club	Seattle Mariners	Q466586	https://www.mlb.com/mariners	Seattle	us-wa	us	47.591333	-122.33251
+MLB	club	San Francisco Giants	Q308966	https://www.mlb.com/giants	San Francisco	us-ca	us	37.778383	-122.389448
+MLB	club	St. Louis Cardinals	Q504309	https://www.mlb.com/cardinals	St. Louis	us-mo	us	38.62256667	-90.19286667
+MLB	club	Tampa Bay Rays	Q650865	https://www.mlb.com/rays	St. Petersburg	us-fl	us	27.767778	-82.6525
+MLB	club	Texas Rangers	Q329816	https://www.mlb.com/rangers	Arlington	us-tx	us	32.747299	-97.081818
+MLB	club	Toronto Blue Jays	Q650829	https://www.mlb.com/bluejays	Toronto	ca-on	ca	43.64155	-79.38915
+MLB	club	Minnesota Twins	Q604879	https://www.mlb.com/twins	Minneapolis	us-mn	us	44.981829	-93.277891
+MLB	club	Philadelphia Phillies	Q650840	https://www.mlb.com/phillies	Philadelphia	us-pa	us	39.90539086	-75.16716957
+MLB	club	Atlanta Braves	Q461595	https://www.mlb.com/braves	Atlanta	us-ga	us	33.890672	-84.467641
+MLB	club	Chicago White Sox	Q335169	https://www.mlb.com/whitesox	Chicago	us-il	us	41.83	-87.634167
+MLB	club	Miami Marlins	Q652879	https://www.mlb.com/marlins	Miami	us-fl	us	25.77796236	-80.21951795
+MLB	club	New York Yankees	Q213417	https://www.mlb.com/yankees	Bronx	us-ny	us	40.82919482	-73.9264977
+MLB	club	Milwaukee Brewers	Q848103	https://www.mlb.com/brewers	Milwaukee	us-wi	us	43.02838	-87.97099
+MLB	club	Los Angeles Angels	Q743309	https://www.mlb.com/angels	Anaheim	us-ca	us	33.80019044	-117.8823996
+MLB	club	Arizona Diamondbacks	Q670376	https://www.mlb.com/dbacks	Phoenix	us-az	us	33.445302	-112.066687
+MLB	club	Baltimore Orioles	Q650816	https://www.mlb.com/orioles	Baltimore	us-md	us	39.283787	-76.621689
+MLB	club	Boston Red Sox	Q213959	https://www.mlb.com/redsox	Boston	us-ma	us	42.346456	-71.097441
+MLB	club	Chicago Cubs	Q246782	https://www.mlb.com/cubs	Chicago	us-il	us	41.948171	-87.655503
+MLB	club	Cincinnati Reds	Q826751	https://www.mlb.com/reds	Cincinnati	us-oh	us	39.097389	-84.506611
+MLB	club	Cleveland Guardians	Q642553	https://www.mlb.com/guardians	Cleveland	us-oh	us	41.495861	-81.685255
+MLB	club	Colorado Rockies	Q388858	https://www.mlb.com/rockies	Denver	us-co	us	39.756042	-104.994136
+MLB	club	Detroit Tigers	Q650855	https://www.mlb.com/tigers	Detroit	us-mi	us	42.3391151	-83.048695
+MLB	club	Houston Astros	Q848117	https://www.mlb.com/astros	Houston	us-tx	us	29.756967	-95.355509
+MLB	club	Kansas City Royals	Q744530	https://www.mlb.com/royals	Kansas City	us-mo	us	39.051567	-94.480483
+MLB	club	Los Angeles Dodgers	Q334634	https://www.mlb.com/dodgers	Los Angeles	us-ca	us	34.07368	-118.24053
+MLB	club	Washington Nationals	Q825838	https://www.mlb.com/nationals	Washington	us-dc	us	38.872861	-77.007501
+MLB	club	New York Mets	Q692417	https://www.mlb.com/mets	Flushing	us-ny	us	40.75753012	-73.84559155
+MLS	club	Atlanta United	Q16836317	https://atlutd.com	Atlanta	us-ga	us	33.75527777777778	-84.40083333333334
+MLS	club	Austin FC	Q60643348	https://austinfc.com	Austin	us-tx	us	30.388206	-97.719837
+MLS	club	Charlotte FC	Q78944434	https://charlottefootballclub.com	Charlotte	us-nc	us	35.225833333333	-80.852777777778
+MLS	club	Chicago Fire FC	Q308683	https://www.chicagofirefc.com	Chicago	us-il	us	41.8625	-87.616666666667
+MLS	club	FC Cincinnati	Q20855983	https://www.fccincinnati.com	Cincinnati	us-oh	us	39.111388888889	-84.522222222222
+MLS	club	Colorado Rapids	Q642408	https://www.coloradorapids.com	Commerce City	us-co	us	39.805555555556	-104.89194444444
+MLS	club	Columbus Crew	Q457163	https://www.columbuscrew.com	Columbus	us-oh	us	39.96846	-83.01709
+MLS	club	D.C. United	Q238593	https://www.dcunited.com	Washington, D.C.	us-dc	us	38.868504	-77.012935
+MLS	club	FC Dallas	Q642291	https://www.fcdallas.com	Frisco	us-tx	us	33.1414	-96.8131
+MLS	club	Houston Dynamo FC	Q328313	https://www.houstondynamofc.com	Houston	us-tx	us	29.7522	-95.3524
+MLS	club	Sporting Kansas City	Q329812	https://www.sportingkc.com	Kansas City	us-ks	us	39.1218	-94.8237
+MLS	club	LA Galaxy	Q204357	https://www.lagalaxy.com	Los Angeles	us-ca	us	33.864444444444	-118.26111111111
+MLS	club	Los Angeles Football Club	Q18380286	https://www.lafc.com	Los Angeles	us-ca	us	34.05223	-118.24368
+MLS	club	Inter Miami CF	Q16844931	https://www.intermiamicf.com	Fort Lauderdale	us-fl	us	26.193055555555556	-80.16111111111111
+MLS	club	Minnesota United FC	Q19828435	https://www.mnufc.com	Saint Paul	us-mn	us	44.9528	-93.1651
+MLS	club	CF Montréal	Q167615	https://www.cfmontreal.com	Montreal	ca-qc	ca	45.5033426	-73.5868411
+MLS	club	Nashville SC	Q47518754	https://www.nashvillesc.com	Nashville	us-tn	us	36.166388888889	-86.771388888889
+MLS	club	New England Revolution	Q309095	https://www.revolutionsoccer.net	Foxborough	us-ma	us	42.090944444444	-71.264344444444
+MLS	club	Red Bull New York	Q204220	https://www.newyorkredbulls.com	East Rutherford	us-nj	us	40.736666666667	-74.150277777778
+MLS	club	New York City Football Club	Q13361030	https://www.newyorkcityfc.com	The Bronx	us-ny	us	40.829569	-73.926392
+MLS	club	Orlando City	Q15214308	https://www.orlandocitysc.com	Orlando	us-fl	us	28.533611111111	-81.386666666667
+MLS	club	Philadelphia Union	Q689874	https://www.philadelphiaunion.com	Chester	us-pa	us	39.847222222222	-75.372777777778
+MLS	club	Portland Timbers	Q1031200	https://www.timbers.com	Portland	us-or	us	45.521388888889	-122.69166666667
+MLS	club	Real Salt Lake	Q391353	https://www.rsl.com	Sandy	us-ut	us	40.5829	-111.893
+MLS	club	San Diego FC	Q118945347	https://sandiegofc.com	San Diego	us-ca	us	32.78444444444444	-117.12283333333333
+MLS	club	San Jose Earthquakes	Q575370	https://www.sjearthquakes.com	San Jose	us-ca	us	37.351389	-121.925
+MLS	club	Seattle Sounders FC	Q632511	https://www.soundersfc.com	Seattle	us-wa	us	47.595277777778	-122.33166666667
+MLS	club	St. Louis CITY SC	Q66642491	https://www.stlcitysc.com	St. Louis	us-mo	us	38.631052	-90.210921
+MLS	club	Toronto FC	Q327238	https://www.torontofc.ca	Toronto	ca-on	ca	43.632778	-79.418611
+MLS	club	Vancouver Whitecaps FC	Q196107	https://www.whitecapsfc.com	Vancouver	ca-bc	ca	49.276666666667	-123.11194444444
+NWSL	club	Angel City FC	Q97609993	https://www.angelcity.com	Los Angeles	us-ca	us	34.05223	-118.24368
+NWSL	club	Bay FC	Q119010920	https://bayfc.com	San Jose	us-ca	us	37.351389	-121.925
+NWSL	club	Boston Legacy FC	Q124322952	https://bostonlegacyfc.com	Boston	us-ma	us	42.3097	-71.0959
+NWSL	club	Chicago Stars FC	Q1071986	https://chicagostars.com	Chicago	us-il	us	41.764722222222	-87.806111111111
+NWSL	club	Denver Summit FC	Q132067920	https://www.denversummitfc.com	Centennial	us-co	us	39.596388888889	-104.84388888889
+NWSL	club	Houston Dash	Q15303416	https://www.houstondynamofc.com/houstondash	Houston	us-tx	us	29.7522	-95.3524
+NWSL	club	Kansas City Current	Q104804155	https://www.kansascitycurrent.com	Kansas City	us-ks	us	39.1218	-94.8237
+NWSL	club	Gotham FC	Q1447181	https://www.gothamfc.com	Whippany	us-nj	us	40.736666666667	-74.150277777778
+NWSL	club	North Carolina Courage	Q28169542	https://www.nccourage.com	Cary	us-nc	us	35.778888888889	-78.800277777778
+NWSL	club	Orlando Pride	Q21066986	https://www.orlandocitysc.com/pride	Orlando	us-fl	us	28.533611111111	-81.386666666667
+NWSL	club	Portland Thorns FC	Q1446672	https://www.thorns.com	Portland	us-or	us	45.521388888889	-122.69166666667
+NWSL	club	Racing Louisville FC	Q97079547	https://www.racingloufc.com	Louisville	us-ky	us	38.2595903	-85.7332636
+NWSL	club	San Diego Wave FC	Q107324446	https://sandiegowavefc.com	San Diego	us-ca	us	32.7731	-117.1837
+NWSL	club	Seattle Reign FC	Q1357111	https://www.reignfc.com	Seattle	us-wa	us	47.595277777778	-122.33166666667
+NWSL	club	Utah Royals FC	Q47005781	https://www.rsl.com/utahroyals	Sandy	us-ut	us	40.5829	-111.893
+NWSL	club	Washington Spirit	Q1446108	https://washingtonspirit.com	Washington, D.C.	us-dc	us	38.868504	-77.012935
+NHL	club	Edmonton Oilers	Q205973	https://www.nhl.com/oilers	Edmonton	ca-ab	ca	53.546944444444	-113.49777777778
+NHL	club	Minnesota Wild	Q206357	https://www.nhl.com/wild	Minnesota	us-mn	us	44.944722222222225	-93.10111111111111
+NHL	club	Carolina Hurricanes	Q201857	https://www.nhl.com/hurricanes	Carolina	us-nc	us	35.803333333333	-78.721944444444
+NHL	club	Tampa Bay Lightning	Q201864	https://www.nhl.com/lightning	Tampa Bay	us-fl	us	27.942777777778	-82.451944444444
+NHL	club	Ottawa Senators	Q203013	https://www.nhl.com/senators	Ottawa	ca-on	ca	45.296944444444	-75.927222222222
+NHL	club	New Jersey Devils	Q192081	https://www.nhl.com/devils	New Jersey	us-nj	us	40.733611	-74.171111
+NHL	club	Montréal Canadiens	Q188143	https://www.nhl.com/canadiens	Montréal	ca-qc	ca	45.496111111111	-73.569444444444
+NHL	club	Vegas Golden Knights	Q24725640	https://www.nhl.com/goldenknights	Vegas	us-nv	us	36.102916666667	-115.17836111111
+NHL	club	Boston Bruins	Q194121	https://www.nhl.com/bruins	Boston	us-ma	us	42.36638888888889	-71.06222222222222
+NHL	club	Dallas Stars	Q208652	https://www.nhl.com/stars	Dallas	us-tx	us	32.790555555556	-96.810277777778
+NHL	club	New York Rangers	Q188984	https://www.nhl.com/rangers	New York	us-ny	us	40.750501	-73.993453
+NHL	club	Colorado Avalanche	Q206297	https://www.nhl.com/avalanche	Colorado	us-co	us	39.748611111111	-105.0075
+NHL	club	Nashville Predators	Q207980	https://www.nhl.com/predators	Nashville	us-tn	us	36.159166666667	-86.778611111111
+NHL	club	Florida Panthers	Q204623	https://www.nhl.com/panthers	Florida	us-fl	us	26.158333333333	-80.325555555556
+NHL	club	Utah Mammoth	Q125520712	https://www.nhl.com/mammoth	Utah	us-ut	us	40.768333	-111.901111
+NHL	club	New York Islanders	Q194369	https://www.nhl.com/islanders	New York	us-ny	us	40.712094	-73.727157
+NHL	club	Anaheim Ducks	Q192751	https://www.nhl.com/ducks	Anaheim	us-ca	us	33.807777777778	-117.87666666667
+NHL	club	Winnipeg Jets	Q576406	https://www.nhl.com/jets	Winnipeg	ca-mb	ca	49.886944444444	-97.197777777778
+NHL	club	St. Louis Blues	Q207735	https://www.nhl.com/blues	St. Louis	us-mo	us	38.626667	-90.2025
+NHL	club	San Jose Sharks	Q206381	https://www.nhl.com/sharks	San Jose	us-ca	us	37.332777777778	-121.90111111111
+NHL	club	Calgary Flames	Q194126	https://www.nhl.com/flames	Calgary	ca-ab	ca	51.0375	-114.05194444444
+NHL	club	Washington Capitals	Q204627	https://www.nhl.com/capitals	Washington	us-dc	us	38.898055555556	-77.020833333333
+NHL	club	Buffalo Sabres	Q131206	https://www.nhl.com/sabres	Buffalo	us-ny	us	42.875	-78.876388888889
+NHL	club	Philadelphia Flyers	Q192083	https://www.nhl.com/flyers	Philadelphia	us-pa	us	39.90115	-75.17197
+NHL	club	Seattle Kraken	Q59422166	https://www.nhl.com/kraken	Seattle	us-wa	us	47.622222222222	-122.35416666667
+NHL	club	Detroit Red Wings	Q194116	https://www.nhl.com/redwings	Detroit	us-mi	us	42.3412	-83.0549
+NHL	club	Toronto Maple Leafs	Q203384	https://www.nhl.com/mapleleafs	Toronto	ca-on	ca	43.643333333333	-79.379166666667
+NHL	club	Pittsburgh Penguins	Q193643	https://www.nhl.com/penguins	Pittsburgh	us-pa	us	40.4394	-79.9892
+NHL	club	Los Angeles Kings	Q203008	https://www.nhl.com/kings	Los Angeles	us-ca	us	34.043055555556	-118.26722222222
+NHL	club	Columbus Blue Jackets	Q207507	https://www.nhl.com/bluejackets	Columbus	us-oh	us	39.969283333333	-83.006111111111
+NHL	club	Chicago Blackhawks	Q209636	https://www.nhl.com/blackhawks	Chicago	us-il	us	41.88194444444444	-87.62777777777778
+NHL	club	Vancouver Canucks	Q192890	https://www.nhl.com/canucks	Vancouver	ca-bc	ca	49.277777777778	-123.10888888889
+WNBA	club	Atlanta Dream	Q756160	https://dream.wnba.com	Atlanta	us-ga	us	33.6468	-84.459616
+WNBA	club	Chicago Sky	Q796358	https://sky.wnba.com	Chicago	us-il	us	41.88194444444444	-87.62777777777778
+WNBA	club	Connecticut Sun	Q1126243	https://sun.wnba.com	Connecticut	us-ct	us	41.4911	-72.0897
+WNBA	club	Dallas Wings	Q21334944	https://wings.wnba.com	Dallas	us-tx	us	32.73041	-97.108181
+WNBA	club	Golden State Valkyries	Q125521245	https://valkyries.wnba.com	Golden State	us-ca	us	37.767833333333336	-122.38738888888889
+WNBA	club	Indiana Fever	Q1631017	https://fever.wnba.com	Indiana	us-in	us	39.763888888889	-86.155555555556
+WNBA	club	Las Vegas Aces	Q42333021	https://aces.wnba.com	Las Vegas	us-nv	us	36.0907	-115.179
+WNBA	club	Los Angeles Sparks	Q1329633	https://sparks.wnba.com	Los Angeles	us-ca	us	34.043055555556	-118.26722222222
+WNBA	club	Minnesota Lynx	Q1474850	https://lynx.wnba.com	Minnesota	us-mn	us	44.979444444444	-93.276111111111
+WNBA	club	New York Liberty	Q974705	https://liberty.wnba.com	New York	us-ny	us	40.68265	-73.974689
+WNBA	club	Phoenix Mercury	Q1274643	https://mercury.wnba.com	Phoenix	us-az	us	33.445833333333	-112.07138888889
+WNBA	club	Portland Fire	Q130329996	https://fire.wnba.com	Portland	us-or	us	45.531666666667	-122.66666666667
+WNBA	club	Seattle Storm	Q1544869	https://storm.wnba.com	Seattle	us-wa	us	47.622222222222	-122.35416666667
+WNBA	club	Toronto Tempo	Q125879905	https://tempo.wnba.com	Toronto	ca-on	ca	43.63583333333333	-79.415
+WNBA	club	Washington Mystics	Q1465192	https://mystics.wnba.com	Washington	us-dc	us	38.84684	-76.991304

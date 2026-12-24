@@ -1,0 +1,245 @@
+{
+ "dv": "udx022",
+ "boot": {
+  "index.html": {
+   "raw": 2677,
+   "gz": 927
+  },
+  "lib/leaflet.js": {
+   "raw": 147552,
+   "gz": 42434
+  },
+  "lib/leaflet.css": {
+   "raw": 14806,
+   "gz": 3522
+  },
+  "app.js": {
+   "raw": 76644,
+   "gz": 22325
+  },
+  "app.css": {
+   "raw": 11037,
+   "gz": 3440
+  },
+  "current.json": {
+   "raw": 75,
+   "gz": 79
+  },
+  "manifest": {
+   "raw": 155517,
+   "gz": 62799
+  },
+  "dex": {
+   "raw": 2828055,
+   "gz": 154509
+  },
+  "people": {
+   "raw": 473852,
+   "gz": 65416
+  },
+  "topics": {
+   "raw": 5521,
+   "gz": 1136
+  },
+  "geo_index": {
+   "raw": 276689,
+   "gz": 79196
+  }
+ },
+ "boot_total": {
+  "raw": 3992425,
+  "gz": 435783
+ },
+ "lazy": {
+  "ca/geo_index": {
+   "files": 1,
+   "bytes": 21923,
+   "max_file": 21923
+  },
+  "ca/tiles/cd": {
+   "files": 1,
+   "bytes": 24255960,
+   "max_file": 24255960
+  },
+  "ca/tiles/csd/ca-ab": {
+   "files": 1,
+   "bytes": 3126287,
+   "max_file": 3126287
+  },
+  "ca/tiles/csd/ca-bc": {
+   "files": 1,
+   "bytes": 8601236,
+   "max_file": 8601236
+  },
+  "ca/tiles/csd/ca-mb": {
+   "files": 1,
+   "bytes": 2323173,
+   "max_file": 2323173
+  },
+  "ca/tiles/csd/ca-nb": {
+   "files": 1,
+   "bytes": 1369660,
+   "max_file": 1369660
+  },
+  "ca/tiles/csd/ca-nl": {
+   "files": 1,
+   "bytes": 6025505,
+   "max_file": 6025505
+  },
+  "ca/tiles/csd/ca-ns": {
+   "files": 1,
+   "bytes": 1318780,
+   "max_file": 1318780
+  },
+  "ca/tiles/csd/ca-nt": {
+   "files": 1,
+   "bytes": 5800316,
+   "max_file": 5800316
+  },
+  "ca/tiles/csd/ca-nu": {
+   "files": 1,
+   "bytes": 20701396,
+   "max_file": 20701396
+  },
+  "ca/tiles/csd/ca-on": {
+   "files": 1,
+   "bytes": 6758175,
+   "max_file": 6758175
+  },
+  "ca/tiles/csd/ca-pe": {
+   "files": 1,
+   "bytes": 337558,
+   "max_file": 337558
+  },
+  "ca/tiles/csd/ca-qc": {
+   "files": 1,
+   "bytes": 9402212,
+   "max_file": 9402212
+  },
+  "ca/tiles/csd/ca-sk": {
+   "files": 1,
+   "bytes": 3447642,
+   "max_file": 3447642
+  },
+  "ca/tiles/csd/ca-yt": {
+   "files": 1,
+   "bytes": 796506,
+   "max_file": 796506
+  },
+  "ca/tiles/fed": {
+   "files": 1,
+   "bytes": 24471971,
+   "max_file": 24471971
+  },
+  "ca/tiles/pt": {
+   "files": 1,
+   "bytes": 22538687,
+   "max_file": 22538687
+  },
+  "geo/nh-floterial-2024": {
+   "files": 1,
+   "bytes": 11060,
+   "max_file": 11060
+  },
+  "geo/us-cd-115": {
+   "files": 56,
+   "bytes": 321143,
+   "max_file": 28833
+  },
+  "geo/us-cd-116": {
+   "files": 56,
+   "bytes": 321960,
+   "max_file": 29298
+  },
+  "geo/us-cd-116-2020": {
+   "files": 56,
+   "bytes": 320737,
+   "max_file": 29330
+  },
+  "geo/us-cd-118": {
+   "files": 56,
+   "bytes": 1142215,
+   "max_file": 122775
+  },
+  "geo/us-cd-119": {
+   "files": 56,
+   "bytes": 1181953,
+   "max_file": 129951
+  },
+  "geo/us-county-2024": {
+   "files": 56,
+   "bytes": 2346664,
+   "max_file": 173970
+  },
+  "geo/us-cousub-2024": {
+   "files": 56,
+   "bytes": 20292045,
+   "max_file": 1312764
+  },
+  "geo/us-place-2024": {
+   "files": 56,
+   "bytes": 11818425,
+   "max_file": 834782
+  },
+  "geo/us-school-unified-2024": {
+   "files": 1,
+   "bytes": 190626,
+   "max_file": 190626
+  },
+  "geo/us-sldl-2024": {
+   "files": 50,
+   "bytes": 3248893,
+   "max_file": 176364
+  },
+  "geo/us-sldu-2024": {
+   "files": 52,
+   "bytes": 2221026,
+   "max_file": 119095
+  },
+  "geo/us-state-2024": {
+   "files": 1,
+   "bytes": 416641,
+   "max_file": 416641
+  },
+  "lazy/ca": {
+   "files": 13,
+   "bytes": 252665,
+   "max_file": 64482
+  },
+  "lazy/muni": {
+   "files": 56,
+   "bytes": 2448618,
+   "max_file": 123424
+  },
+  "lazy/world": {
+   "files": 1,
+   "bytes": 19618,
+   "max_file": 19618
+  },
+  "members/": {
+   "files": 56,
+   "bytes": 77533,
+   "max_file": 9101
+  },
+  "profile shards p/": {
+   "files": 256,
+   "bytes": 2591958,
+   "max_file": 15893
+  },
+  "tiles/counties": {
+   "files": 1,
+   "bytes": 10930994,
+   "max_file": 10930994
+  },
+  "tiles/states": {
+   "files": 1,
+   "bytes": 2000783,
+   "max_file": 2000783
+  },
+  "world/tiles/countries": {
+   "files": 1,
+   "bytes": 23997774,
+   "max_file": 23997774
+  }
+ }
+}

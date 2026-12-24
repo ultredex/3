@@ -1,0 +1,88 @@
+{
+ "old": "udx019",
+ "new": "udx020",
+ "identical": 973,
+ "changed": 55,
+ "binary_changed": [],
+ "only_old": [],
+ "only_new": [],
+ "non_string_differences": [
+  [
+   "world/countries.json.gz",
+   [
+    "rows",
+    73,
+    "b",
+    2
+   ],
+   "-178.22963 -> 181.77037"
+  ],
+  [
+   "world/countries.json.gz",
+   [
+    "rows",
+    116,
+    "b",
+    0
+   ],
+   "169.52064 -> -190.47936"
+  ],
+  [
+   "world/countries.json.gz",
+   [
+    "rows",
+    157,
+    "b",
+    2
+   ],
+   "-175.83095 -> 184.16905"
+  ],
+  [
+   "world/countries.json.gz",
+   [
+    "rows",
+    181,
+    "b",
+    2
+   ],
+   "-168.99697 -> 191.00303"
+  ],
+  [
+   "world/countries.json.gz",
+   [
+    "rows",
+    234,
+    "b",
+    0
+   ],
+   "166.59904 -> -193.40096"
+  ],
+  [
+   "manifest.json",
+   [
+    "bbox_fixes"
+   ],
+   "key only in new"
+  ],
+  [
+   "manifest.json",
+   [
+    "world",
+    "us",
+    "row",
+    "b",
+    0
+   ],
+   "172.43646 -> -187.56354"
+  ],
+  [
+   "manifest.json",
+   [
+    "bbox_rule"
+   ],
+   "key only in new"
+  ]
+ ],
+ "string_changes": [],
+ "string_changes_by_file": {}
+}

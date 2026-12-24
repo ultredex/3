@@ -1,0 +1,6 @@
+{
+ "rule": "encode latin-1 then strict decode utf-8; only strings that round-trip are changed",
+ "unique_strings": 0,
+ "values_by_source": {},
+ "repairs": {}
+}

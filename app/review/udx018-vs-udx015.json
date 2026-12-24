@@ -1,0 +1,162 @@
+{
+ "old": "udx015",
+ "new": "udx018",
+ "identical": 940,
+ "changed": 56,
+ "binary_changed": [
+  "tiles/county_2024.pmtiles"
+ ],
+ "only_old": [],
+ "only_new": [
+  "ca/ca-ab.json.gz",
+  "ca/ca-bc.json.gz",
+  "ca/ca-mb.json.gz",
+  "ca/ca-nb.json.gz",
+  "ca/ca-nl.json.gz",
+  "ca/ca-ns.json.gz",
+  "ca/ca-nt.json.gz",
+  "ca/ca-nu.json.gz",
+  "ca/ca-on.json.gz",
+  "ca/ca-pe.json.gz",
+  "ca/ca-qc.json.gz",
+  "ca/ca-sk.json.gz",
+  "ca/ca-yt.json.gz",
+  "ca/geo-index.json",
+  "tiles/ca/ca_cd_2021cbf.pmtiles",
+  "tiles/ca/ca_csd_2021cbf_ab.pmtiles",
+  "tiles/ca/ca_csd_2021cbf_bc.pmtiles",
+  "tiles/ca/ca_csd_2021cbf_mb.pmtiles",
+  "tiles/ca/ca_csd_2021cbf_nb.pmtiles",
+  "tiles/ca/ca_csd_2021cbf_nl.pmtiles",
+  "tiles/ca/ca_csd_2021cbf_ns.pmtiles",
+  "tiles/ca/ca_csd_2021cbf_nt.pmtiles",
+  "tiles/ca/ca_csd_2021cbf_nu.pmtiles",
+  "tiles/ca/ca_csd_2021cbf_on.pmtiles",
+  "tiles/ca/ca_csd_2021cbf_pe.pmtiles",
+  "tiles/ca/ca_csd_2021cbf_qc.pmtiles",
+  "tiles/ca/ca_csd_2021cbf_sk.pmtiles",
+  "tiles/ca/ca_csd_2021cbf_yt.pmtiles",
+  "tiles/ca/ca_fed_2023ro.pmtiles",
+  "tiles/ca/ca_pt_2021cbf.pmtiles"
+ ],
+ "non_string_differences": [
+  [
+   "topics.json",
+   [],
+   "list length 53 -> 58"
+  ],
+  [
+   "manifest.json",
+   [
+    "lazy_muni",
+    "ca-yt"
+   ],
+   "key only in new"
+  ],
+  [
+   "manifest.json",
+   [
+    "lazy_muni",
+    "ca-nl"
+   ],
+   "key only in new"
+  ],
+  [
+   "manifest.json",
+   [
+    "lazy_muni",
+    "ca-ns"
+   ],
+   "key only in new"
+  ],
+  [
+   "manifest.json",
+   [
+    "lazy_muni",
+    "ca-bc"
+   ],
+   "key only in new"
+  ],
+  [
+   "manifest.json",
+   [
+    "lazy_muni",
+    "ca-on"
+   ],
+   "key only in new"
+  ],
+  [
+   "manifest.json",
+   [
+    "lazy_muni",
+    "ca-mb"
+   ],
+   "key only in new"
+  ],
+  [
+   "manifest.json",
+   [
+    "lazy_muni",
+    "ca-pe"
+   ],
+   "key only in new"
+  ],
+  [
+   "manifest.json",
+   [
+    "lazy_muni",
+    "ca-nt"
+   ],
+   "key only in new"
+  ],
+  [
+   "manifest.json",
+   [
+    "lazy_muni",
+    "ca-sk"
+   ],
+   "key only in new"
+  ],
+  [
+   "manifest.json",
+   [
+    "lazy_muni",
+    "ca-nb"
+   ],
+   "key only in new"
+  ],
+  [
+   "manifest.json",
+   [
+    "lazy_muni",
+    "ca-nu"
+   ],
+   "key only in new"
+  ],
+  [
+   "manifest.json",
+   [
+    "lazy_muni",
+    "ca-qc"
+   ],
+   "key only in new"
+  ],
+  [
+   "manifest.json",
+   [
+    "lazy_muni",
+    "ca-ab"
+   ],
+   "key only in new"
+  ],
+  [
+   "manifest.json",
+   [
+    "ca"
+   ],
+   "key only in new"
+  ]
+ ],
+ "string_changes": [],
+ "string_changes_by_file": {}
+}

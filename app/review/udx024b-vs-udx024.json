@@ -1,0 +1,191 @@
+{
+ "old": "udx024",
+ "new": "udx024b",
+ "identical": 975,
+ "changed": 53,
+ "binary_changed": [],
+ "only_old": [],
+ "only_new": [],
+ "non_string_differences": [
+  [
+   "manifest.json",
+   [
+    "bbox_fixes",
+    0,
+    "geo",
+    0
+   ],
+   "-179.23109 -> 172.34785"
+  ],
+  [
+   "manifest.json",
+   [
+    "bbox_fixes",
+    0,
+    "geo",
+    2
+   ],
+   "179.85968 -> -129.97417"
+  ],
+  [
+   "manifest.json",
+   [
+    "bbox_fixes",
+    1,
+    "geo",
+    0
+   ],
+   "-179.23109 -> 172.34785"
+  ],
+  [
+   "manifest.json",
+   [
+    "bbox_fixes",
+    1,
+    "geo",
+    2
+   ],
+   "179.85968 -> -165.92267"
+  ],
+  [
+   "manifest.json",
+   [
+    "bbox_fixes",
+    2,
+    "geo",
+    0
+   ],
+   "-179.23109 -> 172.34785"
+  ],
+  [
+   "manifest.json",
+   [
+    "bbox_fixes",
+    2,
+    "geo",
+    2
+   ],
+   "179.85968 -> -129.97417"
+  ],
+  [
+   "manifest.json",
+   [
+    "bbox_fixes",
+    3,
+    "geo",
+    0
+   ],
+   "-179.23109 -> 172.34785"
+  ],
+  [
+   "manifest.json",
+   [
+    "bbox_fixes",
+    3,
+    "geo",
+    2
+   ],
+   "179.85968 -> -129.97417"
+  ],
+  [
+   "manifest.json",
+   [
+    "bbox_fixes",
+    4,
+    "geo",
+    0
+   ],
+   "-179.23109 -> 172.34785"
+  ],
+  [
+   "manifest.json",
+   [
+    "bbox_fixes",
+    4,
+    "geo",
+    2
+   ],
+   "179.85968 -> -150.77907"
+  ],
+  [
+   "manifest.json",
+   [
+    "bbox_fixes",
+    5,
+    "geo",
+    0
+   ],
+   "-179.23109 -> 172.34785"
+  ],
+  [
+   "manifest.json",
+   [
+    "bbox_fixes",
+    5,
+    "geo",
+    2
+   ],
+   "179.85968 -> -150.77907"
+  ],
+  [
+   "manifest.json",
+   [
+    "bbox_fixes",
+    6,
+    "geo",
+    0
+   ],
+   "-179.23109 -> 172.34785"
+  ],
+  [
+   "manifest.json",
+   [
+    "bbox_fixes",
+    6,
+    "geo",
+    2
+   ],
+   "179.85968 -> -165.92267"
+  ]
+ ],
+ "string_changes": [
+  {
+   "old": "geo/cd/cd118/ushouse_cd118_s002.geojson.gz (Geo's index row gives naive minx/maxx)",
+   "new": "geo/cd/cd118/ushouse_cd118_s002.geojson.gz (Geo's index bbox: naive minx/maxx before Geo's 2026-10-29 RFC 7946 rewrite, west > east after)",
+   "values": 1
+  },
+  {
+   "old": "geo/cd/cd119/ushouse_cd119_s002.geojson.gz (Geo's index row gives naive minx/maxx)",
+   "new": "geo/cd/cd119/ushouse_cd119_s002.geojson.gz (Geo's index bbox: naive minx/maxx before Geo's 2026-10-29 RFC 7946 rewrite, west > east after)",
+   "values": 1
+  },
+  {
+   "old": "geo/counties/tiger2024/county_2024_s002.geojson.gz (Geo's index row gives naive minx/maxx)",
+   "new": "geo/counties/tiger2024/county_2024_s002.geojson.gz (Geo's index bbox: naive minx/maxx before Geo's 2026-10-29 RFC 7946 rewrite, west > east after)",
+   "values": 1
+  },
+  {
+   "old": "geo/cousub/tiger2024/by_state/cousub_2024_02.geojson.gz (Geo's index row gives naive minx/maxx)",
+   "new": "geo/cousub/tiger2024/by_state/cousub_2024_02.geojson.gz (Geo's index bbox: naive minx/maxx before Geo's 2026-10-29 RFC 7946 rewrite, west > east after)",
+   "values": 1
+  },
+  {
+   "old": "geo/sldl/tiger2024/sld_sldl_2024_s002.geojson.gz (Geo's index row gives naive minx/maxx)",
+   "new": "geo/sldl/tiger2024/sld_sldl_2024_s002.geojson.gz (Geo's index bbox: naive minx/maxx before Geo's 2026-10-29 RFC 7946 rewrite, west > east after)",
+   "values": 1
+  },
+  {
+   "old": "geo/sldu/tiger2024/sld_sldu_2024_s002.geojson.gz (Geo's index row gives naive minx/maxx)",
+   "new": "geo/sldu/tiger2024/sld_sldu_2024_s002.geojson.gz (Geo's index bbox: naive minx/maxx before Geo's 2026-10-29 RFC 7946 rewrite, west > east after)",
+   "values": 1
+  },
+  {
+   "old": "geo/states/tiger2024/states_2024_s002.geojson.gz (Geo's index row gives naive minx/maxx)",
+   "new": "geo/states/tiger2024/states_2024_s002.geojson.gz (Geo's index bbox: naive minx/maxx before Geo's 2026-10-29 RFC 7946 rewrite, west > east after)",
+   "values": 1
+  }
+ ],
+ "string_changes_by_file": {
+  "manifest.json": 7
+ }
+}
