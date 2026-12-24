@@ -1,0 +1,37 @@
+udx028 -> udx029: 1029 common files: 945 identical, 83 changed; only in udx028: 0, only in udx029: 0
+string leaf changes: 62 values, 4 unique old->new pairs, in 30 files
+non-string differences: 96; binary files changed (bytes only): []
+  OTHER ('p/11.json', ['wikidata:Q112922067', 'country_name'], "None -> 'United States'")
+  OTHER ('p/11.json', ['wikidata:Q112922067', 'country'], "None -> 'us'")
+  OTHER ('p/13.json', ['wikidata:Q4849080', 'country_name'], "None -> 'United States'")
+  OTHER ('p/13.json', ['wikidata:Q4849080', 'country'], "None -> 'us'")
+  OTHER ('p/14.json', ['wikidata:Q5123299', 'country_name'], "None -> 'United States'")
+  OTHER ('p/14.json', ['wikidata:Q5123299', 'country'], "None -> 'us'")
+  OTHER ('p/18.json', ['wikidata:Q6327703', 'country_name'], "None -> 'Japan'")
+  OTHER ('p/18.json', ['wikidata:Q6327703', 'country'], "None -> 'jp'")
+  OTHER ('p/29.json', ['wikidata:Q136695801', 'country_name'], "None -> 'United States'")
+  OTHER ('p/29.json', ['wikidata:Q136695801', 'country'], "None -> 'us'")
+  OTHER ('p/3d.json', ['wikidata:Q64590606', 'country_name'], "None -> 'United States'")
+  OTHER ('p/3d.json', ['wikidata:Q64590606', 'country'], "None -> 'us'")
+  OTHER ('p/43.json', ['wikidata:Q115350331', 'country_name'], "None -> 'United States'")
+  OTHER ('p/43.json', ['wikidata:Q115350331', 'country'], "None -> 'us'")
+  OTHER ('p/5a.json', ['wikidata:Q98686778', 'country_name'], "None -> 'United States'")
+  OTHER ('p/5a.json', ['wikidata:Q98686778', 'country'], "None -> 'us'")
+  OTHER ('p/5b.json', ['wikidata:Q578387', 'country_name'], "None -> 'United States'")
+  OTHER ('p/5b.json', ['wikidata:Q578387', 'country'], "None -> 'us'")
+  OTHER ('p/62.json', ['wikidata:Q136654907', 'country_name'], "None -> 'United States'")
+  OTHER ('p/62.json', ['wikidata:Q136654907', 'country'], "None -> 'us'")
+  OTHER ('p/73.json', ['wikidata:Q53046716', 'country_name'], "None -> 'United States'")
+  OTHER ('p/73.json', ['wikidata:Q53046716', 'country'], "None -> 'us'")
+  OTHER ('p/76.json', ['wikidata:Q136654852', 'country_name'], "None -> 'United States'")
+  OTHER ('p/76.json', ['wikidata:Q136654852', 'country'], "None -> 'us'")
+  OTHER ('p/78.json', ['wikidata:Q60794335', 'country_name'], "None -> 'United States'")
+  OTHER ('p/78.json', ['wikidata:Q60794335', 'country'], "None -> 'us'")
+  OTHER ('p/7f.json', ['wikidata:Q136654917', 'country_name'], "None -> 'United States'")
+  OTHER ('p/7f.json', ['wikidata:Q136654917', 'country'], "None -> 'us'")
+  OTHER ('p/88.json', ['wikidata:Q105702054', 'country_name'], "None -> 'United States'")
+  OTHER ('p/88.json', ['wikidata:Q105702054', 'country'], "None -> 'us'")
+  '' -> 'United States' x56
+  '' -> 'Japan' x4
+  "brand country = own hq_in location country, else a parent company's hq_in country, else none (dex.org.country for brands is the first store's country)" -> "brand country = own hq_in location country, else a parent company's hq_in country, else a parent brand's country by this rule (udx.029), else none (dex.org.country for brands is the store-based country of udx.025)" x1
+  'review/udx028-brand-country.csv' -> 'review/udx029-brand-country.csv' x1

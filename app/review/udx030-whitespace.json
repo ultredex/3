@@ -1,0 +1,7154 @@
+{
+ "rule": "runs of whitespace -> one space, ends trimmed; published string kept in nr / name_raw",
+ "ids": 1093,
+ "fields": 1190,
+ "by_prefix": {
+  "ca-cd": 36,
+  "ca-csd": 1132,
+  "ipeds": 10,
+  "fec": 12
+ },
+ "unique_raw": 142,
+ "changes": [
+  {
+   "id": "ca-cd:1001",
+   "field": "n",
+   "raw": "Division No.  1",
+   "name": "Division No. 1"
+  },
+  {
+   "id": "ca-cd:1002",
+   "field": "n",
+   "raw": "Division No.  2",
+   "name": "Division No. 2"
+  },
+  {
+   "id": "ca-cd:1003",
+   "field": "n",
+   "raw": "Division No.  3",
+   "name": "Division No. 3"
+  },
+  {
+   "id": "ca-cd:1004",
+   "field": "n",
+   "raw": "Division No.  4",
+   "name": "Division No. 4"
+  },
+  {
+   "id": "ca-cd:1005",
+   "field": "n",
+   "raw": "Division No.  5",
+   "name": "Division No. 5"
+  },
+  {
+   "id": "ca-cd:1006",
+   "field": "n",
+   "raw": "Division No.  6",
+   "name": "Division No. 6"
+  },
+  {
+   "id": "ca-cd:1007",
+   "field": "n",
+   "raw": "Division No.  7",
+   "name": "Division No. 7"
+  },
+  {
+   "id": "ca-cd:1008",
+   "field": "n",
+   "raw": "Division No.  8",
+   "name": "Division No. 8"
+  },
+  {
+   "id": "ca-cd:1009",
+   "field": "n",
+   "raw": "Division No.  9",
+   "name": "Division No. 9"
+  },
+  {
+   "id": "ca-cd:4601",
+   "field": "n",
+   "raw": "Division No.  1",
+   "name": "Division No. 1"
+  },
+  {
+   "id": "ca-cd:4602",
+   "field": "n",
+   "raw": "Division No.  2",
+   "name": "Division No. 2"
+  },
+  {
+   "id": "ca-cd:4603",
+   "field": "n",
+   "raw": "Division No.  3",
+   "name": "Division No. 3"
+  },
+  {
+   "id": "ca-cd:4604",
+   "field": "n",
+   "raw": "Division No.  4",
+   "name": "Division No. 4"
+  },
+  {
+   "id": "ca-cd:4605",
+   "field": "n",
+   "raw": "Division No.  5",
+   "name": "Division No. 5"
+  },
+  {
+   "id": "ca-cd:4606",
+   "field": "n",
+   "raw": "Division No.  6",
+   "name": "Division No. 6"
+  },
+  {
+   "id": "ca-cd:4607",
+   "field": "n",
+   "raw": "Division No.  7",
+   "name": "Division No. 7"
+  },
+  {
+   "id": "ca-cd:4608",
+   "field": "n",
+   "raw": "Division No.  8",
+   "name": "Division No. 8"
+  },
+  {
+   "id": "ca-cd:4609",
+   "field": "n",
+   "raw": "Division No.  9",
+   "name": "Division No. 9"
+  },
+  {
+   "id": "ca-cd:4701",
+   "field": "n",
+   "raw": "Division No.  1",
+   "name": "Division No. 1"
+  },
+  {
+   "id": "ca-cd:4702",
+   "field": "n",
+   "raw": "Division No.  2",
+   "name": "Division No. 2"
+  },
+  {
+   "id": "ca-cd:4703",
+   "field": "n",
+   "raw": "Division No.  3",
+   "name": "Division No. 3"
+  },
+  {
+   "id": "ca-cd:4704",
+   "field": "n",
+   "raw": "Division No.  4",
+   "name": "Division No. 4"
+  },
+  {
+   "id": "ca-cd:4705",
+   "field": "n",
+   "raw": "Division No.  5",
+   "name": "Division No. 5"
+  },
+  {
+   "id": "ca-cd:4706",
+   "field": "n",
+   "raw": "Division No.  6",
+   "name": "Division No. 6"
+  },
+  {
+   "id": "ca-cd:4707",
+   "field": "n",
+   "raw": "Division No.  7",
+   "name": "Division No. 7"
+  },
+  {
+   "id": "ca-cd:4708",
+   "field": "n",
+   "raw": "Division No.  8",
+   "name": "Division No. 8"
+  },
+  {
+   "id": "ca-cd:4709",
+   "field": "n",
+   "raw": "Division No.  9",
+   "name": "Division No. 9"
+  },
+  {
+   "id": "ca-cd:4801",
+   "field": "n",
+   "raw": "Division No.  1",
+   "name": "Division No. 1"
+  },
+  {
+   "id": "ca-cd:4802",
+   "field": "n",
+   "raw": "Division No.  2",
+   "name": "Division No. 2"
+  },
+  {
+   "id": "ca-cd:4803",
+   "field": "n",
+   "raw": "Division No.  3",
+   "name": "Division No. 3"
+  },
+  {
+   "id": "ca-cd:4804",
+   "field": "n",
+   "raw": "Division No.  4",
+   "name": "Division No. 4"
+  },
+  {
+   "id": "ca-cd:4805",
+   "field": "n",
+   "raw": "Division No.  5",
+   "name": "Division No. 5"
+  },
+  {
+   "id": "ca-cd:4806",
+   "field": "n",
+   "raw": "Division No.  6",
+   "name": "Division No. 6"
+  },
+  {
+   "id": "ca-cd:4807",
+   "field": "n",
+   "raw": "Division No.  7",
+   "name": "Division No. 7"
+  },
+  {
+   "id": "ca-cd:4808",
+   "field": "n",
+   "raw": "Division No.  8",
+   "name": "Division No. 8"
+  },
+  {
+   "id": "ca-cd:4809",
+   "field": "n",
+   "raw": "Division No.  9",
+   "name": "Division No. 9"
+  },
+  {
+   "id": "ca-csd:1001101",
+   "field": "n",
+   "raw": "Division No.  1, Subd. V",
+   "name": "Division No. 1, Subd. V"
+  },
+  {
+   "id": "ca-csd:1001101",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001105",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001113",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001120",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001124",
+   "field": "n",
+   "raw": "Division No.  1, Subd. U",
+   "name": "Division No. 1, Subd. U"
+  },
+  {
+   "id": "ca-csd:1001124",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001126",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001131",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001136",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001140",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001144",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001149",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001155",
+   "field": "n",
+   "raw": "Division No.  1, Subd. W",
+   "name": "Division No. 1, Subd. W"
+  },
+  {
+   "id": "ca-csd:1001155",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001169",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001174",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001178",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001181",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001186",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001192",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001197",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001203",
+   "field": "n",
+   "raw": "Division No.  1, Subd. X",
+   "name": "Division No. 1, Subd. X"
+  },
+  {
+   "id": "ca-csd:1001203",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001207",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001214",
+   "field": "n",
+   "raw": "Division No.  1, Subd. C",
+   "name": "Division No. 1, Subd. C"
+  },
+  {
+   "id": "ca-csd:1001214",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001219",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001225",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001228",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001234",
+   "field": "n",
+   "raw": "Division No.  1, Subd. B",
+   "name": "Division No. 1, Subd. B"
+  },
+  {
+   "id": "ca-csd:1001234",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001240",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001254",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001259",
+   "field": "n",
+   "raw": "Division No.  1, Subd. A",
+   "name": "Division No. 1, Subd. A"
+  },
+  {
+   "id": "ca-csd:1001259",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001263",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001267",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001270",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001274",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001277",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001281",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001285",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001289",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001293",
+   "field": "n",
+   "raw": "Division No.  1, Subd. Y",
+   "name": "Division No. 1, Subd. Y"
+  },
+  {
+   "id": "ca-csd:1001293",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001298",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001304",
+   "field": "n",
+   "raw": "Division No.  1, Subd. E",
+   "name": "Division No. 1, Subd. E"
+  },
+  {
+   "id": "ca-csd:1001304",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001308",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001312",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001316",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001321",
+   "field": "n",
+   "raw": "Division No.  1, Subd. F",
+   "name": "Division No. 1, Subd. F"
+  },
+  {
+   "id": "ca-csd:1001321",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001325",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001328",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001332",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001335",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001339",
+   "field": "n",
+   "raw": "Division No.  1, Subd. G",
+   "name": "Division No. 1, Subd. G"
+  },
+  {
+   "id": "ca-csd:1001339",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001343",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001347",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001352",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001357",
+   "field": "n",
+   "raw": "Division No.  1, Subd. H",
+   "name": "Division No. 1, Subd. H"
+  },
+  {
+   "id": "ca-csd:1001357",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001361",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001365",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001370",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001374",
+   "field": "n",
+   "raw": "Division No.  1, Subd. I",
+   "name": "Division No. 1, Subd. I"
+  },
+  {
+   "id": "ca-csd:1001374",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001375",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001379",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001385",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001391",
+   "field": "n",
+   "raw": "Division No.  1, Subd. J",
+   "name": "Division No. 1, Subd. J"
+  },
+  {
+   "id": "ca-csd:1001391",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001394",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001396",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001405",
+   "field": "n",
+   "raw": "Division No.  1, Subd. K",
+   "name": "Division No. 1, Subd. K"
+  },
+  {
+   "id": "ca-csd:1001405",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001409",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001415",
+   "field": "n",
+   "raw": "Division No.  1, Subd. L",
+   "name": "Division No. 1, Subd. L"
+  },
+  {
+   "id": "ca-csd:1001415",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001421",
+   "field": "n",
+   "raw": "Division No.  1, Subd. M",
+   "name": "Division No. 1, Subd. M"
+  },
+  {
+   "id": "ca-csd:1001421",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001426",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001429",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001434",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001437",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001441",
+   "field": "n",
+   "raw": "Division No.  1, Subd. N",
+   "name": "Division No. 1, Subd. N"
+  },
+  {
+   "id": "ca-csd:1001441",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001446",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001452",
+   "field": "n",
+   "raw": "Division No.  1, Subd. O",
+   "name": "Division No. 1, Subd. O"
+  },
+  {
+   "id": "ca-csd:1001452",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001456",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001461",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001464",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001469",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001472",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001485",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001490",
+   "field": "n",
+   "raw": "Division No.  1, Subd. R",
+   "name": "Division No. 1, Subd. R"
+  },
+  {
+   "id": "ca-csd:1001490",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001494",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001504",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001505",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001507",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001509",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001511",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001512",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001517",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001519",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001542",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001551",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001557",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001559",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1001565",
+   "field": "n",
+   "raw": "Division No.  1, Subd. D",
+   "name": "Division No. 1, Subd. D"
+  },
+  {
+   "id": "ca-csd:1001565",
+   "field": "p",
+   "raw": "Division No.  1, NL",
+   "name": "Division No. 1, NL"
+  },
+  {
+   "id": "ca-csd:1002001",
+   "field": "n",
+   "raw": "Division No.  2, Subd. E",
+   "name": "Division No. 2, Subd. E"
+  },
+  {
+   "id": "ca-csd:1002001",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002002",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002005",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002006",
+   "field": "n",
+   "raw": "Division No.  2, Subd. F",
+   "name": "Division No. 2, Subd. F"
+  },
+  {
+   "id": "ca-csd:1002006",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002008",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002009",
+   "field": "n",
+   "raw": "Division No.  2, Subd. G",
+   "name": "Division No. 2, Subd. G"
+  },
+  {
+   "id": "ca-csd:1002009",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002011",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002012",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002013",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002014",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002015",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002016",
+   "field": "n",
+   "raw": "Division No.  2, Subd. H",
+   "name": "Division No. 2, Subd. H"
+  },
+  {
+   "id": "ca-csd:1002016",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002017",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002018",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002019",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002021",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002022",
+   "field": "n",
+   "raw": "Division No.  2, Subd. D",
+   "name": "Division No. 2, Subd. D"
+  },
+  {
+   "id": "ca-csd:1002022",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002023",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002024",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002025",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002026",
+   "field": "n",
+   "raw": "Division No.  2, Subd. I",
+   "name": "Division No. 2, Subd. I"
+  },
+  {
+   "id": "ca-csd:1002026",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002027",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002029",
+   "field": "n",
+   "raw": "Division No.  2, Subd. J",
+   "name": "Division No. 2, Subd. J"
+  },
+  {
+   "id": "ca-csd:1002029",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002030",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002031",
+   "field": "n",
+   "raw": "Division No.  2, Subd. C",
+   "name": "Division No. 2, Subd. C"
+  },
+  {
+   "id": "ca-csd:1002031",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002033",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002034",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002036",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002037",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002039",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002040",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002041",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002044",
+   "field": "n",
+   "raw": "Division No.  2, Subd. L",
+   "name": "Division No. 2, Subd. L"
+  },
+  {
+   "id": "ca-csd:1002044",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002048",
+   "field": "n",
+   "raw": "Division No.  2, Subd. K",
+   "name": "Division No. 2, Subd. K"
+  },
+  {
+   "id": "ca-csd:1002048",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1002055",
+   "field": "p",
+   "raw": "Division No.  2, NL",
+   "name": "Division No. 2, NL"
+  },
+  {
+   "id": "ca-csd:1003001",
+   "field": "n",
+   "raw": "Division No.  3, Subd. A",
+   "name": "Division No. 3, Subd. A"
+  },
+  {
+   "id": "ca-csd:1003001",
+   "field": "p",
+   "raw": "Division No.  3, NL",
+   "name": "Division No. 3, NL"
+  },
+  {
+   "id": "ca-csd:1003002",
+   "field": "p",
+   "raw": "Division No.  3, NL",
+   "name": "Division No. 3, NL"
+  },
+  {
+   "id": "ca-csd:1003003",
+   "field": "p",
+   "raw": "Division No.  3, NL",
+   "name": "Division No. 3, NL"
+  },
+  {
+   "id": "ca-csd:1003004",
+   "field": "p",
+   "raw": "Division No.  3, NL",
+   "name": "Division No. 3, NL"
+  },
+  {
+   "id": "ca-csd:1003005",
+   "field": "p",
+   "raw": "Division No.  3, NL",
+   "name": "Division No. 3, NL"
+  },
+  {
+   "id": "ca-csd:1003006",
+   "field": "n",
+   "raw": "Division No.  3, Subd. B",
+   "name": "Division No. 3, Subd. B"
+  },
+  {
+   "id": "ca-csd:1003006",
+   "field": "p",
+   "raw": "Division No.  3, NL",
+   "name": "Division No. 3, NL"
+  },
+  {
+   "id": "ca-csd:1003008",
+   "field": "p",
+   "raw": "Division No.  3, NL",
+   "name": "Division No. 3, NL"
+  },
+  {
+   "id": "ca-csd:1003009",
+   "field": "n",
+   "raw": "Division No.  3, Subd. C",
+   "name": "Division No. 3, Subd. C"
+  },
+  {
+   "id": "ca-csd:1003009",
+   "field": "p",
+   "raw": "Division No.  3, NL",
+   "name": "Division No. 3, NL"
+  },
+  {
+   "id": "ca-csd:1003010",
+   "field": "p",
+   "raw": "Division No.  3, NL",
+   "name": "Division No. 3, NL"
+  },
+  {
+   "id": "ca-csd:1003011",
+   "field": "p",
+   "raw": "Division No.  3, NL",
+   "name": "Division No. 3, NL"
+  },
+  {
+   "id": "ca-csd:1003012",
+   "field": "p",
+   "raw": "Division No.  3, NL",
+   "name": "Division No. 3, NL"
+  },
+  {
+   "id": "ca-csd:1003014",
+   "field": "n",
+   "raw": "Division No.  3, Subd. D",
+   "name": "Division No. 3, Subd. D"
+  },
+  {
+   "id": "ca-csd:1003014",
+   "field": "p",
+   "raw": "Division No.  3, NL",
+   "name": "Division No. 3, NL"
+  },
+  {
+   "id": "ca-csd:1003018",
+   "field": "p",
+   "raw": "Division No.  3, NL",
+   "name": "Division No. 3, NL"
+  },
+  {
+   "id": "ca-csd:1003019",
+   "field": "p",
+   "raw": "Division No.  3, NL",
+   "name": "Division No. 3, NL"
+  },
+  {
+   "id": "ca-csd:1003020",
+   "field": "p",
+   "raw": "Division No.  3, NL",
+   "name": "Division No. 3, NL"
+  },
+  {
+   "id": "ca-csd:1003021",
+   "field": "n",
+   "raw": "Division No.  3, Subd. E",
+   "name": "Division No. 3, Subd. E"
+  },
+  {
+   "id": "ca-csd:1003021",
+   "field": "p",
+   "raw": "Division No.  3, NL",
+   "name": "Division No. 3, NL"
+  },
+  {
+   "id": "ca-csd:1003024",
+   "field": "n",
+   "raw": "Division No.  3, Subd. F",
+   "name": "Division No. 3, Subd. F"
+  },
+  {
+   "id": "ca-csd:1003024",
+   "field": "p",
+   "raw": "Division No.  3, NL",
+   "name": "Division No. 3, NL"
+  },
+  {
+   "id": "ca-csd:1003026",
+   "field": "p",
+   "raw": "Division No.  3, NL",
+   "name": "Division No. 3, NL"
+  },
+  {
+   "id": "ca-csd:1003028",
+   "field": "p",
+   "raw": "Division No.  3, NL",
+   "name": "Division No. 3, NL"
+  },
+  {
+   "id": "ca-csd:1003031",
+   "field": "n",
+   "raw": "Division No.  3, Subd. H",
+   "name": "Division No. 3, Subd. H"
+  },
+  {
+   "id": "ca-csd:1003031",
+   "field": "p",
+   "raw": "Division No.  3, NL",
+   "name": "Division No. 3, NL"
+  },
+  {
+   "id": "ca-csd:1003032",
+   "field": "p",
+   "raw": "Division No.  3, NL",
+   "name": "Division No. 3, NL"
+  },
+  {
+   "id": "ca-csd:1003033",
+   "field": "p",
+   "raw": "Division No.  3, NL",
+   "name": "Division No. 3, NL"
+  },
+  {
+   "id": "ca-csd:1003034",
+   "field": "p",
+   "raw": "Division No.  3, NL",
+   "name": "Division No. 3, NL"
+  },
+  {
+   "id": "ca-csd:1003038",
+   "field": "n",
+   "raw": "Division No.  3, Subd. I",
+   "name": "Division No. 3, Subd. I"
+  },
+  {
+   "id": "ca-csd:1003038",
+   "field": "p",
+   "raw": "Division No.  3, NL",
+   "name": "Division No. 3, NL"
+  },
+  {
+   "id": "ca-csd:1003042",
+   "field": "n",
+   "raw": "Division No.  3, Subd. J",
+   "name": "Division No. 3, Subd. J"
+  },
+  {
+   "id": "ca-csd:1003042",
+   "field": "p",
+   "raw": "Division No.  3, NL",
+   "name": "Division No. 3, NL"
+  },
+  {
+   "id": "ca-csd:1003045",
+   "field": "p",
+   "raw": "Division No.  3, NL",
+   "name": "Division No. 3, NL"
+  },
+  {
+   "id": "ca-csd:1003801",
+   "field": "p",
+   "raw": "Division No.  3, NL",
+   "name": "Division No. 3, NL"
+  },
+  {
+   "id": "ca-csd:1004001",
+   "field": "n",
+   "raw": "Division No.  4, Subd. A",
+   "name": "Division No. 4, Subd. A"
+  },
+  {
+   "id": "ca-csd:1004001",
+   "field": "p",
+   "raw": "Division No.  4, NL",
+   "name": "Division No. 4, NL"
+  },
+  {
+   "id": "ca-csd:1004006",
+   "field": "n",
+   "raw": "Division No.  4, Subd. B",
+   "name": "Division No. 4, Subd. B"
+  },
+  {
+   "id": "ca-csd:1004006",
+   "field": "p",
+   "raw": "Division No.  4, NL",
+   "name": "Division No. 4, NL"
+  },
+  {
+   "id": "ca-csd:1004011",
+   "field": "n",
+   "raw": "Division No.  4, Subd. C",
+   "name": "Division No. 4, Subd. C"
+  },
+  {
+   "id": "ca-csd:1004011",
+   "field": "p",
+   "raw": "Division No.  4, NL",
+   "name": "Division No. 4, NL"
+  },
+  {
+   "id": "ca-csd:1004013",
+   "field": "p",
+   "raw": "Division No.  4, NL",
+   "name": "Division No. 4, NL"
+  },
+  {
+   "id": "ca-csd:1004016",
+   "field": "n",
+   "raw": "Division No.  4, Subd. D",
+   "name": "Division No. 4, Subd. D"
+  },
+  {
+   "id": "ca-csd:1004016",
+   "field": "p",
+   "raw": "Division No.  4, NL",
+   "name": "Division No. 4, NL"
+  },
+  {
+   "id": "ca-csd:1004017",
+   "field": "p",
+   "raw": "Division No.  4, NL",
+   "name": "Division No. 4, NL"
+  },
+  {
+   "id": "ca-csd:1004018",
+   "field": "p",
+   "raw": "Division No.  4, NL",
+   "name": "Division No. 4, NL"
+  },
+  {
+   "id": "ca-csd:1004019",
+   "field": "p",
+   "raw": "Division No.  4, NL",
+   "name": "Division No. 4, NL"
+  },
+  {
+   "id": "ca-csd:1004020",
+   "field": "p",
+   "raw": "Division No.  4, NL",
+   "name": "Division No. 4, NL"
+  },
+  {
+   "id": "ca-csd:1004021",
+   "field": "p",
+   "raw": "Division No.  4, NL",
+   "name": "Division No. 4, NL"
+  },
+  {
+   "id": "ca-csd:1004022",
+   "field": "n",
+   "raw": "Division No.  4, Subd. E",
+   "name": "Division No. 4, Subd. E"
+  },
+  {
+   "id": "ca-csd:1004022",
+   "field": "p",
+   "raw": "Division No.  4, NL",
+   "name": "Division No. 4, NL"
+  },
+  {
+   "id": "ca-csd:1004033",
+   "field": "p",
+   "raw": "Division No.  4, NL",
+   "name": "Division No. 4, NL"
+  },
+  {
+   "id": "ca-csd:1004037",
+   "field": "p",
+   "raw": "Division No.  4, NL",
+   "name": "Division No. 4, NL"
+  },
+  {
+   "id": "ca-csd:1004042",
+   "field": "p",
+   "raw": "Division No.  4, NL",
+   "name": "Division No. 4, NL"
+  },
+  {
+   "id": "ca-csd:1005001",
+   "field": "n",
+   "raw": "Division No.  5, Subd. A",
+   "name": "Division No. 5, Subd. A"
+  },
+  {
+   "id": "ca-csd:1005001",
+   "field": "p",
+   "raw": "Division No.  5, NL",
+   "name": "Division No. 5, NL"
+  },
+  {
+   "id": "ca-csd:1005003",
+   "field": "n",
+   "raw": "Division No.  5, Subd. G",
+   "name": "Division No. 5, Subd. G"
+  },
+  {
+   "id": "ca-csd:1005003",
+   "field": "p",
+   "raw": "Division No.  5, NL",
+   "name": "Division No. 5, NL"
+  },
+  {
+   "id": "ca-csd:1005004",
+   "field": "p",
+   "raw": "Division No.  5, NL",
+   "name": "Division No. 5, NL"
+  },
+  {
+   "id": "ca-csd:1005005",
+   "field": "p",
+   "raw": "Division No.  5, NL",
+   "name": "Division No. 5, NL"
+  },
+  {
+   "id": "ca-csd:1005006",
+   "field": "p",
+   "raw": "Division No.  5, NL",
+   "name": "Division No. 5, NL"
+  },
+  {
+   "id": "ca-csd:1005007",
+   "field": "n",
+   "raw": "Division No.  5, Subd. E",
+   "name": "Division No. 5, Subd. E"
+  },
+  {
+   "id": "ca-csd:1005007",
+   "field": "p",
+   "raw": "Division No.  5, NL",
+   "name": "Division No. 5, NL"
+  },
+  {
+   "id": "ca-csd:1005008",
+   "field": "p",
+   "raw": "Division No.  5, NL",
+   "name": "Division No. 5, NL"
+  },
+  {
+   "id": "ca-csd:1005009",
+   "field": "p",
+   "raw": "Division No.  5, NL",
+   "name": "Division No. 5, NL"
+  },
+  {
+   "id": "ca-csd:1005010",
+   "field": "n",
+   "raw": "Division No.  5, Subd. F",
+   "name": "Division No. 5, Subd. F"
+  },
+  {
+   "id": "ca-csd:1005010",
+   "field": "p",
+   "raw": "Division No.  5, NL",
+   "name": "Division No. 5, NL"
+  },
+  {
+   "id": "ca-csd:1005011",
+   "field": "p",
+   "raw": "Division No.  5, NL",
+   "name": "Division No. 5, NL"
+  },
+  {
+   "id": "ca-csd:1005012",
+   "field": "p",
+   "raw": "Division No.  5, NL",
+   "name": "Division No. 5, NL"
+  },
+  {
+   "id": "ca-csd:1005014",
+   "field": "p",
+   "raw": "Division No.  5, NL",
+   "name": "Division No. 5, NL"
+  },
+  {
+   "id": "ca-csd:1005015",
+   "field": "p",
+   "raw": "Division No.  5, NL",
+   "name": "Division No. 5, NL"
+  },
+  {
+   "id": "ca-csd:1005016",
+   "field": "n",
+   "raw": "Division No.  5, Subd. C",
+   "name": "Division No. 5, Subd. C"
+  },
+  {
+   "id": "ca-csd:1005016",
+   "field": "p",
+   "raw": "Division No.  5, NL",
+   "name": "Division No. 5, NL"
+  },
+  {
+   "id": "ca-csd:1005017",
+   "field": "p",
+   "raw": "Division No.  5, NL",
+   "name": "Division No. 5, NL"
+  },
+  {
+   "id": "ca-csd:1005018",
+   "field": "p",
+   "raw": "Division No.  5, NL",
+   "name": "Division No. 5, NL"
+  },
+  {
+   "id": "ca-csd:1005019",
+   "field": "n",
+   "raw": "Division No.  5, Subd. D",
+   "name": "Division No. 5, Subd. D"
+  },
+  {
+   "id": "ca-csd:1005019",
+   "field": "p",
+   "raw": "Division No.  5, NL",
+   "name": "Division No. 5, NL"
+  },
+  {
+   "id": "ca-csd:1005020",
+   "field": "p",
+   "raw": "Division No.  5, NL",
+   "name": "Division No. 5, NL"
+  },
+  {
+   "id": "ca-csd:1005022",
+   "field": "p",
+   "raw": "Division No.  5, NL",
+   "name": "Division No. 5, NL"
+  },
+  {
+   "id": "ca-csd:1005023",
+   "field": "p",
+   "raw": "Division No.  5, NL",
+   "name": "Division No. 5, NL"
+  },
+  {
+   "id": "ca-csd:1005024",
+   "field": "p",
+   "raw": "Division No.  5, NL",
+   "name": "Division No. 5, NL"
+  },
+  {
+   "id": "ca-csd:1005025",
+   "field": "p",
+   "raw": "Division No.  5, NL",
+   "name": "Division No. 5, NL"
+  },
+  {
+   "id": "ca-csd:1005028",
+   "field": "p",
+   "raw": "Division No.  5, NL",
+   "name": "Division No. 5, NL"
+  },
+  {
+   "id": "ca-csd:1005030",
+   "field": "p",
+   "raw": "Division No.  5, NL",
+   "name": "Division No. 5, NL"
+  },
+  {
+   "id": "ca-csd:1005033",
+   "field": "p",
+   "raw": "Division No.  5, NL",
+   "name": "Division No. 5, NL"
+  },
+  {
+   "id": "ca-csd:1005035",
+   "field": "p",
+   "raw": "Division No.  5, NL",
+   "name": "Division No. 5, NL"
+  },
+  {
+   "id": "ca-csd:1006001",
+   "field": "n",
+   "raw": "Division No.  6, Subd. D",
+   "name": "Division No. 6, Subd. D"
+  },
+  {
+   "id": "ca-csd:1006001",
+   "field": "p",
+   "raw": "Division No.  6, NL",
+   "name": "Division No. 6, NL"
+  },
+  {
+   "id": "ca-csd:1006003",
+   "field": "p",
+   "raw": "Division No.  6, NL",
+   "name": "Division No. 6, NL"
+  },
+  {
+   "id": "ca-csd:1006008",
+   "field": "n",
+   "raw": "Division No.  6, Subd. E",
+   "name": "Division No. 6, Subd. E"
+  },
+  {
+   "id": "ca-csd:1006008",
+   "field": "p",
+   "raw": "Division No.  6, NL",
+   "name": "Division No. 6, NL"
+  },
+  {
+   "id": "ca-csd:1006009",
+   "field": "p",
+   "raw": "Division No.  6, NL",
+   "name": "Division No. 6, NL"
+  },
+  {
+   "id": "ca-csd:1006011",
+   "field": "p",
+   "raw": "Division No.  6, NL",
+   "name": "Division No. 6, NL"
+  },
+  {
+   "id": "ca-csd:1006012",
+   "field": "p",
+   "raw": "Division No.  6, NL",
+   "name": "Division No. 6, NL"
+  },
+  {
+   "id": "ca-csd:1006014",
+   "field": "n",
+   "raw": "Division No.  6, Subd. C",
+   "name": "Division No. 6, Subd. C"
+  },
+  {
+   "id": "ca-csd:1006014",
+   "field": "p",
+   "raw": "Division No.  6, NL",
+   "name": "Division No. 6, NL"
+  },
+  {
+   "id": "ca-csd:1006015",
+   "field": "p",
+   "raw": "Division No.  6, NL",
+   "name": "Division No. 6, NL"
+  },
+  {
+   "id": "ca-csd:1006017",
+   "field": "p",
+   "raw": "Division No.  6, NL",
+   "name": "Division No. 6, NL"
+  },
+  {
+   "id": "ca-csd:1006019",
+   "field": "p",
+   "raw": "Division No.  6, NL",
+   "name": "Division No. 6, NL"
+  },
+  {
+   "id": "ca-csd:1006021",
+   "field": "p",
+   "raw": "Division No.  6, NL",
+   "name": "Division No. 6, NL"
+  },
+  {
+   "id": "ca-csd:1006022",
+   "field": "p",
+   "raw": "Division No.  6, NL",
+   "name": "Division No. 6, NL"
+  },
+  {
+   "id": "ca-csd:1006026",
+   "field": "p",
+   "raw": "Division No.  6, NL",
+   "name": "Division No. 6, NL"
+  },
+  {
+   "id": "ca-csd:1006028",
+   "field": "p",
+   "raw": "Division No.  6, NL",
+   "name": "Division No. 6, NL"
+  },
+  {
+   "id": "ca-csd:1006029",
+   "field": "n",
+   "raw": "Division No.  6, Subd. A",
+   "name": "Division No. 6, Subd. A"
+  },
+  {
+   "id": "ca-csd:1006029",
+   "field": "p",
+   "raw": "Division No.  6, NL",
+   "name": "Division No. 6, NL"
+  },
+  {
+   "id": "ca-csd:1006031",
+   "field": "p",
+   "raw": "Division No.  6, NL",
+   "name": "Division No. 6, NL"
+  },
+  {
+   "id": "ca-csd:1007001",
+   "field": "n",
+   "raw": "Division No.  7, Subd. M",
+   "name": "Division No. 7, Subd. M"
+  },
+  {
+   "id": "ca-csd:1007001",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007006",
+   "field": "n",
+   "raw": "Division No.  7, Subd. L",
+   "name": "Division No. 7, Subd. L"
+  },
+  {
+   "id": "ca-csd:1007006",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007009",
+   "field": "n",
+   "raw": "Division No.  7, Subd. K",
+   "name": "Division No. 7, Subd. K"
+  },
+  {
+   "id": "ca-csd:1007009",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007013",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007014",
+   "field": "n",
+   "raw": "Division No.  7, Subd. J",
+   "name": "Division No. 7, Subd. J"
+  },
+  {
+   "id": "ca-csd:1007014",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007015",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007016",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007018",
+   "field": "n",
+   "raw": "Division No.  7, Subd. I",
+   "name": "Division No. 7, Subd. I"
+  },
+  {
+   "id": "ca-csd:1007018",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007020",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007022",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007023",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007024",
+   "field": "n",
+   "raw": "Division No.  7, Subd. G",
+   "name": "Division No. 7, Subd. G"
+  },
+  {
+   "id": "ca-csd:1007024",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007025",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007026",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007027",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007028",
+   "field": "n",
+   "raw": "Division No.  7, Subd. F",
+   "name": "Division No. 7, Subd. F"
+  },
+  {
+   "id": "ca-csd:1007028",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007031",
+   "field": "n",
+   "raw": "Division No.  7, Subd. E",
+   "name": "Division No. 7, Subd. E"
+  },
+  {
+   "id": "ca-csd:1007031",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007032",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007036",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007037",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007038",
+   "field": "n",
+   "raw": "Division No.  7, Subd. D",
+   "name": "Division No. 7, Subd. D"
+  },
+  {
+   "id": "ca-csd:1007038",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007039",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007040",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007041",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007042",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007043",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007044",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007045",
+   "field": "n",
+   "raw": "Division No.  7, Subd. N",
+   "name": "Division No. 7, Subd. N"
+  },
+  {
+   "id": "ca-csd:1007045",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007046",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007047",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007048",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007049",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007050",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007051",
+   "field": "n",
+   "raw": "Division No.  7, Subd. B",
+   "name": "Division No. 7, Subd. B"
+  },
+  {
+   "id": "ca-csd:1007051",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007054",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007056",
+   "field": "n",
+   "raw": "Division No.  7, Subd. A",
+   "name": "Division No. 7, Subd. A"
+  },
+  {
+   "id": "ca-csd:1007056",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007057",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007060",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1007067",
+   "field": "p",
+   "raw": "Division No.  7, NL",
+   "name": "Division No. 7, NL"
+  },
+  {
+   "id": "ca-csd:1008001",
+   "field": "n",
+   "raw": "Division No.  8, Subd. M",
+   "name": "Division No. 8, Subd. M"
+  },
+  {
+   "id": "ca-csd:1008001",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008004",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008006",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008008",
+   "field": "n",
+   "raw": "Division No.  8, Subd. L",
+   "name": "Division No. 8, Subd. L"
+  },
+  {
+   "id": "ca-csd:1008008",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008011",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008024",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008026",
+   "field": "n",
+   "raw": "Division No.  8, Subd. I",
+   "name": "Division No. 8, Subd. I"
+  },
+  {
+   "id": "ca-csd:1008026",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008029",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008031",
+   "field": "n",
+   "raw": "Division No.  8, Subd. H",
+   "name": "Division No. 8, Subd. H"
+  },
+  {
+   "id": "ca-csd:1008031",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008032",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008033",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008035",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008036",
+   "field": "n",
+   "raw": "Division No.  8, Subd. G",
+   "name": "Division No. 8, Subd. G"
+  },
+  {
+   "id": "ca-csd:1008036",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008037",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008038",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008039",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008040",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008042",
+   "field": "n",
+   "raw": "Division No.  8, Subd. F",
+   "name": "Division No. 8, Subd. F"
+  },
+  {
+   "id": "ca-csd:1008042",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008043",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008044",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008045",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008046",
+   "field": "n",
+   "raw": "Division No.  8, Subd. E",
+   "name": "Division No. 8, Subd. E"
+  },
+  {
+   "id": "ca-csd:1008046",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008047",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008048",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008049",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008052",
+   "field": "n",
+   "raw": "Division No.  8, Subd. D",
+   "name": "Division No. 8, Subd. D"
+  },
+  {
+   "id": "ca-csd:1008052",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008053",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008054",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008055",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008056",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008058",
+   "field": "n",
+   "raw": "Division No.  8, Subd. C",
+   "name": "Division No. 8, Subd. C"
+  },
+  {
+   "id": "ca-csd:1008058",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008059",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008060",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008061",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008062",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008063",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008064",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008065",
+   "field": "n",
+   "raw": "Division No.  8, Subd. P",
+   "name": "Division No. 8, Subd. P"
+  },
+  {
+   "id": "ca-csd:1008065",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008066",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008067",
+   "field": "n",
+   "raw": "Division No.  8, Subd. O",
+   "name": "Division No. 8, Subd. O"
+  },
+  {
+   "id": "ca-csd:1008067",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008069",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008070",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008071",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008072",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008073",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008074",
+   "field": "n",
+   "raw": "Division No.  8, Subd. A",
+   "name": "Division No. 8, Subd. A"
+  },
+  {
+   "id": "ca-csd:1008074",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008075",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008076",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008077",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008078",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008079",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008091",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008092",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008093",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008095",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008096",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008098",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1008099",
+   "field": "p",
+   "raw": "Division No.  8, NL",
+   "name": "Division No. 8, NL"
+  },
+  {
+   "id": "ca-csd:1009001",
+   "field": "n",
+   "raw": "Division No.  9, Subd. F",
+   "name": "Division No. 9, Subd. F"
+  },
+  {
+   "id": "ca-csd:1009001",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009004",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009007",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009008",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009009",
+   "field": "n",
+   "raw": "Division No.  9, Subd. A",
+   "name": "Division No. 9, Subd. A"
+  },
+  {
+   "id": "ca-csd:1009009",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009010",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009011",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009012",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009013",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009015",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009016",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009017",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009018",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009019",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009020",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009021",
+   "field": "n",
+   "raw": "Division No.  9, Subd. C",
+   "name": "Division No. 9, Subd. C"
+  },
+  {
+   "id": "ca-csd:1009021",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009022",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009023",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009024",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009026",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009028",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009029",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009030",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009031",
+   "field": "n",
+   "raw": "Division No.  9, Subd. D",
+   "name": "Division No. 9, Subd. D"
+  },
+  {
+   "id": "ca-csd:1009031",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009032",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009034",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009035",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009037",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009039",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009041",
+   "field": "n",
+   "raw": "Division No.  9, Subd. H",
+   "name": "Division No. 9, Subd. H"
+  },
+  {
+   "id": "ca-csd:1009041",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009042",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009047",
+   "field": "n",
+   "raw": "Division No.  9, Subd. G",
+   "name": "Division No. 9, Subd. G"
+  },
+  {
+   "id": "ca-csd:1009047",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:1009048",
+   "field": "p",
+   "raw": "Division No.  9, NL",
+   "name": "Division No. 9, NL"
+  },
+  {
+   "id": "ca-csd:4601035",
+   "field": "p",
+   "raw": "Division No.  1, MB",
+   "name": "Division No. 1, MB"
+  },
+  {
+   "id": "ca-csd:4601039",
+   "field": "p",
+   "raw": "Division No.  1, MB",
+   "name": "Division No. 1, MB"
+  },
+  {
+   "id": "ca-csd:4601043",
+   "field": "p",
+   "raw": "Division No.  1, MB",
+   "name": "Division No. 1, MB"
+  },
+  {
+   "id": "ca-csd:4601046",
+   "field": "p",
+   "raw": "Division No.  1, MB",
+   "name": "Division No. 1, MB"
+  },
+  {
+   "id": "ca-csd:4601051",
+   "field": "p",
+   "raw": "Division No.  1, MB",
+   "name": "Division No. 1, MB"
+  },
+  {
+   "id": "ca-csd:4601057",
+   "field": "p",
+   "raw": "Division No.  1, MB",
+   "name": "Division No. 1, MB"
+  },
+  {
+   "id": "ca-csd:4601060",
+   "field": "p",
+   "raw": "Division No.  1, MB",
+   "name": "Division No. 1, MB"
+  },
+  {
+   "id": "ca-csd:4601070",
+   "field": "p",
+   "raw": "Division No.  1, MB",
+   "name": "Division No. 1, MB"
+  },
+  {
+   "id": "ca-csd:4601071",
+   "field": "p",
+   "raw": "Division No.  1, MB",
+   "name": "Division No. 1, MB"
+  },
+  {
+   "id": "ca-csd:4601075",
+   "field": "p",
+   "raw": "Division No.  1, MB",
+   "name": "Division No. 1, MB"
+  },
+  {
+   "id": "ca-csd:4601078",
+   "field": "p",
+   "raw": "Division No.  1, MB",
+   "name": "Division No. 1, MB"
+  },
+  {
+   "id": "ca-csd:4601079",
+   "field": "p",
+   "raw": "Division No.  1, MB",
+   "name": "Division No. 1, MB"
+  },
+  {
+   "id": "ca-csd:4601094",
+   "field": "n",
+   "raw": "Division No.  1, Unorganized",
+   "name": "Division No. 1, Unorganized"
+  },
+  {
+   "id": "ca-csd:4601094",
+   "field": "p",
+   "raw": "Division No.  1, MB",
+   "name": "Division No. 1, MB"
+  },
+  {
+   "id": "ca-csd:4602024",
+   "field": "p",
+   "raw": "Division No.  2, MB",
+   "name": "Division No. 2, MB"
+  },
+  {
+   "id": "ca-csd:4602026",
+   "field": "p",
+   "raw": "Division No.  2, MB",
+   "name": "Division No. 2, MB"
+  },
+  {
+   "id": "ca-csd:4602027",
+   "field": "p",
+   "raw": "Division No.  2, MB",
+   "name": "Division No. 2, MB"
+  },
+  {
+   "id": "ca-csd:4602032",
+   "field": "p",
+   "raw": "Division No.  2, MB",
+   "name": "Division No. 2, MB"
+  },
+  {
+   "id": "ca-csd:4602037",
+   "field": "p",
+   "raw": "Division No.  2, MB",
+   "name": "Division No. 2, MB"
+  },
+  {
+   "id": "ca-csd:4602041",
+   "field": "p",
+   "raw": "Division No.  2, MB",
+   "name": "Division No. 2, MB"
+  },
+  {
+   "id": "ca-csd:4602044",
+   "field": "p",
+   "raw": "Division No.  2, MB",
+   "name": "Division No. 2, MB"
+  },
+  {
+   "id": "ca-csd:4602046",
+   "field": "p",
+   "raw": "Division No.  2, MB",
+   "name": "Division No. 2, MB"
+  },
+  {
+   "id": "ca-csd:4602053",
+   "field": "p",
+   "raw": "Division No.  2, MB",
+   "name": "Division No. 2, MB"
+  },
+  {
+   "id": "ca-csd:4602057",
+   "field": "p",
+   "raw": "Division No.  2, MB",
+   "name": "Division No. 2, MB"
+  },
+  {
+   "id": "ca-csd:4602061",
+   "field": "p",
+   "raw": "Division No.  2, MB",
+   "name": "Division No. 2, MB"
+  },
+  {
+   "id": "ca-csd:4602069",
+   "field": "p",
+   "raw": "Division No.  2, MB",
+   "name": "Division No. 2, MB"
+  },
+  {
+   "id": "ca-csd:4602075",
+   "field": "p",
+   "raw": "Division No.  2, MB",
+   "name": "Division No. 2, MB"
+  },
+  {
+   "id": "ca-csd:4603030",
+   "field": "p",
+   "raw": "Division No.  3, MB",
+   "name": "Division No. 3, MB"
+  },
+  {
+   "id": "ca-csd:4603040",
+   "field": "p",
+   "raw": "Division No.  3, MB",
+   "name": "Division No. 3, MB"
+  },
+  {
+   "id": "ca-csd:4603041",
+   "field": "p",
+   "raw": "Division No.  3, MB",
+   "name": "Division No. 3, MB"
+  },
+  {
+   "id": "ca-csd:4603047",
+   "field": "p",
+   "raw": "Division No.  3, MB",
+   "name": "Division No. 3, MB"
+  },
+  {
+   "id": "ca-csd:4603050",
+   "field": "p",
+   "raw": "Division No.  3, MB",
+   "name": "Division No. 3, MB"
+  },
+  {
+   "id": "ca-csd:4603053",
+   "field": "p",
+   "raw": "Division No.  3, MB",
+   "name": "Division No. 3, MB"
+  },
+  {
+   "id": "ca-csd:4603058",
+   "field": "p",
+   "raw": "Division No.  3, MB",
+   "name": "Division No. 3, MB"
+  },
+  {
+   "id": "ca-csd:4603062",
+   "field": "p",
+   "raw": "Division No.  3, MB",
+   "name": "Division No. 3, MB"
+  },
+  {
+   "id": "ca-csd:4603065",
+   "field": "p",
+   "raw": "Division No.  3, MB",
+   "name": "Division No. 3, MB"
+  },
+  {
+   "id": "ca-csd:4603067",
+   "field": "p",
+   "raw": "Division No.  3, MB",
+   "name": "Division No. 3, MB"
+  },
+  {
+   "id": "ca-csd:4603072",
+   "field": "p",
+   "raw": "Division No.  3, MB",
+   "name": "Division No. 3, MB"
+  },
+  {
+   "id": "ca-csd:4603074",
+   "field": "p",
+   "raw": "Division No.  3, MB",
+   "name": "Division No. 3, MB"
+  },
+  {
+   "id": "ca-csd:4604034",
+   "field": "p",
+   "raw": "Division No.  4, MB",
+   "name": "Division No. 4, MB"
+  },
+  {
+   "id": "ca-csd:4604040",
+   "field": "p",
+   "raw": "Division No.  4, MB",
+   "name": "Division No. 4, MB"
+  },
+  {
+   "id": "ca-csd:4604052",
+   "field": "p",
+   "raw": "Division No.  4, MB",
+   "name": "Division No. 4, MB"
+  },
+  {
+   "id": "ca-csd:4604057",
+   "field": "p",
+   "raw": "Division No.  4, MB",
+   "name": "Division No. 4, MB"
+  },
+  {
+   "id": "ca-csd:4604064",
+   "field": "p",
+   "raw": "Division No.  4, MB",
+   "name": "Division No. 4, MB"
+  },
+  {
+   "id": "ca-csd:4604068",
+   "field": "p",
+   "raw": "Division No.  4, MB",
+   "name": "Division No. 4, MB"
+  },
+  {
+   "id": "ca-csd:4605025",
+   "field": "p",
+   "raw": "Division No.  5, MB",
+   "name": "Division No. 5, MB"
+  },
+  {
+   "id": "ca-csd:4605032",
+   "field": "p",
+   "raw": "Division No.  5, MB",
+   "name": "Division No. 5, MB"
+  },
+  {
+   "id": "ca-csd:4605038",
+   "field": "p",
+   "raw": "Division No.  5, MB",
+   "name": "Division No. 5, MB"
+  },
+  {
+   "id": "ca-csd:4605044",
+   "field": "p",
+   "raw": "Division No.  5, MB",
+   "name": "Division No. 5, MB"
+  },
+  {
+   "id": "ca-csd:4605052",
+   "field": "p",
+   "raw": "Division No.  5, MB",
+   "name": "Division No. 5, MB"
+  },
+  {
+   "id": "ca-csd:4605056",
+   "field": "p",
+   "raw": "Division No.  5, MB",
+   "name": "Division No. 5, MB"
+  },
+  {
+   "id": "ca-csd:4605062",
+   "field": "p",
+   "raw": "Division No.  5, MB",
+   "name": "Division No. 5, MB"
+  },
+  {
+   "id": "ca-csd:4605071",
+   "field": "p",
+   "raw": "Division No.  5, MB",
+   "name": "Division No. 5, MB"
+  },
+  {
+   "id": "ca-csd:4606016",
+   "field": "p",
+   "raw": "Division No.  6, MB",
+   "name": "Division No. 6, MB"
+  },
+  {
+   "id": "ca-csd:4606023",
+   "field": "p",
+   "raw": "Division No.  6, MB",
+   "name": "Division No. 6, MB"
+  },
+  {
+   "id": "ca-csd:4606029",
+   "field": "p",
+   "raw": "Division No.  6, MB",
+   "name": "Division No. 6, MB"
+  },
+  {
+   "id": "ca-csd:4606031",
+   "field": "p",
+   "raw": "Division No.  6, MB",
+   "name": "Division No. 6, MB"
+  },
+  {
+   "id": "ca-csd:4606034",
+   "field": "p",
+   "raw": "Division No.  6, MB",
+   "name": "Division No. 6, MB"
+  },
+  {
+   "id": "ca-csd:4606040",
+   "field": "p",
+   "raw": "Division No.  6, MB",
+   "name": "Division No. 6, MB"
+  },
+  {
+   "id": "ca-csd:4607039",
+   "field": "p",
+   "raw": "Division No.  7, MB",
+   "name": "Division No. 7, MB"
+  },
+  {
+   "id": "ca-csd:4607040",
+   "field": "p",
+   "raw": "Division No.  7, MB",
+   "name": "Division No. 7, MB"
+  },
+  {
+   "id": "ca-csd:4607046",
+   "field": "p",
+   "raw": "Division No.  7, MB",
+   "name": "Division No. 7, MB"
+  },
+  {
+   "id": "ca-csd:4607052",
+   "field": "p",
+   "raw": "Division No.  7, MB",
+   "name": "Division No. 7, MB"
+  },
+  {
+   "id": "ca-csd:4607057",
+   "field": "p",
+   "raw": "Division No.  7, MB",
+   "name": "Division No. 7, MB"
+  },
+  {
+   "id": "ca-csd:4607060",
+   "field": "p",
+   "raw": "Division No.  7, MB",
+   "name": "Division No. 7, MB"
+  },
+  {
+   "id": "ca-csd:4607062",
+   "field": "p",
+   "raw": "Division No.  7, MB",
+   "name": "Division No. 7, MB"
+  },
+  {
+   "id": "ca-csd:4607066",
+   "field": "p",
+   "raw": "Division No.  7, MB",
+   "name": "Division No. 7, MB"
+  },
+  {
+   "id": "ca-csd:4607068",
+   "field": "p",
+   "raw": "Division No.  7, MB",
+   "name": "Division No. 7, MB"
+  },
+  {
+   "id": "ca-csd:4607071",
+   "field": "p",
+   "raw": "Division No.  7, MB",
+   "name": "Division No. 7, MB"
+  },
+  {
+   "id": "ca-csd:4607072",
+   "field": "p",
+   "raw": "Division No.  7, MB",
+   "name": "Division No. 7, MB"
+  },
+  {
+   "id": "ca-csd:4607076",
+   "field": "p",
+   "raw": "Division No.  7, MB",
+   "name": "Division No. 7, MB"
+  },
+  {
+   "id": "ca-csd:4608032",
+   "field": "p",
+   "raw": "Division No.  8, MB",
+   "name": "Division No. 8, MB"
+  },
+  {
+   "id": "ca-csd:4608042",
+   "field": "p",
+   "raw": "Division No.  8, MB",
+   "name": "Division No. 8, MB"
+  },
+  {
+   "id": "ca-csd:4608046",
+   "field": "p",
+   "raw": "Division No.  8, MB",
+   "name": "Division No. 8, MB"
+  },
+  {
+   "id": "ca-csd:4608055",
+   "field": "p",
+   "raw": "Division No.  8, MB",
+   "name": "Division No. 8, MB"
+  },
+  {
+   "id": "ca-csd:4608060",
+   "field": "p",
+   "raw": "Division No.  8, MB",
+   "name": "Division No. 8, MB"
+  },
+  {
+   "id": "ca-csd:4608069",
+   "field": "p",
+   "raw": "Division No.  8, MB",
+   "name": "Division No. 8, MB"
+  },
+  {
+   "id": "ca-csd:4609018",
+   "field": "p",
+   "raw": "Division No.  9, MB",
+   "name": "Division No. 9, MB"
+  },
+  {
+   "id": "ca-csd:4609024",
+   "field": "p",
+   "raw": "Division No.  9, MB",
+   "name": "Division No. 9, MB"
+  },
+  {
+   "id": "ca-csd:4609025",
+   "field": "p",
+   "raw": "Division No.  9, MB",
+   "name": "Division No. 9, MB"
+  },
+  {
+   "id": "ca-csd:4609026",
+   "field": "p",
+   "raw": "Division No.  9, MB",
+   "name": "Division No. 9, MB"
+  },
+  {
+   "id": "ca-csd:4609027",
+   "field": "p",
+   "raw": "Division No.  9, MB",
+   "name": "Division No. 9, MB"
+  },
+  {
+   "id": "ca-csd:4609029",
+   "field": "p",
+   "raw": "Division No.  9, MB",
+   "name": "Division No. 9, MB"
+  },
+  {
+   "id": "ca-csd:4609030",
+   "field": "p",
+   "raw": "Division No.  9, MB",
+   "name": "Division No. 9, MB"
+  },
+  {
+   "id": "ca-csd:4701001",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701002",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701004",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701006",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701008",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701011",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701012",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701014",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701016",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701017",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701018",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701019",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701021",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701022",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701024",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701027",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701031",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701032",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701036",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701037",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701039",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701041",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701043",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701044",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701047",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701049",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701053",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701054",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701056",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701058",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701059",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701061",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701063",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701064",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701066",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701067",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701069",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701072",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701076",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701077",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701078",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701079",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701091",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701094",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701096",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701098",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701808",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701809",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701810",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701812",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701813",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701814",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701815",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701816",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701817",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701818",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4701819",
+   "field": "p",
+   "raw": "Division No.  1, SK",
+   "name": "Division No. 1, SK"
+  },
+  {
+   "id": "ca-csd:4702001",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702002",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702006",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702008",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702011",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702014",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702016",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702018",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702023",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702024",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702026",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702028",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702029",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702031",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702033",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702036",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702037",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702038",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702039",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702041",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702042",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702044",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702047",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702048",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702051",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702052",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702054",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702057",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702058",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702061",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702062",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702066",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702067",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702069",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702071",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702072",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702073",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702076",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702077",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702078",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4702079",
+   "field": "p",
+   "raw": "Division No.  2, SK",
+   "name": "Division No. 2, SK"
+  },
+  {
+   "id": "ca-csd:4703001",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703004",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703006",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703009",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703011",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703012",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703016",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703018",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703019",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703022",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703026",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703028",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703029",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703034",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703036",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703038",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703041",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703042",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703044",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703048",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703051",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703052",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703054",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703058",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703059",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703061",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703062",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703064",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703068",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703071",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703074",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703092",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703093",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703096",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4703801",
+   "field": "p",
+   "raw": "Division No.  3, SK",
+   "name": "Division No. 3, SK"
+  },
+  {
+   "id": "ca-csd:4704002",
+   "field": "p",
+   "raw": "Division No.  4, SK",
+   "name": "Division No. 4, SK"
+  },
+  {
+   "id": "ca-csd:4704003",
+   "field": "p",
+   "raw": "Division No.  4, SK",
+   "name": "Division No. 4, SK"
+  },
+  {
+   "id": "ca-csd:4704006",
+   "field": "p",
+   "raw": "Division No.  4, SK",
+   "name": "Division No. 4, SK"
+  },
+  {
+   "id": "ca-csd:4704008",
+   "field": "p",
+   "raw": "Division No.  4, SK",
+   "name": "Division No. 4, SK"
+  },
+  {
+   "id": "ca-csd:4704009",
+   "field": "p",
+   "raw": "Division No.  4, SK",
+   "name": "Division No. 4, SK"
+  },
+  {
+   "id": "ca-csd:4704011",
+   "field": "p",
+   "raw": "Division No.  4, SK",
+   "name": "Division No. 4, SK"
+  },
+  {
+   "id": "ca-csd:4704012",
+   "field": "p",
+   "raw": "Division No.  4, SK",
+   "name": "Division No. 4, SK"
+  },
+  {
+   "id": "ca-csd:4704019",
+   "field": "p",
+   "raw": "Division No.  4, SK",
+   "name": "Division No. 4, SK"
+  },
+  {
+   "id": "ca-csd:4704021",
+   "field": "p",
+   "raw": "Division No.  4, SK",
+   "name": "Division No. 4, SK"
+  },
+  {
+   "id": "ca-csd:4704024",
+   "field": "p",
+   "raw": "Division No.  4, SK",
+   "name": "Division No. 4, SK"
+  },
+  {
+   "id": "ca-csd:4704026",
+   "field": "p",
+   "raw": "Division No.  4, SK",
+   "name": "Division No. 4, SK"
+  },
+  {
+   "id": "ca-csd:4704028",
+   "field": "p",
+   "raw": "Division No.  4, SK",
+   "name": "Division No. 4, SK"
+  },
+  {
+   "id": "ca-csd:4704029",
+   "field": "p",
+   "raw": "Division No.  4, SK",
+   "name": "Division No. 4, SK"
+  },
+  {
+   "id": "ca-csd:4704034",
+   "field": "p",
+   "raw": "Division No.  4, SK",
+   "name": "Division No. 4, SK"
+  },
+  {
+   "id": "ca-csd:4704036",
+   "field": "p",
+   "raw": "Division No.  4, SK",
+   "name": "Division No. 4, SK"
+  },
+  {
+   "id": "ca-csd:4704038",
+   "field": "p",
+   "raw": "Division No.  4, SK",
+   "name": "Division No. 4, SK"
+  },
+  {
+   "id": "ca-csd:4704045",
+   "field": "p",
+   "raw": "Division No.  4, SK",
+   "name": "Division No. 4, SK"
+  },
+  {
+   "id": "ca-csd:4704048",
+   "field": "p",
+   "raw": "Division No.  4, SK",
+   "name": "Division No. 4, SK"
+  },
+  {
+   "id": "ca-csd:4704050",
+   "field": "p",
+   "raw": "Division No.  4, SK",
+   "name": "Division No. 4, SK"
+  },
+  {
+   "id": "ca-csd:4704054",
+   "field": "p",
+   "raw": "Division No.  4, SK",
+   "name": "Division No. 4, SK"
+  },
+  {
+   "id": "ca-csd:4704058",
+   "field": "p",
+   "raw": "Division No.  4, SK",
+   "name": "Division No. 4, SK"
+  },
+  {
+   "id": "ca-csd:4704061",
+   "field": "p",
+   "raw": "Division No.  4, SK",
+   "name": "Division No. 4, SK"
+  },
+  {
+   "id": "ca-csd:4704802",
+   "field": "p",
+   "raw": "Division No.  4, SK",
+   "name": "Division No. 4, SK"
+  },
+  {
+   "id": "ca-csd:4705001",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705002",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705004",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705007",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705009",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705011",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705014",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705016",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705018",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705019",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705021",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705024",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705027",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705028",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705029",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705031",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705033",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705034",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705037",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705038",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705041",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705042",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705043",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705044",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705047",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705048",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705049",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705050",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705051",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705052",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705053",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705054",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705055",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705056",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705057",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705058",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705059",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705060",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705061",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705062",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705063",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705064",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705066",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705067",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705068",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705069",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705071",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705073",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705074",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705077",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705078",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705079",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705093",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705094",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705096",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705803",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705804",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705805",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705806",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705807",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705808",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705814",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705815",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705818",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705823",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705824",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4705828",
+   "field": "p",
+   "raw": "Division No.  5, SK",
+   "name": "Division No. 5, SK"
+  },
+  {
+   "id": "ca-csd:4706001",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706002",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706003",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706004",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706006",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706007",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706008",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706009",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706011",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706013",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706014",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706016",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706017",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706018",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706019",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706021",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706022",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706023",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706026",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706027",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706028",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706029",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706030",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706031",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706032",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706033",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706034",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706036",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706037",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706038",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706039",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706041",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706042",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706045",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706046",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706047",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706048",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706049",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706050",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706051",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706052",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706053",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706054",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706055",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706056",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706057",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706058",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706059",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706060",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706061",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706062",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706063",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706064",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706065",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706067",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706068",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706069",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706070",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706071",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706072",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706073",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706074",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706075",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706076",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706077",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706078",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706079",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706080",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706081",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706082",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706085",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706091",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706092",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706093",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706094",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706096",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706097",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706098",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706099",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706809",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706810",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706811",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706812",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706813",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706814",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706815",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706816",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706818",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706820",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706828",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706829",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706830",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4706831",
+   "field": "p",
+   "raw": "Division No.  6, SK",
+   "name": "Division No. 6, SK"
+  },
+  {
+   "id": "ca-csd:4707001",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707004",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707006",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707008",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707011",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707012",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707014",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707016",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707018",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707020",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707021",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707022",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707023",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707024",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707026",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707027",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707028",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707029",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707031",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707032",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707034",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707036",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707037",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707038",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707039",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707042",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707043",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707044",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707045",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707047",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707048",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707049",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707051",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707053",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707054",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707058",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707059",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707062",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707063",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707066",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707067",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707068",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707071",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707072",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707074",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707076",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707077",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707091",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707092",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4707093",
+   "field": "p",
+   "raw": "Division No.  7, SK",
+   "name": "Division No. 7, SK"
+  },
+  {
+   "id": "ca-csd:4708001",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708004",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708006",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708008",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708009",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708011",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708012",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708016",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708018",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708021",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708022",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708024",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708026",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708028",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708029",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708031",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708032",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708034",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708036",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708038",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708039",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708042",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708044",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708046",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708048",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708049",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708053",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708054",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708056",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708057",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708058",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708059",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708061",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708062",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708065",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708068",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708071",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708074",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708076",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708092",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4708094",
+   "field": "p",
+   "raw": "Division No.  8, SK",
+   "name": "Division No. 8, SK"
+  },
+  {
+   "id": "ca-csd:4709001",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709002",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709006",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709009",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709011",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709012",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709014",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709016",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709019",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709023",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709024",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709028",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709029",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709032",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709033",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709037",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709038",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709039",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709042",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709044",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709046",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709049",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709053",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709054",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709056",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709058",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709060",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709061",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709062",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709064",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709065",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709066",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709067",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709069",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709071",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709072",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709075",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709076",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709819",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709820",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709821",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709822",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709824",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709826",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709828",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709830",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4709832",
+   "field": "p",
+   "raw": "Division No.  9, SK",
+   "name": "Division No. 9, SK"
+  },
+  {
+   "id": "ca-csd:4801003",
+   "field": "p",
+   "raw": "Division No.  1, AB",
+   "name": "Division No. 1, AB"
+  },
+  {
+   "id": "ca-csd:4801006",
+   "field": "p",
+   "raw": "Division No.  1, AB",
+   "name": "Division No. 1, AB"
+  },
+  {
+   "id": "ca-csd:4801008",
+   "field": "p",
+   "raw": "Division No.  1, AB",
+   "name": "Division No. 1, AB"
+  },
+  {
+   "id": "ca-csd:4801009",
+   "field": "p",
+   "raw": "Division No.  1, AB",
+   "name": "Division No. 1, AB"
+  },
+  {
+   "id": "ca-csd:4801014",
+   "field": "p",
+   "raw": "Division No.  1, AB",
+   "name": "Division No. 1, AB"
+  },
+  {
+   "id": "ca-csd:4801018",
+   "field": "p",
+   "raw": "Division No.  1, AB",
+   "name": "Division No. 1, AB"
+  },
+  {
+   "id": "ca-csd:4802001",
+   "field": "p",
+   "raw": "Division No.  2, AB",
+   "name": "Division No. 2, AB"
+  },
+  {
+   "id": "ca-csd:4802002",
+   "field": "p",
+   "raw": "Division No.  2, AB",
+   "name": "Division No. 2, AB"
+  },
+  {
+   "id": "ca-csd:4802004",
+   "field": "p",
+   "raw": "Division No.  2, AB",
+   "name": "Division No. 2, AB"
+  },
+  {
+   "id": "ca-csd:4802006",
+   "field": "p",
+   "raw": "Division No.  2, AB",
+   "name": "Division No. 2, AB"
+  },
+  {
+   "id": "ca-csd:4802008",
+   "field": "p",
+   "raw": "Division No.  2, AB",
+   "name": "Division No. 2, AB"
+  },
+  {
+   "id": "ca-csd:4802009",
+   "field": "p",
+   "raw": "Division No.  2, AB",
+   "name": "Division No. 2, AB"
+  },
+  {
+   "id": "ca-csd:4802011",
+   "field": "p",
+   "raw": "Division No.  2, AB",
+   "name": "Division No. 2, AB"
+  },
+  {
+   "id": "ca-csd:4802012",
+   "field": "p",
+   "raw": "Division No.  2, AB",
+   "name": "Division No. 2, AB"
+  },
+  {
+   "id": "ca-csd:4802013",
+   "field": "p",
+   "raw": "Division No.  2, AB",
+   "name": "Division No. 2, AB"
+  },
+  {
+   "id": "ca-csd:4802014",
+   "field": "p",
+   "raw": "Division No.  2, AB",
+   "name": "Division No. 2, AB"
+  },
+  {
+   "id": "ca-csd:4802016",
+   "field": "p",
+   "raw": "Division No.  2, AB",
+   "name": "Division No. 2, AB"
+  },
+  {
+   "id": "ca-csd:4802018",
+   "field": "p",
+   "raw": "Division No.  2, AB",
+   "name": "Division No. 2, AB"
+  },
+  {
+   "id": "ca-csd:4802019",
+   "field": "p",
+   "raw": "Division No.  2, AB",
+   "name": "Division No. 2, AB"
+  },
+  {
+   "id": "ca-csd:4802021",
+   "field": "p",
+   "raw": "Division No.  2, AB",
+   "name": "Division No. 2, AB"
+  },
+  {
+   "id": "ca-csd:4802022",
+   "field": "p",
+   "raw": "Division No.  2, AB",
+   "name": "Division No. 2, AB"
+  },
+  {
+   "id": "ca-csd:4802023",
+   "field": "p",
+   "raw": "Division No.  2, AB",
+   "name": "Division No. 2, AB"
+  },
+  {
+   "id": "ca-csd:4802029",
+   "field": "p",
+   "raw": "Division No.  2, AB",
+   "name": "Division No. 2, AB"
+  },
+  {
+   "id": "ca-csd:4802031",
+   "field": "p",
+   "raw": "Division No.  2, AB",
+   "name": "Division No. 2, AB"
+  },
+  {
+   "id": "ca-csd:4802034",
+   "field": "p",
+   "raw": "Division No.  2, AB",
+   "name": "Division No. 2, AB"
+  },
+  {
+   "id": "ca-csd:4802036",
+   "field": "p",
+   "raw": "Division No.  2, AB",
+   "name": "Division No. 2, AB"
+  },
+  {
+   "id": "ca-csd:4802038",
+   "field": "p",
+   "raw": "Division No.  2, AB",
+   "name": "Division No. 2, AB"
+  },
+  {
+   "id": "ca-csd:4802039",
+   "field": "p",
+   "raw": "Division No.  2, AB",
+   "name": "Division No. 2, AB"
+  },
+  {
+   "id": "ca-csd:4803001",
+   "field": "p",
+   "raw": "Division No.  3, AB",
+   "name": "Division No. 3, AB"
+  },
+  {
+   "id": "ca-csd:4803002",
+   "field": "p",
+   "raw": "Division No.  3, AB",
+   "name": "Division No. 3, AB"
+  },
+  {
+   "id": "ca-csd:4803003",
+   "field": "p",
+   "raw": "Division No.  3, AB",
+   "name": "Division No. 3, AB"
+  },
+  {
+   "id": "ca-csd:4803004",
+   "field": "p",
+   "raw": "Division No.  3, AB",
+   "name": "Division No. 3, AB"
+  },
+  {
+   "id": "ca-csd:4803006",
+   "field": "p",
+   "raw": "Division No.  3, AB",
+   "name": "Division No. 3, AB"
+  },
+  {
+   "id": "ca-csd:4803008",
+   "field": "p",
+   "raw": "Division No.  3, AB",
+   "name": "Division No. 3, AB"
+  },
+  {
+   "id": "ca-csd:4803011",
+   "field": "p",
+   "raw": "Division No.  3, AB",
+   "name": "Division No. 3, AB"
+  },
+  {
+   "id": "ca-csd:4803014",
+   "field": "p",
+   "raw": "Division No.  3, AB",
+   "name": "Division No. 3, AB"
+  },
+  {
+   "id": "ca-csd:4803016",
+   "field": "p",
+   "raw": "Division No.  3, AB",
+   "name": "Division No. 3, AB"
+  },
+  {
+   "id": "ca-csd:4803018",
+   "field": "p",
+   "raw": "Division No.  3, AB",
+   "name": "Division No. 3, AB"
+  },
+  {
+   "id": "ca-csd:4803019",
+   "field": "p",
+   "raw": "Division No.  3, AB",
+   "name": "Division No. 3, AB"
+  },
+  {
+   "id": "ca-csd:4803022",
+   "field": "p",
+   "raw": "Division No.  3, AB",
+   "name": "Division No. 3, AB"
+  },
+  {
+   "id": "ca-csd:4803024",
+   "field": "p",
+   "raw": "Division No.  3, AB",
+   "name": "Division No. 3, AB"
+  },
+  {
+   "id": "ca-csd:4803026",
+   "field": "p",
+   "raw": "Division No.  3, AB",
+   "name": "Division No. 3, AB"
+  },
+  {
+   "id": "ca-csd:4803801",
+   "field": "p",
+   "raw": "Division No.  3, AB",
+   "name": "Division No. 3, AB"
+  },
+  {
+   "id": "ca-csd:4803802",
+   "field": "p",
+   "raw": "Division No.  3, AB",
+   "name": "Division No. 3, AB"
+  },
+  {
+   "id": "ca-csd:4803803",
+   "field": "p",
+   "raw": "Division No.  3, AB",
+   "name": "Division No. 3, AB"
+  },
+  {
+   "id": "ca-csd:4803805",
+   "field": "p",
+   "raw": "Division No.  3, AB",
+   "name": "Division No. 3, AB"
+  },
+  {
+   "id": "ca-csd:4804001",
+   "field": "p",
+   "raw": "Division No.  4, AB",
+   "name": "Division No. 4, AB"
+  },
+  {
+   "id": "ca-csd:4804004",
+   "field": "p",
+   "raw": "Division No.  4, AB",
+   "name": "Division No. 4, AB"
+  },
+  {
+   "id": "ca-csd:4804006",
+   "field": "p",
+   "raw": "Division No.  4, AB",
+   "name": "Division No. 4, AB"
+  },
+  {
+   "id": "ca-csd:4804011",
+   "field": "p",
+   "raw": "Division No.  4, AB",
+   "name": "Division No. 4, AB"
+  },
+  {
+   "id": "ca-csd:4804012",
+   "field": "p",
+   "raw": "Division No.  4, AB",
+   "name": "Division No. 4, AB"
+  },
+  {
+   "id": "ca-csd:4804014",
+   "field": "p",
+   "raw": "Division No.  4, AB",
+   "name": "Division No. 4, AB"
+  },
+  {
+   "id": "ca-csd:4804019",
+   "field": "p",
+   "raw": "Division No.  4, AB",
+   "name": "Division No. 4, AB"
+  },
+  {
+   "id": "ca-csd:4804020",
+   "field": "p",
+   "raw": "Division No.  4, AB",
+   "name": "Division No. 4, AB"
+  },
+  {
+   "id": "ca-csd:4804021",
+   "field": "p",
+   "raw": "Division No.  4, AB",
+   "name": "Division No. 4, AB"
+  },
+  {
+   "id": "ca-csd:4804022",
+   "field": "p",
+   "raw": "Division No.  4, AB",
+   "name": "Division No. 4, AB"
+  },
+  {
+   "id": "ca-csd:4805001",
+   "field": "p",
+   "raw": "Division No.  5, AB",
+   "name": "Division No. 5, AB"
+  },
+  {
+   "id": "ca-csd:4805002",
+   "field": "p",
+   "raw": "Division No.  5, AB",
+   "name": "Division No. 5, AB"
+  },
+  {
+   "id": "ca-csd:4805004",
+   "field": "p",
+   "raw": "Division No.  5, AB",
+   "name": "Division No. 5, AB"
+  },
+  {
+   "id": "ca-csd:4805006",
+   "field": "p",
+   "raw": "Division No.  5, AB",
+   "name": "Division No. 5, AB"
+  },
+  {
+   "id": "ca-csd:4805008",
+   "field": "p",
+   "raw": "Division No.  5, AB",
+   "name": "Division No. 5, AB"
+  },
+  {
+   "id": "ca-csd:4805009",
+   "field": "p",
+   "raw": "Division No.  5, AB",
+   "name": "Division No. 5, AB"
+  },
+  {
+   "id": "ca-csd:4805011",
+   "field": "p",
+   "raw": "Division No.  5, AB",
+   "name": "Division No. 5, AB"
+  },
+  {
+   "id": "ca-csd:4805012",
+   "field": "p",
+   "raw": "Division No.  5, AB",
+   "name": "Division No. 5, AB"
+  },
+  {
+   "id": "ca-csd:4805018",
+   "field": "p",
+   "raw": "Division No.  5, AB",
+   "name": "Division No. 5, AB"
+  },
+  {
+   "id": "ca-csd:4805019",
+   "field": "p",
+   "raw": "Division No.  5, AB",
+   "name": "Division No. 5, AB"
+  },
+  {
+   "id": "ca-csd:4805021",
+   "field": "p",
+   "raw": "Division No.  5, AB",
+   "name": "Division No. 5, AB"
+  },
+  {
+   "id": "ca-csd:4805022",
+   "field": "p",
+   "raw": "Division No.  5, AB",
+   "name": "Division No. 5, AB"
+  },
+  {
+   "id": "ca-csd:4805026",
+   "field": "p",
+   "raw": "Division No.  5, AB",
+   "name": "Division No. 5, AB"
+  },
+  {
+   "id": "ca-csd:4805031",
+   "field": "p",
+   "raw": "Division No.  5, AB",
+   "name": "Division No. 5, AB"
+  },
+  {
+   "id": "ca-csd:4805034",
+   "field": "p",
+   "raw": "Division No.  5, AB",
+   "name": "Division No. 5, AB"
+  },
+  {
+   "id": "ca-csd:4805036",
+   "field": "p",
+   "raw": "Division No.  5, AB",
+   "name": "Division No. 5, AB"
+  },
+  {
+   "id": "ca-csd:4805038",
+   "field": "p",
+   "raw": "Division No.  5, AB",
+   "name": "Division No. 5, AB"
+  },
+  {
+   "id": "ca-csd:4805041",
+   "field": "p",
+   "raw": "Division No.  5, AB",
+   "name": "Division No. 5, AB"
+  },
+  {
+   "id": "ca-csd:4805042",
+   "field": "p",
+   "raw": "Division No.  5, AB",
+   "name": "Division No. 5, AB"
+  },
+  {
+   "id": "ca-csd:4805044",
+   "field": "p",
+   "raw": "Division No.  5, AB",
+   "name": "Division No. 5, AB"
+  },
+  {
+   "id": "ca-csd:4805046",
+   "field": "p",
+   "raw": "Division No.  5, AB",
+   "name": "Division No. 5, AB"
+  },
+  {
+   "id": "ca-csd:4805048",
+   "field": "p",
+   "raw": "Division No.  5, AB",
+   "name": "Division No. 5, AB"
+  },
+  {
+   "id": "ca-csd:4805049",
+   "field": "p",
+   "raw": "Division No.  5, AB",
+   "name": "Division No. 5, AB"
+  },
+  {
+   "id": "ca-csd:4805802",
+   "field": "p",
+   "raw": "Division No.  5, AB",
+   "name": "Division No. 5, AB"
+  },
+  {
+   "id": "ca-csd:4806001",
+   "field": "p",
+   "raw": "Division No.  6, AB",
+   "name": "Division No. 6, AB"
+  },
+  {
+   "id": "ca-csd:4806006",
+   "field": "p",
+   "raw": "Division No.  6, AB",
+   "name": "Division No. 6, AB"
+  },
+  {
+   "id": "ca-csd:4806008",
+   "field": "p",
+   "raw": "Division No.  6, AB",
+   "name": "Division No. 6, AB"
+  },
+  {
+   "id": "ca-csd:4806009",
+   "field": "p",
+   "raw": "Division No.  6, AB",
+   "name": "Division No. 6, AB"
+  },
+  {
+   "id": "ca-csd:4806011",
+   "field": "p",
+   "raw": "Division No.  6, AB",
+   "name": "Division No. 6, AB"
+  },
+  {
+   "id": "ca-csd:4806012",
+   "field": "p",
+   "raw": "Division No.  6, AB",
+   "name": "Division No. 6, AB"
+  },
+  {
+   "id": "ca-csd:4806014",
+   "field": "p",
+   "raw": "Division No.  6, AB",
+   "name": "Division No. 6, AB"
+  },
+  {
+   "id": "ca-csd:4806016",
+   "field": "p",
+   "raw": "Division No.  6, AB",
+   "name": "Division No. 6, AB"
+  },
+  {
+   "id": "ca-csd:4806017",
+   "field": "p",
+   "raw": "Division No.  6, AB",
+   "name": "Division No. 6, AB"
+  },
+  {
+   "id": "ca-csd:4806019",
+   "field": "p",
+   "raw": "Division No.  6, AB",
+   "name": "Division No. 6, AB"
+  },
+  {
+   "id": "ca-csd:4806021",
+   "field": "p",
+   "raw": "Division No.  6, AB",
+   "name": "Division No. 6, AB"
+  },
+  {
+   "id": "ca-csd:4806022",
+   "field": "p",
+   "raw": "Division No.  6, AB",
+   "name": "Division No. 6, AB"
+  },
+  {
+   "id": "ca-csd:4806024",
+   "field": "p",
+   "raw": "Division No.  6, AB",
+   "name": "Division No. 6, AB"
+  },
+  {
+   "id": "ca-csd:4806026",
+   "field": "p",
+   "raw": "Division No.  6, AB",
+   "name": "Division No. 6, AB"
+  },
+  {
+   "id": "ca-csd:4806028",
+   "field": "p",
+   "raw": "Division No.  6, AB",
+   "name": "Division No. 6, AB"
+  },
+  {
+   "id": "ca-csd:4806029",
+   "field": "p",
+   "raw": "Division No.  6, AB",
+   "name": "Division No. 6, AB"
+  },
+  {
+   "id": "ca-csd:4806031",
+   "field": "p",
+   "raw": "Division No.  6, AB",
+   "name": "Division No. 6, AB"
+  },
+  {
+   "id": "ca-csd:4806032",
+   "field": "p",
+   "raw": "Division No.  6, AB",
+   "name": "Division No. 6, AB"
+  },
+  {
+   "id": "ca-csd:4806034",
+   "field": "p",
+   "raw": "Division No.  6, AB",
+   "name": "Division No. 6, AB"
+  },
+  {
+   "id": "ca-csd:4806036",
+   "field": "p",
+   "raw": "Division No.  6, AB",
+   "name": "Division No. 6, AB"
+  },
+  {
+   "id": "ca-csd:4806803",
+   "field": "p",
+   "raw": "Division No.  6, AB",
+   "name": "Division No. 6, AB"
+  },
+  {
+   "id": "ca-csd:4806804",
+   "field": "p",
+   "raw": "Division No.  6, AB",
+   "name": "Division No. 6, AB"
+  },
+  {
+   "id": "ca-csd:4807001",
+   "field": "p",
+   "raw": "Division No.  7, AB",
+   "name": "Division No. 7, AB"
+  },
+  {
+   "id": "ca-csd:4807002",
+   "field": "p",
+   "raw": "Division No.  7, AB",
+   "name": "Division No. 7, AB"
+  },
+  {
+   "id": "ca-csd:4807004",
+   "field": "p",
+   "raw": "Division No.  7, AB",
+   "name": "Division No. 7, AB"
+  },
+  {
+   "id": "ca-csd:4807006",
+   "field": "p",
+   "raw": "Division No.  7, AB",
+   "name": "Division No. 7, AB"
+  },
+  {
+   "id": "ca-csd:4807008",
+   "field": "p",
+   "raw": "Division No.  7, AB",
+   "name": "Division No. 7, AB"
+  },
+  {
+   "id": "ca-csd:4807011",
+   "field": "p",
+   "raw": "Division No.  7, AB",
+   "name": "Division No. 7, AB"
+  },
+  {
+   "id": "ca-csd:4807012",
+   "field": "p",
+   "raw": "Division No.  7, AB",
+   "name": "Division No. 7, AB"
+  },
+  {
+   "id": "ca-csd:4807014",
+   "field": "p",
+   "raw": "Division No.  7, AB",
+   "name": "Division No. 7, AB"
+  },
+  {
+   "id": "ca-csd:4807016",
+   "field": "p",
+   "raw": "Division No.  7, AB",
+   "name": "Division No. 7, AB"
+  },
+  {
+   "id": "ca-csd:4807019",
+   "field": "p",
+   "raw": "Division No.  7, AB",
+   "name": "Division No. 7, AB"
+  },
+  {
+   "id": "ca-csd:4807021",
+   "field": "p",
+   "raw": "Division No.  7, AB",
+   "name": "Division No. 7, AB"
+  },
+  {
+   "id": "ca-csd:4807026",
+   "field": "p",
+   "raw": "Division No.  7, AB",
+   "name": "Division No. 7, AB"
+  },
+  {
+   "id": "ca-csd:4807027",
+   "field": "p",
+   "raw": "Division No.  7, AB",
+   "name": "Division No. 7, AB"
+  },
+  {
+   "id": "ca-csd:4807028",
+   "field": "p",
+   "raw": "Division No.  7, AB",
+   "name": "Division No. 7, AB"
+  },
+  {
+   "id": "ca-csd:4807029",
+   "field": "p",
+   "raw": "Division No.  7, AB",
+   "name": "Division No. 7, AB"
+  },
+  {
+   "id": "ca-csd:4807031",
+   "field": "p",
+   "raw": "Division No.  7, AB",
+   "name": "Division No. 7, AB"
+  },
+  {
+   "id": "ca-csd:4807032",
+   "field": "p",
+   "raw": "Division No.  7, AB",
+   "name": "Division No. 7, AB"
+  },
+  {
+   "id": "ca-csd:4807036",
+   "field": "p",
+   "raw": "Division No.  7, AB",
+   "name": "Division No. 7, AB"
+  },
+  {
+   "id": "ca-csd:4807038",
+   "field": "p",
+   "raw": "Division No.  7, AB",
+   "name": "Division No. 7, AB"
+  },
+  {
+   "id": "ca-csd:4807039",
+   "field": "p",
+   "raw": "Division No.  7, AB",
+   "name": "Division No. 7, AB"
+  },
+  {
+   "id": "ca-csd:4807042",
+   "field": "p",
+   "raw": "Division No.  7, AB",
+   "name": "Division No. 7, AB"
+  },
+  {
+   "id": "ca-csd:4807044",
+   "field": "p",
+   "raw": "Division No.  7, AB",
+   "name": "Division No. 7, AB"
+  },
+  {
+   "id": "ca-csd:4807046",
+   "field": "p",
+   "raw": "Division No.  7, AB",
+   "name": "Division No. 7, AB"
+  },
+  {
+   "id": "ca-csd:4807048",
+   "field": "p",
+   "raw": "Division No.  7, AB",
+   "name": "Division No. 7, AB"
+  },
+  {
+   "id": "ca-csd:4807049",
+   "field": "p",
+   "raw": "Division No.  7, AB",
+   "name": "Division No. 7, AB"
+  },
+  {
+   "id": "ca-csd:4807051",
+   "field": "p",
+   "raw": "Division No.  7, AB",
+   "name": "Division No. 7, AB"
+  },
+  {
+   "id": "ca-csd:4807052",
+   "field": "p",
+   "raw": "Division No.  7, AB",
+   "name": "Division No. 7, AB"
+  },
+  {
+   "id": "ca-csd:4807054",
+   "field": "p",
+   "raw": "Division No.  7, AB",
+   "name": "Division No. 7, AB"
+  },
+  {
+   "id": "ca-csd:4807056",
+   "field": "p",
+   "raw": "Division No.  7, AB",
+   "name": "Division No. 7, AB"
+  },
+  {
+   "id": "ca-csd:4808001",
+   "field": "p",
+   "raw": "Division No.  8, AB",
+   "name": "Division No. 8, AB"
+  },
+  {
+   "id": "ca-csd:4808002",
+   "field": "p",
+   "raw": "Division No.  8, AB",
+   "name": "Division No. 8, AB"
+  },
+  {
+   "id": "ca-csd:4808004",
+   "field": "p",
+   "raw": "Division No.  8, AB",
+   "name": "Division No. 8, AB"
+  },
+  {
+   "id": "ca-csd:4808005",
+   "field": "p",
+   "raw": "Division No.  8, AB",
+   "name": "Division No. 8, AB"
+  },
+  {
+   "id": "ca-csd:4808006",
+   "field": "p",
+   "raw": "Division No.  8, AB",
+   "name": "Division No. 8, AB"
+  },
+  {
+   "id": "ca-csd:4808008",
+   "field": "p",
+   "raw": "Division No.  8, AB",
+   "name": "Division No. 8, AB"
+  },
+  {
+   "id": "ca-csd:4808009",
+   "field": "p",
+   "raw": "Division No.  8, AB",
+   "name": "Division No. 8, AB"
+  },
+  {
+   "id": "ca-csd:4808011",
+   "field": "p",
+   "raw": "Division No.  8, AB",
+   "name": "Division No. 8, AB"
+  },
+  {
+   "id": "ca-csd:4808012",
+   "field": "p",
+   "raw": "Division No.  8, AB",
+   "name": "Division No. 8, AB"
+  },
+  {
+   "id": "ca-csd:4808013",
+   "field": "p",
+   "raw": "Division No.  8, AB",
+   "name": "Division No. 8, AB"
+  },
+  {
+   "id": "ca-csd:4808022",
+   "field": "p",
+   "raw": "Division No.  8, AB",
+   "name": "Division No. 8, AB"
+  },
+  {
+   "id": "ca-csd:4808023",
+   "field": "p",
+   "raw": "Division No.  8, AB",
+   "name": "Division No. 8, AB"
+  },
+  {
+   "id": "ca-csd:4808024",
+   "field": "p",
+   "raw": "Division No.  8, AB",
+   "name": "Division No. 8, AB"
+  },
+  {
+   "id": "ca-csd:4808025",
+   "field": "p",
+   "raw": "Division No.  8, AB",
+   "name": "Division No. 8, AB"
+  },
+  {
+   "id": "ca-csd:4808026",
+   "field": "p",
+   "raw": "Division No.  8, AB",
+   "name": "Division No. 8, AB"
+  },
+  {
+   "id": "ca-csd:4808027",
+   "field": "p",
+   "raw": "Division No.  8, AB",
+   "name": "Division No. 8, AB"
+  },
+  {
+   "id": "ca-csd:4808028",
+   "field": "p",
+   "raw": "Division No.  8, AB",
+   "name": "Division No. 8, AB"
+  },
+  {
+   "id": "ca-csd:4808029",
+   "field": "p",
+   "raw": "Division No.  8, AB",
+   "name": "Division No. 8, AB"
+  },
+  {
+   "id": "ca-csd:4808031",
+   "field": "p",
+   "raw": "Division No.  8, AB",
+   "name": "Division No. 8, AB"
+  },
+  {
+   "id": "ca-csd:4808032",
+   "field": "p",
+   "raw": "Division No.  8, AB",
+   "name": "Division No. 8, AB"
+  },
+  {
+   "id": "ca-csd:4808034",
+   "field": "p",
+   "raw": "Division No.  8, AB",
+   "name": "Division No. 8, AB"
+  },
+  {
+   "id": "ca-csd:4808038",
+   "field": "p",
+   "raw": "Division No.  8, AB",
+   "name": "Division No. 8, AB"
+  },
+  {
+   "id": "ca-csd:4808039",
+   "field": "p",
+   "raw": "Division No.  8, AB",
+   "name": "Division No. 8, AB"
+  },
+  {
+   "id": "ca-csd:4808042",
+   "field": "p",
+   "raw": "Division No.  8, AB",
+   "name": "Division No. 8, AB"
+  },
+  {
+   "id": "ca-csd:4808044",
+   "field": "p",
+   "raw": "Division No.  8, AB",
+   "name": "Division No. 8, AB"
+  },
+  {
+   "id": "ca-csd:4808811",
+   "field": "p",
+   "raw": "Division No.  8, AB",
+   "name": "Division No. 8, AB"
+  },
+  {
+   "id": "ca-csd:4808812",
+   "field": "p",
+   "raw": "Division No.  8, AB",
+   "name": "Division No. 8, AB"
+  },
+  {
+   "id": "ca-csd:4808813",
+   "field": "p",
+   "raw": "Division No.  8, AB",
+   "name": "Division No. 8, AB"
+  },
+  {
+   "id": "ca-csd:4809002",
+   "field": "p",
+   "raw": "Division No.  9, AB",
+   "name": "Division No. 9, AB"
+  },
+  {
+   "id": "ca-csd:4809005",
+   "field": "p",
+   "raw": "Division No.  9, AB",
+   "name": "Division No. 9, AB"
+  },
+  {
+   "id": "ca-csd:4809010",
+   "field": "p",
+   "raw": "Division No.  9, AB",
+   "name": "Division No. 9, AB"
+  },
+  {
+   "id": "ca-csd:4809015",
+   "field": "p",
+   "raw": "Division No.  9, AB",
+   "name": "Division No. 9, AB"
+  },
+  {
+   "id": "ca-csd:4809806",
+   "field": "p",
+   "raw": "Division No.  9, AB",
+   "name": "Division No. 9, AB"
+  },
+  {
+   "id": "ca-csd:4809809",
+   "field": "p",
+   "raw": "Division No.  9, AB",
+   "name": "Division No. 9, AB"
+  },
+  {
+   "id": "ca-csd:4809810",
+   "field": "p",
+   "raw": "Division No.  9, AB",
+   "name": "Division No. 9, AB"
+  },
+  {
+   "id": "fec:H2NY16115",
+   "field": "n",
+   "raw": "Miriam L.  # Flisser",
+   "name": "Miriam L. # Flisser"
+  },
+  {
+   "id": "fec:H2NY16115",
+   "field": "name",
+   "raw": "Miriam L.  # Flisser",
+   "name": "Miriam L. # Flisser"
+  },
+  {
+   "id": "fec:H4FL17037",
+   "field": "n",
+   "raw": "Allen  # Ellison",
+   "name": "Allen # Ellison"
+  },
+  {
+   "id": "fec:H4FL17037",
+   "field": "name",
+   "raw": "Allen  # Ellison",
+   "name": "Allen # Ellison"
+  },
+  {
+   "id": "fec:H6MI08262",
+   "field": "n",
+   "raw": "Suzanna  # Shkreli",
+   "name": "Suzanna # Shkreli"
+  },
+  {
+   "id": "fec:H6MI08262",
+   "field": "name",
+   "raw": "Suzanna  # Shkreli",
+   "name": "Suzanna # Shkreli"
+  },
+  {
+   "id": "fec:H6OH08331",
+   "field": "n",
+   "raw": "Steven  ## Fought",
+   "name": "Steven ## Fought"
+  },
+  {
+   "id": "fec:H6OH08331",
+   "field": "name",
+   "raw": "Steven  ## Fought",
+   "name": "Steven ## Fought"
+  },
+  {
+   "id": "fec:H8KS04120",
+   "field": "n",
+   "raw": "James A. Thompson",
+   "name": "James A. Thompson"
+  },
+  {
+   "id": "fec:H8KS04120",
+   "field": "name",
+   "raw": "James A. Thompson",
+   "name": "James A. Thompson"
+  },
+  {
+   "id": "fec:H8VT01065",
+   "field": "n",
+   "raw": "Anya  # Tynio",
+   "name": "Anya # Tynio"
+  },
+  {
+   "id": "fec:H8VT01065",
+   "field": "name",
+   "raw": "Anya  # Tynio",
+   "name": "Anya # Tynio"
+  },
+  {
+   "id": "ipeds:118143",
+   "field": "n",
+   "raw": "Lyle's College of  Beauty",
+   "name": "Lyle's College of Beauty"
+  },
+  {
+   "id": "ipeds:118143",
+   "field": "name",
+   "raw": "Lyle's College of  Beauty",
+   "name": "Lyle's College of Beauty"
+  },
+  {
+   "id": "ipeds:210711",
+   "field": "n",
+   "raw": "The  Beauty Institute",
+   "name": "The Beauty Institute"
+  },
+  {
+   "id": "ipeds:210711",
+   "field": "name",
+   "raw": "The  Beauty Institute",
+   "name": "The Beauty Institute"
+  },
+  {
+   "id": "ipeds:212328",
+   "field": "n",
+   "raw": "Empire Beauty  School-Lehigh Valley",
+   "name": "Empire Beauty School-Lehigh Valley"
+  },
+  {
+   "id": "ipeds:212328",
+   "field": "name",
+   "raw": "Empire Beauty  School-Lehigh Valley",
+   "name": "Empire Beauty School-Lehigh Valley"
+  },
+  {
+   "id": "ipeds:496539",
+   "field": "n",
+   "raw": "The  Salon Professional Academy of Holland",
+   "name": "The Salon Professional Academy of Holland"
+  },
+  {
+   "id": "ipeds:496539",
+   "field": "name",
+   "raw": "The  Salon Professional Academy of Holland",
+   "name": "The Salon Professional Academy of Holland"
+  },
+  {
+   "id": "ipeds:500467",
+   "field": "n",
+   "raw": "Glitz School of Cosmetology -  Santa Fe Campus",
+   "name": "Glitz School of Cosmetology - Santa Fe Campus"
+  },
+  {
+   "id": "ipeds:500467",
+   "field": "name",
+   "raw": "Glitz School of Cosmetology -  Santa Fe Campus",
+   "name": "Glitz School of Cosmetology - Santa Fe Campus"
+  }
+ ]
+}

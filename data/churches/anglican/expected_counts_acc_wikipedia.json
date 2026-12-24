@@ -1,0 +1,242 @@
+{
+"church:acc-algoma": {
+"parishes": 52,
+"source": "Wikipedia infobox (facts; year varies)",
+"source_url": "https://en.wikipedia.org/wiki/Diocese_of_Algoma",
+"table_rows": [
+"Diocese of Algoma"
+]
+},
+"church:acc-athabasca": {
+"parishes": 17,
+"source": "Wikipedia infobox (facts; year varies)",
+"source_url": "https://en.wikipedia.org/wiki/Diocese_of_Athabasca",
+"table_rows": [
+"Diocese of Athabasca"
+]
+},
+"church:acc-brandon": {
+"parishes": 25,
+"source": "Wikipedia infobox (facts; year varies)",
+"source_url": "https://en.wikipedia.org/wiki/Diocese_of_Brandon",
+"table_rows": [
+"Diocese of Brandon"
+]
+},
+"church:acc-caledonia": {
+"parishes": 20,
+"source": "Wikipedia infobox (facts; year varies)",
+"source_url": "https://en.wikipedia.org/wiki/Diocese_of_Caledonia",
+"table_rows": [
+"Diocese of Caledonia"
+]
+},
+"church:acc-calgary": {
+"parishes": 67,
+"source": "Wikipedia infobox (facts; year varies)",
+"source_url": "https://en.wikipedia.org/wiki/Anglican_Diocese_of_Calgary",
+"table_rows": [
+"Anglican Diocese of Calgary"
+]
+},
+"church:acc-central-newfoundland": {
+"parishes": 27,
+"source": "Wikipedia infobox (facts; year varies)",
+"source_url": "https://en.wikipedia.org/wiki/Diocese_of_Central_Newfoundland",
+"table_rows": [
+"Diocese of Central Newfoundland"
+]
+},
+"church:acc-eastern-newfoundland-and-labrador": {
+"parishes": 39,
+"source": "Wikipedia infobox (facts; year varies)",
+"source_url": "https://en.wikipedia.org/wiki/Diocese_of_Eastern_Newfoundland_and_Labrador",
+"table_rows": [
+"Diocese of Eastern Newfoundland and Labrador"
+]
+},
+"church:acc-edmonton": {
+"parishes": 44,
+"source": "Wikipedia infobox (facts; year varies)",
+"source_url": "https://en.wikipedia.org/wiki/Anglican_Diocese_of_Edmonton",
+"table_rows": [
+"Anglican Diocese of Edmonton"
+]
+},
+"church:acc-fredericton": {
+"parishes": 72,
+"source": "Wikipedia infobox (facts; year varies)",
+"source_url": "https://en.wikipedia.org/wiki/Diocese_of_Fredericton",
+"table_rows": [
+"Diocese of Fredericton"
+]
+},
+"church:acc-huron": {
+"parishes": 124,
+"source": "Wikipedia infobox (facts; year varies)",
+"source_url": "https://en.wikipedia.org/wiki/Diocese_of_Huron",
+"table_rows": [
+"Diocese of Huron"
+]
+},
+"church:acc-islands-and-inlets": {
+"parishes": 45,
+"source": "Wikipedia infobox (facts; year varies)",
+"source_url": "https://en.wikipedia.org/wiki/Diocese_of_British_Columbia",
+"table_rows": [
+"Diocese of British Columbia"
+]
+},
+"church:acc-kootenay": {
+"parishes": 26,
+"source": "Wikipedia infobox (facts; year varies)",
+"source_url": "https://en.wikipedia.org/wiki/Diocese_of_Kootenay",
+"table_rows": [
+"Diocese of Kootenay"
+]
+},
+"church:acc-mishamikoweesh": {
+"parishes": 28,
+"source": "Wikipedia infobox (facts; year varies)",
+"source_url": "https://en.wikipedia.org/wiki/Indigenous_Spiritual_Ministry_of_Mishamikoweesh",
+"table_rows": [
+"Indigenous Spiritual Ministry of Mishamikoweesh"
+]
+},
+"church:acc-montreal": {
+"parishes": 68,
+"source": "Wikipedia infobox (facts; year varies)",
+"source_url": "https://en.wikipedia.org/wiki/Anglican_Diocese_of_Montreal",
+"table_rows": [
+"Anglican Diocese of Montreal"
+]
+},
+"church:acc-moosonee": {
+"parishes": 21,
+"source": "Wikipedia infobox (facts; year varies)",
+"source_url": "https://en.wikipedia.org/wiki/Anglican_Diocese_of_Moosonee",
+"table_rows": [
+"Anglican Diocese of Moosonee"
+]
+},
+"church:acc-new-westminster": {
+"parishes": 62,
+"source": "Wikipedia infobox (facts; year varies)",
+"source_url": "https://en.wikipedia.org/wiki/Anglican_Diocese_of_New_Westminster",
+"table_rows": [
+"Anglican Diocese of New Westminster"
+]
+},
+"church:acc-niagara": {
+"parishes": 79,
+"source": "Wikipedia infobox (facts; year varies)",
+"source_url": "https://en.wikipedia.org/wiki/Diocese_of_Niagara",
+"table_rows": [
+"Diocese of Niagara"
+]
+},
+"church:acc-nova-scotia-and-prince-edward-island": {
+"parishes": 94,
+"source": "Wikipedia infobox (facts; year varies)",
+"source_url": "https://en.wikipedia.org/wiki/Diocese_of_Nova_Scotia_and_Prince_Edward_Island",
+"table_rows": [
+"Diocese of Nova Scotia and Prince Edward Island"
+]
+},
+"church:acc-ontario": {
+"parishes": 46,
+"source": "Wikipedia infobox (facts; year varies)",
+"source_url": "https://en.wikipedia.org/wiki/Diocese_of_Ontario",
+"table_rows": [
+"Diocese of Ontario"
+]
+},
+"church:acc-ottawa": {
+"parishes": 68,
+"source": "Wikipedia infobox (facts; year varies)",
+"source_url": "https://en.wikipedia.org/wiki/Anglican_Diocese_of_Ottawa",
+"table_rows": [
+"Anglican Diocese of Ottawa"
+]
+},
+"church:acc-quappelle": {
+"parishes": 26,
+"source": "Wikipedia infobox (facts; year varies)",
+"source_url": "https://en.wikipedia.org/wiki/Diocese_of_Qu'Appelle",
+"table_rows": [
+"Diocese of Qu'Appelle"
+]
+},
+"church:acc-quebec": {
+"parishes": 65,
+"source": "Wikipedia infobox (facts; year varies)",
+"source_url": "https://en.wikipedia.org/wiki/Anglican_Diocese_of_Quebec",
+"table_rows": [
+"Anglican Diocese of Quebec"
+]
+},
+"church:acc-ruperts-land": {
+"parishes": 52,
+"source": "Wikipedia infobox (facts; year varies)",
+"source_url": "https://en.wikipedia.org/wiki/Diocese_of_Rupert's_Land",
+"table_rows": [
+"Diocese of Rupert's Land"
+]
+},
+"church:acc-saskatchewan": {
+"parishes": 22,
+"source": "Wikipedia infobox (facts; year varies)",
+"source_url": "https://en.wikipedia.org/wiki/Diocese_of_Saskatchewan",
+"table_rows": [
+"Diocese of Saskatchewan"
+]
+},
+"church:acc-saskatoon": {
+"parishes": 19,
+"source": "Wikipedia infobox (facts; year varies)",
+"source_url": "https://en.wikipedia.org/wiki/Anglican_Diocese_of_Saskatoon",
+"table_rows": [
+"Anglican Diocese of Saskatoon"
+]
+},
+"church:acc-territory-of-the-people": {
+"parishes": 19,
+"source": "Wikipedia infobox (facts; year varies)",
+"source_url": "https://en.wikipedia.org/wiki/Territory_of_the_People",
+"table_rows": [
+"Territory of the People"
+]
+},
+"church:acc-the-arctic": {
+"parishes": 48,
+"source": "Wikipedia infobox (facts; year varies)",
+"source_url": "https://en.wikipedia.org/wiki/Diocese_of_the_Arctic",
+"table_rows": [
+"Diocese of the Arctic"
+]
+},
+"church:acc-toronto": {
+"parishes": 178,
+"source": "Wikipedia infobox (facts; year varies)",
+"source_url": "https://en.wikipedia.org/wiki/Anglican_Diocese_of_Toronto",
+"table_rows": [
+"Anglican Diocese of Toronto"
+]
+},
+"church:acc-western-newfoundland": {
+"parishes": 30,
+"source": "Wikipedia infobox (facts; year varies)",
+"source_url": "https://en.wikipedia.org/wiki/Diocese_of_Western_Newfoundland",
+"table_rows": [
+"Diocese of Western Newfoundland"
+]
+},
+"church:acc-yukon": {
+"parishes": 13,
+"source": "Wikipedia infobox (facts; year varies)",
+"source_url": "https://en.wikipedia.org/wiki/Diocese_of_Yukon",
+"table_rows": [
+"Diocese of Yukon"
+]
+}
+}

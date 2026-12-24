@@ -1,0 +1,98 @@
+{
+ "old": "udx029",
+ "new": "udx030",
+ "ledger": "../fixes/ledger-main-20261029.tsv",
+ "listing_added": {
+  "n": 0,
+  "by_kind": {},
+  "by_ledger_country": {},
+  "by_old_country": {}
+ },
+ "listing_removed": {
+  "n": 0,
+  "by_kind": {},
+  "ids": []
+ },
+ "listing_changed": {
+  "ids": 1,
+  "by_field": {
+   "na": 1
+  },
+  "by_field_ledger": {
+   "na": {
+    "no ledger row": 1
+   }
+  },
+  "examples": {
+   "na": [
+    {
+     "id": "country:us",
+     "old": 56,
+     "new": 51
+    }
+   ]
+  }
+ },
+ "profiles_added": {
+  "n": 0
+ },
+ "profiles_removed": {
+  "n": 0,
+  "ids": []
+ },
+ "profiles_changed": {
+  "ids": 1,
+  "by_field": {
+   "relations": 1,
+   "map.areas": 1,
+   "n_relations": 1
+  },
+  "by_field_ledger": {
+   "relations": {
+    "no ledger row": 1
+   },
+   "map.areas": {
+    "no ledger row": 1
+   },
+   "n_relations": {
+    "no ledger row": 1
+   }
+  },
+  "examples": {
+   "relations": [
+    {
+     "id": "country:us",
+     "old": "[{'rel': 'parent', 'dir': 'down', 'id': 'territory:74', 'name': 'United States Minor Outlying Islands', 'pct': None, 'from': None, 'to': None, 'in_snapshot': False}]",
+     "new": "[{'rel': 'parent', 'dir': 'down', 'id': 'country:um', 'name': 'United States Minor Outlying Islands', 'pct': None, 'from': None, 'to': None, 'in_snapshot': True}, {'rel': 'territory', 'dir': 'down', 'id': 'country:as', 'name': 'American Samoa', 'pct': None, 'from': None, 'to': None, 'in_snapshot': T"
+    }
+   ],
+   "map.areas": [
+    {
+     "id": "country:us",
+     "old": "{'bbox': [-125.0, 24.4, -66.9, 49.4], 'n_points': 0, 'areas': [{'plan': 'us-state-2024', 'key': '01', 'role': 'contains', 'name': 'Alabama', 'shape': 'us-state-2024/us', 'bbox': [-88.4732, 30.1444, -84.8885, 35.008]}, {'plan': 'us-state-2024', 'key': '02', 'role': 'contains', 'name': 'Alaska', 'shap",
+     "new": "{'bbox': [-125.0, 24.4, -66.9, 49.4], 'n_points': 0, 'areas': [{'plan': 'us-state-2024', 'key': '01', 'role': 'contains', 'name': 'Alabama', 'shape': 'us-state-2024/us', 'bbox': [-88.4732, 30.1444, -84.8885, 35.008]}, {'plan': 'us-state-2024', 'key': '02', 'role': 'contains', 'name': 'Alaska', 'shap"
+    }
+   ],
+   "n_relations": [
+    {
+     "id": "country:us",
+     "old": "1",
+     "new": "6"
+    }
+   ]
+  }
+ },
+ "changed_ids_without_ledger_row": [
+  "country:us"
+ ],
+ "unexplained": {
+  "listing": {
+   "na": 1
+  },
+  "profiles": {
+   "relations": 1,
+   "map.areas": 1,
+   "n_relations": 1
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+  // Workers + static assets for https://ultredex.ultredex.workers.dev
+  // Assets directory is the staged site (snap data included). prepare-worker-assets.sh
+  // fills deploy/stage without deleting snapshot files. Do not point this at
+  // app/public alone: that tree has no snapshot and would drop live data.
+  "name": "ultredex",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-11-09",
+  "assets": {
+    "directory": "../deploy/stage",
+    "binding": "ASSETS",
+    "html_handling": "none",
+    // none: a missing file reaches this Worker, which 404s paths with a file
+    // extension and serves index.html only for extensionless page routes.
+    // single-page-application would answer a missing hashed .js/.json/.gz
+    // with index.html before the Worker can return 404.
+    "not_found_handling": "none",
+    // Deep * matches across slashes, but only paths ending in .pmtiles.
+    // JSON, JS, and the *.pmtiles.r chunk files stay on the asset server
+    // (free, and not counted against the 100k Worker requests/day).
+    "run_worker_first": ["/snap/*.pmtiles"]
+  }
+}

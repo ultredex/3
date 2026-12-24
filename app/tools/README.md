@@ -1,0 +1,1 @@
+`upload-buckets.py` sets Content-Type on each multipart part. The assets-upload manifest only carries `{hash, size}`, and Cloudflare serves the part type. That Content-Type sticks to the first upload of a hash, so a hash already stored without a type has to be hash-busted, not re-uploaded.

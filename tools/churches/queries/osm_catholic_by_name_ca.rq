@@ -1,0 +1,18 @@
+PREFIX osmkey: <https://www.openstreetmap.org/wiki/Key:>
+PREFIX ogc: <http://www.opengis.net/rdf#>
+PREFIX osmrel: <https://www.openstreetmap.org/relation/>
+PREFIX geo: <http://www.opengis.net/ont/geosparql#>
+PREFIX geof: <http://www.opengis.net/def/function/geosparql/>
+SELECT ?o ?name ?official ?alt ?namefr ?den ?rel ?bld ?pow ?hn ?street ?city ?state ?prov ?pc ?web ?cweb ?phone ?email ?wd ?operator ?diocese ?parish ?c WHERE {
+  osmrel:1428125 ogc:sfContains ?o .
+  ?o osmkey:amenity "place_of_worship" .
+  { ?o osmkey:religion "christian" ; osmkey:name ?n3 . FILTER NOT EXISTS { ?o osmkey:denomination ?dd3 } FILTER(REGEX(?n3,"our lady|notre[- ]dame|sacred heart|sacr[ée][- ]c[oœ]ur|immaculate|blessed sacrament|holy rosary|assumption|nuestra se|guadalupe|santo ni|corpus christi|holy family|christ the king|st\\.? (anthony|joseph|patrick|francis|theresa|therese|ann|anne|vincent|jude|cecilia|bernadette|rita|stanislaus|casimir|hedwig|aloysius|ignatius|dominic|boniface|wenceslaus|benedict|cyril|josaphat|isidore|monica|agnes|catherine of siena|clare|columba|brendan|brigid|bridget|malachy|gertrude|leo|pius|john vianney|maximilian|kateri|juan diego|elizabeth ann seton|charles borromeo)|santa |san |sainte?-|saint-|basilica|parish","i")) }
+  ?o geo:hasGeometry/geo:asWKT ?w . BIND(geof:centroid(?w) AS ?c)
+  OPTIONAL { ?o osmkey:name ?name } OPTIONAL { ?o osmkey:official_name ?official } OPTIONAL { ?o osmkey:alt_name ?alt } OPTIONAL { ?o <https://www.openstreetmap.org/wiki/Key:name:fr> ?namefr }
+  OPTIONAL { ?o osmkey:religion ?rel } OPTIONAL { ?o osmkey:building ?bld } OPTIONAL { ?o osmkey:place_of_worship ?pow }
+  OPTIONAL { ?o <https://www.openstreetmap.org/wiki/Key:addr:housenumber> ?hn } OPTIONAL { ?o <https://www.openstreetmap.org/wiki/Key:addr:street> ?street }
+  OPTIONAL { ?o <https://www.openstreetmap.org/wiki/Key:addr:city> ?city } OPTIONAL { ?o <https://www.openstreetmap.org/wiki/Key:addr:state> ?state }
+  OPTIONAL { ?o <https://www.openstreetmap.org/wiki/Key:addr:province> ?prov } OPTIONAL { ?o <https://www.openstreetmap.org/wiki/Key:addr:postcode> ?pc }
+  OPTIONAL { ?o osmkey:website ?web } OPTIONAL { ?o <https://www.openstreetmap.org/wiki/Key:contact:website> ?cweb } OPTIONAL { ?o osmkey:phone ?phone } OPTIONAL { ?o osmkey:email ?email }
+  OPTIONAL { ?o osmkey:wikidata ?wd } OPTIONAL { ?o osmkey:operator ?operator } OPTIONAL { ?o osmkey:diocese ?diocese } OPTIONAL { ?o osmkey:parish ?parish }
+}

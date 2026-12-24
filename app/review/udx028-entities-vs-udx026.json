@@ -1,0 +1,532 @@
+{
+ "old": "udx026",
+ "new": "udx028",
+ "ledger": "../fixes/ledger-main-20261029.tsv",
+ "listing_added": {
+  "n": 2380,
+  "by_kind": {
+   "company": 2335,
+   "brand": 45
+  },
+  "by_ledger_country": {
+   "fixes-20261029:country:country_from_ipeds": 1817,
+   "fixes-20261029:country:country_from_zz": 553,
+   "fixes-20261029:hq_in:hq_from_wikidata": 7,
+   "no ledger row": 5,
+   "fixes-20261029:country:country_wrong": 5
+  },
+  "by_old_country": {
+   "zz": 2315,
+   "pr": 55,
+   "(no country change)": 5,
+   "mx": 1,
+   "br": 1,
+   "ae": 1,
+   "in": 1,
+   "gb": 1
+  }
+ },
+ "listing_removed": {
+  "n": 0,
+  "by_kind": {},
+  "ids": []
+ },
+ "listing_changed": {
+  "ids": 382,
+  "by_field": {
+   "c": 382,
+   "p": 260,
+   "np": 89
+  },
+  "by_field_ledger": {
+   "c": {
+    "fixes-20261029:country:country_from_zz": 171,
+    "fixes-20261029:country:country_from_ipeds": 122,
+    "fixes-20261029:hq_in:hq_from_wikidata": 89,
+    "fixes-20261029:country:country_wrong": 16
+   },
+   "p": {
+    "fixes-20261029:country:country_from_zz": 171,
+    "fixes-20261029:hq_in:hq_from_wikidata": 89,
+    "fixes-20261029:country:country_wrong": 16
+   },
+   "np": {
+    "fixes-20261029:hq_in:hq_from_wikidata": 89
+   }
+  },
+  "examples": {
+   "c": [
+    {
+     "id": "ipeds:210599",
+     "old": "zz",
+     "new": "us"
+    },
+    {
+     "id": "ipeds:210711",
+     "old": "zz",
+     "new": "us"
+    },
+    {
+     "id": "ipeds:210748",
+     "old": "zz",
+     "new": "us"
+    },
+    {
+     "id": "ipeds:210784",
+     "old": "zz",
+     "new": "us"
+    },
+    {
+     "id": "ipeds:211006",
+     "old": "zz",
+     "new": "us"
+    },
+    {
+     "id": "ipeds:211316",
+     "old": "zz",
+     "new": "us"
+    }
+   ],
+   "p": [
+    {
+     "id": "wikidata:Q10332113",
+     "old": "Pennsylvania",
+     "new": "United States"
+    },
+    {
+     "id": "wikidata:Q1046951",
+     "old": "",
+     "new": "United States"
+    },
+    {
+     "id": "wikidata:Q1053170",
+     "old": "",
+     "new": "United States"
+    },
+    {
+     "id": "wikidata:Q1073873",
+     "old": "Pennsylvania",
+     "new": "United States"
+    },
+    {
+     "id": "wikidata:Q11288478",
+     "old": "",
+     "new": "United States"
+    },
+    {
+     "id": "wikidata:Q114339558",
+     "old": "Pennsylvania",
+     "new": "United States"
+    }
+   ],
+   "np": [
+    {
+     "id": "wikidata:Q1046951",
+     "old": 2026,
+     "new": 2027
+    },
+    {
+     "id": "wikidata:Q1053170",
+     "old": 1396,
+     "new": 1397
+    },
+    {
+     "id": "wikidata:Q11288478",
+     "old": 114,
+     "new": 115
+    },
+    {
+     "id": "wikidata:Q1264366",
+     "old": 254,
+     "new": 255
+    },
+    {
+     "id": "wikidata:Q13636126",
+     "old": 80,
+     "new": 81
+    },
+    {
+     "id": "wikidata:Q1373493",
+     "old": 1761,
+     "new": 1762
+    }
+   ]
+  }
+ },
+ "profiles_added": {
+  "n": 2380
+ },
+ "profiles_removed": {
+  "n": 0,
+  "ids": []
+ },
+ "profiles_changed": {
+  "ids": 604,
+  "by_field": {
+   "country": 382,
+   "country_name": 382,
+   "website": 351,
+   "place": 260,
+   "website_unverified": 162,
+   "admin1": 122,
+   "map.n_points": 89,
+   "relations": 86,
+   "map.points": 45,
+   "map.points_ref": 44,
+   "n_relations": 44,
+   "map.bbox": 5
+  },
+  "by_field_ledger": {
+   "country": {
+    "fixes-20261029:country:country_from_zz": 171,
+    "fixes-20261029:country:country_from_ipeds": 122,
+    "fixes-20261029:hq_in:hq_from_wikidata": 89,
+    "fixes-20261029:country:country_wrong": 16
+   },
+   "website_unverified": {
+    "fixes-20261029:website:website_add_scheme": 162
+   },
+   "admin1": {
+    "fixes-20261029:admin1:admin1_from_ipeds": 122
+   },
+   "country_name": {
+    "fixes-20261029:country:country_from_zz": 171,
+    "fixes-20261029:country:country_from_ipeds": 122,
+    "fixes-20261029:hq_in:hq_from_wikidata": 89,
+    "fixes-20261029:country:country_wrong": 16
+   },
+   "website": {
+    "fixes-20261029:website:website_https": 179,
+    "fixes-20261029:website:website_add_scheme": 162,
+    "fixes-20261029:website:website_multi_value": 10
+   },
+   "relations": {
+    "fixes-20261029:parent_entity_id:parent_from_wikidata": 29,
+    "counterpart fixes-20261029:country:country_from_zz": 28,
+    "counterpart fixes-20261029:country:country_from_ipeds": 18,
+    "counterpart fixes-20261029:parent_entity_id:parent_from_wikidata": 8,
+    "fixes-20261029:relation:relation_transitive": 5,
+    "counterpart fixes-20261029:relation:relation_transitive": 3
+   },
+   "place": {
+    "fixes-20261029:country:country_from_zz": 171,
+    "fixes-20261029:hq_in:hq_from_wikidata": 89,
+    "fixes-20261029:country:country_wrong": 16
+   },
+   "map.n_points": {
+    "fixes-20261029:hq_in:hq_from_wikidata": 89
+   },
+   "map.points_ref": {
+    "fixes-20261029:hq_in:hq_from_wikidata": 44
+   },
+   "map.points": {
+    "fixes-20261029:hq_in:hq_from_wikidata": 45
+   },
+   "n_relations": {
+    "fixes-20261029:parent_entity_id:parent_from_wikidata": 29,
+    "counterpart fixes-20261029:parent_entity_id:parent_from_wikidata": 8,
+    "fixes-20261029:relation:relation_transitive": 5,
+    "counterpart fixes-20261029:country:country_from_zz": 4,
+    "counterpart fixes-20261029:relation:relation_transitive": 2
+   },
+   "map.bbox": {
+    "fixes-20261029:hq_in:hq_from_wikidata": 5
+   }
+  },
+  "examples": {
+   "country": [
+    {
+     "id": "ipeds:210599",
+     "old": "zz",
+     "new": "us"
+    },
+    {
+     "id": "ipeds:210711",
+     "old": "zz",
+     "new": "us"
+    },
+    {
+     "id": "ipeds:210748",
+     "old": "zz",
+     "new": "us"
+    },
+    {
+     "id": "ipeds:210784",
+     "old": "zz",
+     "new": "us"
+    }
+   ],
+   "website_unverified": [
+    {
+     "id": "ipeds:210599",
+     "old": "www.allstatecareer.edu/",
+     "new": "None"
+    },
+    {
+     "id": "ipeds:210784",
+     "old": "ambler.thebeautyinstituteskp.edu/",
+     "new": "None"
+    },
+    {
+     "id": "ipeds:211006",
+     "old": "www.autotraining.edu/",
+     "new": "None"
+    },
+    {
+     "id": "ipeds:211316",
+     "old": "www.bcsbc.edu/",
+     "new": "None"
+    }
+   ],
+   "admin1": [
+    {
+     "id": "ipeds:210599",
+     "old": "None",
+     "new": "us-pa"
+    },
+    {
+     "id": "ipeds:210711",
+     "old": "None",
+     "new": "us-pa"
+    },
+    {
+     "id": "ipeds:210748",
+     "old": "None",
+     "new": "us-pa"
+    },
+    {
+     "id": "ipeds:210784",
+     "old": "None",
+     "new": "us-pa"
+    }
+   ],
+   "country_name": [
+    {
+     "id": "ipeds:210599",
+     "old": "Unknown (country not yet sourced)",
+     "new": "United States"
+    },
+    {
+     "id": "ipeds:210711",
+     "old": "Unknown (country not yet sourced)",
+     "new": "United States"
+    },
+    {
+     "id": "ipeds:210748",
+     "old": "Unknown (country not yet sourced)",
+     "new": "United States"
+    },
+    {
+     "id": "ipeds:210784",
+     "old": "Unknown (country not yet sourced)",
+     "new": "United States"
+    }
+   ],
+   "website": [
+    {
+     "id": "ipeds:210599",
+     "old": "None",
+     "new": "https://www.allstatecareer.edu/"
+    },
+    {
+     "id": "ipeds:210784",
+     "old": "None",
+     "new": "https://ambler.thebeautyinstituteskp.edu/"
+    },
+    {
+     "id": "ipeds:211006",
+     "old": "None",
+     "new": "https://www.autotraining.edu/"
+    },
+    {
+     "id": "ipeds:211316",
+     "old": "None",
+     "new": "https://www.bcsbc.edu/"
+    }
+   ],
+   "relations": [
+    {
+     "id": "ipeds:212230",
+     "old": "[{'rel': 'parent_org', 'dir': 'up', 'id': 'ipeds:169284', 'name': 'Empire Beauty School-Michigan', 'pct': None, 'from': None, 'to': None, 'in_snapshot': False}]",
+     "new": "[{'rel': 'parent_org', 'dir': 'up', 'id': 'ipeds:169284', 'name': 'Empire Beauty School-Michigan', 'pct': None, 'from': None, 'to': None, 'in_snapshot': True}]"
+    },
+    {
+     "id": "ipeds:212328",
+     "old": "[{'rel': 'parent_org', 'dir': 'down', 'id': 'ipeds:103741', 'name': 'Empire Beauty School-Tucson', 'pct': None, 'from': None, 'to': None, 'in_snapshot': False}, {'rel': 'parent_org', 'dir': 'down', 'id': 'ipeds:459055', 'name': 'Empire Beauty School-West Palm', 'pct': None, 'from': None, 'to': None,",
+     "new": "[{'rel': 'parent_org', 'dir': 'down', 'id': 'ipeds:103741', 'name': 'Empire Beauty School-Tucson', 'pct': None, 'from': None, 'to': None, 'in_snapshot': True}, {'rel': 'parent_org', 'dir': 'down', 'id': 'ipeds:459055', 'name': 'Empire Beauty School-West Palm', 'pct': None, 'from': None, 'to': None, "
+    },
+    {
+     "id": "ipeds:212355",
+     "old": "[{'rel': 'parent_org', 'dir': 'down', 'id': 'ipeds:104443', 'name': 'Empire Beauty School-Chandler', 'pct': None, 'from': None, 'to': None, 'in_snapshot': False}, {'rel': 'parent_org', 'dir': 'down', 'id': 'ipeds:491136', 'name': 'Empire Beauty School-Tampa', 'pct': None, 'from': None, 'to': None, '",
+     "new": "[{'rel': 'parent_org', 'dir': 'down', 'id': 'ipeds:104443', 'name': 'Empire Beauty School-Chandler', 'pct': None, 'from': None, 'to': None, 'in_snapshot': True}, {'rel': 'parent_org', 'dir': 'down', 'id': 'ipeds:491136', 'name': 'Empire Beauty School-Tampa', 'pct': None, 'from': None, 'to': None, 'i"
+    },
+    {
+     "id": "ipeds:212382",
+     "old": "[{'rel': 'parent_org', 'dir': 'up', 'id': 'ipeds:169284', 'name': 'Empire Beauty School-Michigan', 'pct': None, 'from': None, 'to': None, 'in_snapshot': False}]",
+     "new": "[{'rel': 'parent_org', 'dir': 'up', 'id': 'ipeds:169284', 'name': 'Empire Beauty School-Michigan', 'pct': None, 'from': None, 'to': None, 'in_snapshot': True}]"
+    }
+   ],
+   "place": [
+    {
+     "id": "wikidata:Q10332113",
+     "old": "Pennsylvania",
+     "new": "United States"
+    },
+    {
+     "id": "wikidata:Q1046951",
+     "old": "",
+     "new": "United States"
+    },
+    {
+     "id": "wikidata:Q1053170",
+     "old": "",
+     "new": "United States"
+    },
+    {
+     "id": "wikidata:Q1073873",
+     "old": "Pennsylvania",
+     "new": "United States"
+    }
+   ],
+   "map.n_points": [
+    {
+     "id": "wikidata:Q1046951",
+     "old": "{'bbox': [-159.3769, 19.64841, -68.74156, 61.5782], 'n_points': 2026, 'areas': [], 'points': [], 'points_ref': 'pts/7c77cf513a2f.fb6a6576.json'}",
+     "new": "{'bbox': [-159.3769, 19.64841, -68.74156, 61.5782], 'n_points': 2027, 'areas': [], 'points': [], 'points_ref': 'pts/7c77cf513a2f.b275c87f.json'}"
+    },
+    {
+     "id": "wikidata:Q1053170",
+     "old": "{'bbox': [-157.91988, -41.46793, 153.0275, 63.99835], 'n_points': 1396, 'areas': [], 'points': [], 'points_ref': 'pts/5a96689dacaf.49013972.json'}",
+     "new": "{'bbox': [-157.91988, -41.46793, 153.0275, 63.99835], 'n_points': 1397, 'areas': [], 'points': [], 'points_ref': 'pts/5a96689dacaf.dd5c39d4.json'}"
+    },
+    {
+     "id": "wikidata:Q11288478",
+     "old": "{'bbox': [-80.1919, 35.82114, -71.09187, 43.2525], 'n_points': 114, 'areas': [], 'points': [[-73.12768, 40.86018, ''], [-73.99155, 40.73059, ''], [-73.4496, 41.0947, ''], [-74.88443, 40.23114, ''], [-77.12488, 39.06303, ''], [-77.35877, 38.94825, ''], [-78.53435, 35.96424, ''], [-77.07672, 38.9404, ",
+     "new": "{'bbox': [-80.1919, 35.82114, -71.09187, 43.2525], 'n_points': 115, 'areas': [], 'points': [[-73.12768, 40.86018, ''], [-73.99155, 40.73059, ''], [-73.4496, 41.0947, ''], [-74.88443, 40.23114, ''], [-77.12488, 39.06303, ''], [-77.35877, 38.94825, ''], [-78.53435, 35.96424, ''], [-77.07672, 38.9404, "
+    },
+    {
+     "id": "wikidata:Q1264366",
+     "old": "{'bbox': [-87.41825, 24.56405, -80.05535, 31.22627], 'n_points': 254, 'areas': [], 'points': [], 'points_ref': 'pts/35a6fc8ca7fb.400e4d00.json'}",
+     "new": "{'bbox': [-87.41825, 24.56405, -80.05535, 31.22627], 'n_points': 255, 'areas': [], 'points': [], 'points_ref': 'pts/35a6fc8ca7fb.712fe6c9.json'}"
+    }
+   ],
+   "map.points_ref": [
+    {
+     "id": "wikidata:Q1046951",
+     "old": "{'bbox': [-159.3769, 19.64841, -68.74156, 61.5782], 'n_points': 2026, 'areas': [], 'points': [], 'points_ref': 'pts/7c77cf513a2f.fb6a6576.json'}",
+     "new": "{'bbox': [-159.3769, 19.64841, -68.74156, 61.5782], 'n_points': 2027, 'areas': [], 'points': [], 'points_ref': 'pts/7c77cf513a2f.b275c87f.json'}"
+    },
+    {
+     "id": "wikidata:Q1053170",
+     "old": "{'bbox': [-157.91988, -41.46793, 153.0275, 63.99835], 'n_points': 1396, 'areas': [], 'points': [], 'points_ref': 'pts/5a96689dacaf.49013972.json'}",
+     "new": "{'bbox': [-157.91988, -41.46793, 153.0275, 63.99835], 'n_points': 1397, 'areas': [], 'points': [], 'points_ref': 'pts/5a96689dacaf.dd5c39d4.json'}"
+    },
+    {
+     "id": "wikidata:Q1264366",
+     "old": "{'bbox': [-87.41825, 24.56405, -80.05535, 31.22627], 'n_points': 254, 'areas': [], 'points': [], 'points_ref': 'pts/35a6fc8ca7fb.400e4d00.json'}",
+     "new": "{'bbox': [-87.41825, 24.56405, -80.05535, 31.22627], 'n_points': 255, 'areas': [], 'points': [], 'points_ref': 'pts/35a6fc8ca7fb.712fe6c9.json'}"
+    },
+    {
+     "id": "wikidata:Q1373493",
+     "old": "{'bbox': [-158.00842, 19.64588, -67.99979, 64.85683], 'n_points': 1761, 'areas': [], 'points': [], 'points_ref': 'pts/8cdac30c4d7f.47d950d2.json'}",
+     "new": "{'bbox': [-158.00842, 19.64588, -67.99979, 64.85683], 'n_points': 1762, 'areas': [], 'points': [], 'points_ref': 'pts/8cdac30c4d7f.d17478c3.json'}"
+    }
+   ],
+   "map.points": [
+    {
+     "id": "wikidata:Q11288478",
+     "old": "{'bbox': [-80.1919, 35.82114, -71.09187, 43.2525], 'n_points': 114, 'areas': [], 'points': [[-73.12768, 40.86018, ''], [-73.99155, 40.73059, ''], [-73.4496, 41.0947, ''], [-74.88443, 40.23114, ''], [-77.12488, 39.06303, ''], [-77.35877, 38.94825, ''], [-78.53435, 35.96424, ''], [-77.07672, 38.9404, ",
+     "new": "{'bbox': [-80.1919, 35.82114, -71.09187, 43.2525], 'n_points': 115, 'areas': [], 'points': [[-73.12768, 40.86018, ''], [-73.99155, 40.73059, ''], [-73.4496, 41.0947, ''], [-74.88443, 40.23114, ''], [-77.12488, 39.06303, ''], [-77.35877, 38.94825, ''], [-78.53435, 35.96424, ''], [-77.07672, 38.9404, "
+    },
+    {
+     "id": "wikidata:Q13636126",
+     "old": "{'bbox': [-159.44363, 13.10562, 139.13131, 57.05568], 'n_points': 80, 'areas': [], 'points': [[-111.7671, 34.77221, 'Hilton Vacation Club Ridge on Sedona'], [-111.9569, 33.83265, 'Hilton Vacation Club Rancho Manana Phoenix/Cave Creek'], [-111.76444, 34.86169, 'Hilton Vacation Club Los Abrigados Reso",
+     "new": "{'bbox': [-159.44363, 13.10562, 139.13131, 57.05568], 'n_points': 81, 'areas': [], 'points': [[-111.7671, 34.77221, 'Hilton Vacation Club Ridge on Sedona'], [-111.9569, 33.83265, 'Hilton Vacation Club Rancho Manana Phoenix/Cave Creek'], [-111.76444, 34.86169, 'Hilton Vacation Club Los Abrigados Reso"
+    },
+    {
+     "id": "wikidata:Q1522721",
+     "old": "{'bbox': [-83.18032, 39.41939, -77.41846, 42.14353], 'n_points': 190, 'areas': [], 'points': [[-79.83873, 40.5378, 'Harmar Giant Eagle'], [-79.84446, 40.4994, 'Verona Giant Eagle'], [-79.75034, 40.58901, 'New Kensington Giant Eagle'], [-79.96378, 40.53726, 'Shaler Giant Eagle'], [-79.94192, 40.63639",
+     "new": "{'bbox': [-83.18032, 39.41939, -77.41846, 42.14353], 'n_points': 191, 'areas': [], 'points': [[-79.83873, 40.5378, 'Harmar Giant Eagle'], [-79.84446, 40.4994, 'Verona Giant Eagle'], [-79.75034, 40.58901, 'New Kensington Giant Eagle'], [-79.96378, 40.53726, 'Shaler Giant Eagle'], [-79.94192, 40.63639"
+    },
+    {
+     "id": "wikidata:Q16981107",
+     "old": "{'bbox': [-87.24808, 33.61242, -80.53358, 38.11778], 'n_points': 152, 'areas': [], 'points': [[-80.53358, 37.11975, ''], [-80.75759, 37.04654, ''], [-81.24098, 37.24282, ''], [-81.09048, 36.94539, ''], [-80.89559, 36.67797, ''], [-81.143, 36.62072, ''], [-81.50646, 36.84387, ''], [-81.75693, 37.0681",
+     "new": "{'bbox': [-87.24808, 33.61242, -80.53358, 38.11778], 'n_points': 153, 'areas': [], 'points': [[-80.53358, 37.11975, ''], [-80.75759, 37.04654, ''], [-81.24098, 37.24282, ''], [-81.09048, 36.94539, ''], [-80.89559, 36.67797, ''], [-81.143, 36.62072, ''], [-81.50646, 36.84387, ''], [-81.75693, 37.0681"
+    }
+   ],
+   "n_relations": [
+    {
+     "id": "wikidata:Q112922067",
+     "old": "0",
+     "new": "1"
+    },
+    {
+     "id": "wikidata:Q11322656",
+     "old": "2",
+     "new": "1"
+    },
+    {
+     "id": "wikidata:Q115350320",
+     "old": "0",
+     "new": "1"
+    },
+    {
+     "id": "wikidata:Q115350331",
+     "old": "0",
+     "new": "1"
+    }
+   ],
+   "map.bbox": [
+    {
+     "id": "wikidata:Q151954",
+     "old": "{'bbox': [-84.62883, 32.92707, -72.67838, 41.03724], 'n_points': 203, 'areas': [], 'points': [], 'points_ref': 'pts/2f52be4f7d47.c3055420.json'}",
+     "new": "{'bbox': [-84.62883, 32.92707, 9.22444, 49.19167], 'n_points': 204, 'areas': [], 'points': [], 'points_ref': 'pts/2f52be4f7d47.f789e715.json'}"
+    },
+    {
+     "id": "wikidata:Q16994722",
+     "old": "{'bbox': [-157.88685, 18.41726, -66.12354, 64.82294], 'n_points': 61, 'areas': [], 'points': [[-121.9072, 36.60601, 'IHG Army Hotels Buildings 366 & 367'], [-73.96194, 41.37167, 'IHG Army Hotels Five Star Inn'], [-73.96223, 41.39435, 'IHG Army Hotels Beat Navy House - Historia'], [-98.39611, 34.6616",
+     "new": "{'bbox': [-157.88685, 18.41726, -1.20881, 64.82294], 'n_points': 62, 'areas': [], 'points': [[-121.9072, 36.60601, 'IHG Army Hotels Buildings 366 & 367'], [-73.96194, 41.37167, 'IHG Army Hotels Five Star Inn'], [-73.96223, 41.39435, 'IHG Army Hotels Beat Navy House - Historia'], [-98.39611, 34.66167"
+    },
+    {
+     "id": "wikidata:Q1751979",
+     "old": "{'bbox': [-122.58223, -41.31814, -34.88825, 51.11162], 'n_points': 76, 'areas': [], 'points': [[-66.71292, 45.92901, 'Radisson Kingswood Hotel Fredericton, NB'], [-73.69144, 45.48542, 'Radisson Hotel Montreal Airport'], [-69.92897, 18.47799, 'Radisson Hotel Santo Domingo'], [-83.34771, 42.24173, 'Ra",
+     "new": "{'bbox': [-122.58223, -41.31814, 4.35167, 51.11162], 'n_points': 77, 'areas': [], 'points': [[-66.71292, 45.92901, 'Radisson Kingswood Hotel Fredericton, NB'], [-73.69144, 45.48542, 'Radisson Hotel Montreal Airport'], [-69.92897, 18.47799, 'Radisson Hotel Santo Domingo'], [-83.34771, 42.24173, 'Radi"
+    },
+    {
+     "id": "wikidata:Q3388303",
+     "old": "{'bbox': [-95.85278, 29.6649, -75.67415, 45.22894], 'n_points': 481, 'areas': [], 'points': [], 'points_ref': 'pts/27dc16a38913.15c3a1d0.json'}",
+     "new": "{'bbox': [-95.85278, 29.6649, -72.27806, 45.22894], 'n_points': 482, 'areas': [], 'points': [], 'points_ref': 'pts/27dc16a38913.3b1e4b31.json'}"
+    }
+   ]
+  }
+ },
+ "changed_ids_without_ledger_row": [
+  "wikidata:Q1122074",
+  "wikidata:Q117858656",
+  "wikidata:Q1922297",
+  "wikidata:Q216486",
+  "wikidata:Q2837839",
+  "wikidata:Q2961234",
+  "wikidata:Q30595490",
+  "wikidata:Q3511885",
+  "wikidata:Q35476",
+  "wikidata:Q406771",
+  "wikidata:Q41171672",
+  "wikidata:Q5151002",
+  "wikidata:Q6398060",
+  "wikidata:Q642610",
+  "wikidata:Q644289",
+  "wikidata:Q677831",
+  "wikidata:Q6824425",
+  "wikidata:Q6924854",
+  "wikidata:Q7571201",
+  "wikidata:Q7875944",
+  "wikidata:Q919511",
+  "wikidata:Q919641",
+  "wikidata:Q968566"
+ ],
+ "unexplained": {
+  "listing": {},
+  "profiles": {}
+ }
+}

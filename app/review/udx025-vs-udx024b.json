@@ -1,0 +1,4016 @@
+{
+ "old": "udx024b",
+ "new": "udx025",
+ "identical": 858,
+ "changed": 170,
+ "binary_changed": [],
+ "only_old": [],
+ "only_new": [],
+ "non_string_differences": [
+  [
+   "p/00.json",
+   [
+    "wikidata:Q113152401",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/00.json",
+   [
+    "wikidata:Q113152401",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/03.json",
+   [
+    "wikidata:Q4975085",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/03.json",
+   [
+    "wikidata:Q4975085",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/04.json",
+   [
+    "wikidata:Q5653536",
+    "country_name"
+   ],
+   "'Spain' -> None"
+  ],
+  [
+   "p/04.json",
+   [
+    "wikidata:Q5653536",
+    "country"
+   ],
+   "'es' -> None"
+  ],
+  [
+   "p/05.json",
+   [
+    "wikidata:Q109275422",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/05.json",
+   [
+    "wikidata:Q109275422",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/0e.json",
+   [
+    "wikidata:Q7830092",
+    "country_name"
+   ],
+   "'Canada' -> None"
+  ],
+  [
+   "p/0e.json",
+   [
+    "wikidata:Q7830092",
+    "country"
+   ],
+   "'ca' -> None"
+  ],
+  [
+   "p/10.json",
+   [
+    "wikidata:Q60750454",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/10.json",
+   [
+    "wikidata:Q60750454",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/11.json",
+   [
+    "wikidata:Q112922067",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/11.json",
+   [
+    "wikidata:Q112922067",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/12.json",
+   [
+    "wikidata:Q5203035",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/12.json",
+   [
+    "wikidata:Q5203035",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/13.json",
+   [
+    "wikidata:Q4849080",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/13.json",
+   [
+    "wikidata:Q4849080",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/14.json",
+   [
+    "wikidata:Q5123299",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/14.json",
+   [
+    "wikidata:Q5123299",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/1a.json",
+   [
+    "wikidata:Q5936320",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/1a.json",
+   [
+    "wikidata:Q5936320",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/1f.json",
+   [
+    "wikidata:Q19868045",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/1f.json",
+   [
+    "wikidata:Q19868045",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/1f.json",
+   [
+    "wikidata:Q30672853",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/1f.json",
+   [
+    "wikidata:Q30672853",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/27.json",
+   [
+    "wikidata:Q3388303",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/27.json",
+   [
+    "wikidata:Q3388303",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/28.json",
+   [
+    "wikidata:Q2831861",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/28.json",
+   [
+    "wikidata:Q2831861",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/28.json",
+   [
+    "wikidata:Q7544856",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/28.json",
+   [
+    "wikidata:Q7544856",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/28.json",
+   [
+    "wikidata:Q112144350",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/28.json",
+   [
+    "wikidata:Q112144350",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/2a.json",
+   [
+    "wikidata:Q7600795",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/2a.json",
+   [
+    "wikidata:Q7600795",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/2a.json",
+   [
+    "wikidata:Q19872869",
+    "country_name"
+   ],
+   "'Greece' -> None"
+  ],
+  [
+   "p/2a.json",
+   [
+    "wikidata:Q19872869",
+    "country"
+   ],
+   "'gr' -> None"
+  ],
+  [
+   "p/2f.json",
+   [
+    "wikidata:Q151954",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/2f.json",
+   [
+    "wikidata:Q151954",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/30.json",
+   [
+    "wikidata:Q5553766",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/30.json",
+   [
+    "wikidata:Q5553766",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/31.json",
+   [
+    "wikidata:Q5558332",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/31.json",
+   [
+    "wikidata:Q5558332",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/32.json",
+   [
+    "wikidata:Q4835754",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/32.json",
+   [
+    "wikidata:Q4835754",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/33.json",
+   [
+    "wikidata:Q2143252",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/33.json",
+   [
+    "wikidata:Q2143252",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/35.json",
+   [
+    "wikidata:Q1264366",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/35.json",
+   [
+    "wikidata:Q1264366",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/37.json",
+   [
+    "wikidata:Q830621",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/37.json",
+   [
+    "wikidata:Q830621",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/37.json",
+   [
+    "wikidata:Q3918608",
+    "country_name"
+   ],
+   "'China' -> None"
+  ],
+  [
+   "p/37.json",
+   [
+    "wikidata:Q3918608",
+    "country"
+   ],
+   "'cn' -> None"
+  ],
+  [
+   "p/38.json",
+   [
+    "wikidata:Q5465282",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/38.json",
+   [
+    "wikidata:Q5465282",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/3a.json",
+   [
+    "wikidata:Q7371288",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/3a.json",
+   [
+    "wikidata:Q7371288",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/3c.json",
+   [
+    "wikidata:Q4866786",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/3c.json",
+   [
+    "wikidata:Q4866786",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/3d.json",
+   [
+    "wikidata:Q70287020",
+    "country_name"
+   ],
+   "'Denmark' -> None"
+  ],
+  [
+   "p/3d.json",
+   [
+    "wikidata:Q70287020",
+    "country"
+   ],
+   "'dk' -> None"
+  ],
+  [
+   "p/3e.json",
+   [
+    "wikidata:Q2746220",
+    "country_name"
+   ],
+   "'China' -> None"
+  ],
+  [
+   "p/3e.json",
+   [
+    "wikidata:Q2746220",
+    "country"
+   ],
+   "'cn' -> None"
+  ],
+  [
+   "p/40.json",
+   [
+    "wikidata:Q1969162",
+    "country_name"
+   ],
+   "'Canada' -> None"
+  ],
+  [
+   "p/40.json",
+   [
+    "wikidata:Q1969162",
+    "country"
+   ],
+   "'ca' -> None"
+  ],
+  [
+   "p/41.json",
+   [
+    "wikidata:Q38076",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/41.json",
+   [
+    "wikidata:Q38076",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/41.json",
+   [
+    "wikidata:Q1639719",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/41.json",
+   [
+    "wikidata:Q1639719",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/42.json",
+   [
+    "wikidata:Q598884",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/42.json",
+   [
+    "wikidata:Q598884",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/43.json",
+   [
+    "wikidata:Q115350331",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/43.json",
+   [
+    "wikidata:Q115350331",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/44.json",
+   [
+    "wikidata:Q5369524",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/44.json",
+   [
+    "wikidata:Q5369524",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/45.json",
+   [
+    "wikidata:Q7958488",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/45.json",
+   [
+    "wikidata:Q7958488",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/4c.json",
+   [
+    "wikidata:Q112144357",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/4c.json",
+   [
+    "wikidata:Q112144357",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/53.json",
+   [
+    "wikidata:Q7155886",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/53.json",
+   [
+    "wikidata:Q7155886",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/55.json",
+   [
+    "wikidata:Q1522721",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/55.json",
+   [
+    "wikidata:Q1522721",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/56.json",
+   [
+    "wikidata:Q5430314",
+    "country_name"
+   ],
+   "'Vietnam' -> None"
+  ],
+  [
+   "p/56.json",
+   [
+    "wikidata:Q5430314",
+    "country"
+   ],
+   "'vn' -> None"
+  ],
+  [
+   "p/58.json",
+   [
+    "wikidata:Q1809448",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/58.json",
+   [
+    "wikidata:Q1809448",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/59.json",
+   [
+    "wikidata:Q5254663",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/59.json",
+   [
+    "wikidata:Q5254663",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/5a.json",
+   [
+    "wikidata:Q1053170",
+    "country_name"
+   ],
+   "'United Kingdom' -> None"
+  ],
+  [
+   "p/5a.json",
+   [
+    "wikidata:Q1053170",
+    "country"
+   ],
+   "'gb' -> None"
+  ],
+  [
+   "p/5b.json",
+   [
+    "wikidata:Q41171672",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/5b.json",
+   [
+    "wikidata:Q41171672",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/5b.json",
+   [
+    "wikidata:Q578387",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/5b.json",
+   [
+    "wikidata:Q578387",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/5e.json",
+   [
+    "wikidata:Q3929820",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/5e.json",
+   [
+    "wikidata:Q3929820",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/5f.json",
+   [
+    "wikidata:Q113152349",
+    "country_name"
+   ],
+   "'Canada' -> None"
+  ],
+  [
+   "p/5f.json",
+   [
+    "wikidata:Q113152349",
+    "country"
+   ],
+   "'ca' -> None"
+  ],
+  [
+   "p/5f.json",
+   [
+    "wikidata:Q782200",
+    "country_name"
+   ],
+   "'Oman' -> None"
+  ],
+  [
+   "p/5f.json",
+   [
+    "wikidata:Q782200",
+    "country"
+   ],
+   "'om' -> None"
+  ],
+  [
+   "p/5f.json",
+   [
+    "wikidata:Q2078880",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/5f.json",
+   [
+    "wikidata:Q2078880",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/60.json",
+   [
+    "wikidata:Q7315394",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/60.json",
+   [
+    "wikidata:Q7315394",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/63.json",
+   [
+    "wikidata:Q5880423",
+    "country_name"
+   ],
+   "'Taiwan' -> None"
+  ],
+  [
+   "p/63.json",
+   [
+    "wikidata:Q5880423",
+    "country"
+   ],
+   "'tw' -> None"
+  ],
+  [
+   "p/66.json",
+   [
+    "wikidata:Q111485843",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/66.json",
+   [
+    "wikidata:Q111485843",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/68.json",
+   [
+    "wikidata:Q13636126",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/68.json",
+   [
+    "wikidata:Q13636126",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/68.json",
+   [
+    "wikidata:Q7501097",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/68.json",
+   [
+    "wikidata:Q7501097",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/69.json",
+   [
+    "wikidata:Q5506547",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/69.json",
+   [
+    "wikidata:Q5506547",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/6a.json",
+   [
+    "wikidata:Q6032595",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/6a.json",
+   [
+    "wikidata:Q6032595",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/6a.json",
+   [
+    "wikidata:Q7431920",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/6a.json",
+   [
+    "wikidata:Q7431920",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/6c.json",
+   [
+    "wikidata:Q136125302",
+    "country_name"
+   ],
+   "'Germany' -> None"
+  ],
+  [
+   "p/6c.json",
+   [
+    "wikidata:Q136125302",
+    "country"
+   ],
+   "'de' -> None"
+  ],
+  [
+   "p/6d.json",
+   [
+    "wikidata:Q2717882",
+    "country_name"
+   ],
+   "'Saudi Arabia' -> None"
+  ],
+  [
+   "p/6d.json",
+   [
+    "wikidata:Q2717882",
+    "country"
+   ],
+   "'sa' -> None"
+  ],
+  [
+   "p/6f.json",
+   [
+    "wikidata:Q7356709",
+    "country_name"
+   ],
+   "'Canada' -> None"
+  ],
+  [
+   "p/6f.json",
+   [
+    "wikidata:Q7356709",
+    "country"
+   ],
+   "'ca' -> None"
+  ],
+  [
+   "p/6f.json",
+   [
+    "wikidata:Q259340",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/6f.json",
+   [
+    "wikidata:Q259340",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/70.json",
+   [
+    "wikidata:Q855525",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/70.json",
+   [
+    "wikidata:Q855525",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/70.json",
+   [
+    "wikidata:Q60711675",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/70.json",
+   [
+    "wikidata:Q60711675",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/72.json",
+   [
+    "wikidata:Q30632909",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/72.json",
+   [
+    "wikidata:Q30632909",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/72.json",
+   [
+    "wikidata:Q3178470",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/72.json",
+   [
+    "wikidata:Q3178470",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/73.json",
+   [
+    "wikidata:Q1591889",
+    "country_name"
+   ],
+   "'Puerto Rico' -> None"
+  ],
+  [
+   "p/73.json",
+   [
+    "wikidata:Q1591889",
+    "country"
+   ],
+   "'pr' -> None"
+  ],
+  [
+   "p/73.json",
+   [
+    "wikidata:Q4759491",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/73.json",
+   [
+    "wikidata:Q4759491",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/74.json",
+   [
+    "wikidata:Q69588194",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/74.json",
+   [
+    "wikidata:Q69588194",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/75.json",
+   [
+    "wikidata:Q5648760",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/75.json",
+   [
+    "wikidata:Q5648760",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/77.json",
+   [
+    "wikidata:Q16981107",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/77.json",
+   [
+    "wikidata:Q16981107",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/77.json",
+   [
+    "wikidata:Q7265425",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/77.json",
+   [
+    "wikidata:Q7265425",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/77.json",
+   [
+    "wikidata:Q7581369",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/77.json",
+   [
+    "wikidata:Q7581369",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/77.json",
+   [
+    "wikidata:Q7543916",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/77.json",
+   [
+    "wikidata:Q7543916",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/7c.json",
+   [
+    "wikidata:Q1046951",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/7c.json",
+   [
+    "wikidata:Q1046951",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/7c.json",
+   [
+    "wikidata:Q672170",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/7c.json",
+   [
+    "wikidata:Q672170",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/80.json",
+   [
+    "wikidata:Q3658429",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/80.json",
+   [
+    "wikidata:Q3658429",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/80.json",
+   [
+    "wikidata:Q113152476",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/80.json",
+   [
+    "wikidata:Q113152476",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/82.json",
+   [
+    "wikidata:Q113152464",
+    "country_name"
+   ],
+   "'Canada' -> None"
+  ],
+  [
+   "p/82.json",
+   [
+    "wikidata:Q113152464",
+    "country"
+   ],
+   "'ca' -> None"
+  ],
+  [
+   "p/83.json",
+   [
+    "wikidata:Q92021343",
+    "country_name"
+   ],
+   "'United Kingdom' -> None"
+  ],
+  [
+   "p/83.json",
+   [
+    "wikidata:Q92021343",
+    "country"
+   ],
+   "'gb' -> None"
+  ],
+  [
+   "p/83.json",
+   [
+    "wikidata:Q864407",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/83.json",
+   [
+    "wikidata:Q864407",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/87.json",
+   [
+    "wikidata:Q6698032",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/87.json",
+   [
+    "wikidata:Q6698032",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/87.json",
+   [
+    "wikidata:Q3268010",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/87.json",
+   [
+    "wikidata:Q3268010",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/87.json",
+   [
+    "wikidata:Q7291489",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/87.json",
+   [
+    "wikidata:Q7291489",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/8c.json",
+   [
+    "wikidata:Q5609934",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/8c.json",
+   [
+    "wikidata:Q5609934",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/8c.json",
+   [
+    "wikidata:Q2079198",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/8c.json",
+   [
+    "wikidata:Q2079198",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/8c.json",
+   [
+    "wikidata:Q1373493",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/8c.json",
+   [
+    "wikidata:Q1373493",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/91.json",
+   [
+    "wikidata:Q55525150",
+    "country_name"
+   ],
+   "'Canada' -> None"
+  ],
+  [
+   "p/91.json",
+   [
+    "wikidata:Q55525150",
+    "country"
+   ],
+   "'ca' -> None"
+  ],
+  [
+   "p/92.json",
+   [
+    "wikidata:Q1435950",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/92.json",
+   [
+    "wikidata:Q1435950",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/93.json",
+   [
+    "wikidata:Q5495932",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/93.json",
+   [
+    "wikidata:Q5495932",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/94.json",
+   [
+    "wikidata:Q112144335",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/94.json",
+   [
+    "wikidata:Q112144335",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/95.json",
+   [
+    "wikidata:Q5434998",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/95.json",
+   [
+    "wikidata:Q5434998",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/96.json",
+   [
+    "wikidata:Q5416522",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/96.json",
+   [
+    "wikidata:Q5416522",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/9a.json",
+   [
+    "wikidata:Q113152432",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/9a.json",
+   [
+    "wikidata:Q113152432",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/9a.json",
+   [
+    "wikidata:Q1439966",
+    "country_name"
+   ],
+   "'Germany' -> None"
+  ],
+  [
+   "p/9a.json",
+   [
+    "wikidata:Q1439966",
+    "country"
+   ],
+   "'de' -> None"
+  ],
+  [
+   "p/9b.json",
+   [
+    "wikidata:Q7286970",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/9b.json",
+   [
+    "wikidata:Q7286970",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/9b.json",
+   [
+    "wikidata:Q6412065",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/9b.json",
+   [
+    "wikidata:Q6412065",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/a2.json",
+   [
+    "wikidata:Q688825",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/a2.json",
+   [
+    "wikidata:Q688825",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/a3.json",
+   [
+    "wikidata:Q1751979",
+    "country_name"
+   ],
+   "'Canada' -> None"
+  ],
+  [
+   "p/a3.json",
+   [
+    "wikidata:Q1751979",
+    "country"
+   ],
+   "'ca' -> None"
+  ],
+  [
+   "p/a6.json",
+   [
+    "wikidata:Q119405196",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/a6.json",
+   [
+    "wikidata:Q119405196",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/a7.json",
+   [
+    "wikidata:Q7605116",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/a7.json",
+   [
+    "wikidata:Q7605116",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/a9.json",
+   [
+    "wikidata:Q341975",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/a9.json",
+   [
+    "wikidata:Q341975",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/aa.json",
+   [
+    "wikidata:Q3099664",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/aa.json",
+   [
+    "wikidata:Q3099664",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/ae.json",
+   [
+    "wikidata:Q130253202",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/ae.json",
+   [
+    "wikidata:Q130253202",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/b0.json",
+   [
+    "wikidata:Q5445707",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/b0.json",
+   [
+    "wikidata:Q5445707",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/b0.json",
+   [
+    "wikidata:Q5911596",
+    "country_name"
+   ],
+   "'China' -> None"
+  ],
+  [
+   "p/b0.json",
+   [
+    "wikidata:Q5911596",
+    "country"
+   ],
+   "'cn' -> None"
+  ],
+  [
+   "p/b9.json",
+   [
+    "wikidata:Q1162859",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/b9.json",
+   [
+    "wikidata:Q1162859",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/b9.json",
+   [
+    "wikidata:Q1917753",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/b9.json",
+   [
+    "wikidata:Q1917753",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/bb.json",
+   [
+    "wikidata:Q109329542",
+    "country_name"
+   ],
+   "'Nicaragua' -> None"
+  ],
+  [
+   "p/bb.json",
+   [
+    "wikidata:Q109329542",
+    "country"
+   ],
+   "'ni' -> None"
+  ],
+  [
+   "p/bc.json",
+   [
+    "wikidata:Q1508234",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/bc.json",
+   [
+    "wikidata:Q1508234",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/bf.json",
+   [
+    "wikidata:Q5046735",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/bf.json",
+   [
+    "wikidata:Q5046735",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/bf.json",
+   [
+    "wikidata:Q5032010",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/bf.json",
+   [
+    "wikidata:Q5032010",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/c0.json",
+   [
+    "wikidata:Q113152195",
+    "country_name"
+   ],
+   "'Canada' -> None"
+  ],
+  [
+   "p/c0.json",
+   [
+    "wikidata:Q113152195",
+    "country"
+   ],
+   "'ca' -> None"
+  ],
+  [
+   "p/c1.json",
+   [
+    "wikidata:Q2504643",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/c1.json",
+   [
+    "wikidata:Q2504643",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/c1.json",
+   [
+    "wikidata:Q5887912",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/c1.json",
+   [
+    "wikidata:Q5887912",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/c1.json",
+   [
+    "wikidata:Q5333330",
+    "country_name"
+   ],
+   "'Canada' -> None"
+  ],
+  [
+   "p/c1.json",
+   [
+    "wikidata:Q5333330",
+    "country"
+   ],
+   "'ca' -> None"
+  ],
+  [
+   "p/c3.json",
+   [
+    "wikidata:Q64605184",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/c3.json",
+   [
+    "wikidata:Q64605184",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/c3.json",
+   [
+    "wikidata:Q24907770",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/c3.json",
+   [
+    "wikidata:Q24907770",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/c6.json",
+   [
+    "wikidata:Q55622168",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/c6.json",
+   [
+    "wikidata:Q55622168",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/c8.json",
+   [
+    "wikidata:Q17108901",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/c8.json",
+   [
+    "wikidata:Q17108901",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/c8.json",
+   [
+    "wikidata:Q123028492",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/c8.json",
+   [
+    "wikidata:Q123028492",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/cb.json",
+   [
+    "wikidata:Q4982335",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/cb.json",
+   [
+    "wikidata:Q4982335",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/cc.json",
+   [
+    "wikidata:Q85846030",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/cc.json",
+   [
+    "wikidata:Q85846030",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/cc.json",
+   [
+    "wikidata:Q10454567",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/cc.json",
+   [
+    "wikidata:Q10454567",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/cd.json",
+   [
+    "wikidata:Q4734166",
+    "country_name"
+   ],
+   "'China' -> None"
+  ],
+  [
+   "p/cd.json",
+   [
+    "wikidata:Q4734166",
+    "country"
+   ],
+   "'cn' -> None"
+  ],
+  [
+   "p/d0.json",
+   [
+    "wikidata:Q19903424",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/d0.json",
+   [
+    "wikidata:Q19903424",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/d1.json",
+   [
+    "wikidata:Q634831",
+    "country_name"
+   ],
+   "'Italy' -> None"
+  ],
+  [
+   "p/d1.json",
+   [
+    "wikidata:Q634831",
+    "country"
+   ],
+   "'it' -> None"
+  ],
+  [
+   "p/d3.json",
+   [
+    "wikidata:Q7941609",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/d3.json",
+   [
+    "wikidata:Q7941609",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/d4.json",
+   [
+    "wikidata:Q11288478",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/d4.json",
+   [
+    "wikidata:Q11288478",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/d4.json",
+   [
+    "wikidata:Q153417",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/d4.json",
+   [
+    "wikidata:Q153417",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/d5.json",
+   [
+    "wikidata:Q5638683",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/d5.json",
+   [
+    "wikidata:Q5638683",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/d6.json",
+   [
+    "wikidata:Q19903229",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/d6.json",
+   [
+    "wikidata:Q19903229",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/d6.json",
+   [
+    "wikidata:Q533415",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/d6.json",
+   [
+    "wikidata:Q533415",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/d7.json",
+   [
+    "wikidata:Q5276954",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/d7.json",
+   [
+    "wikidata:Q5276954",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/d8.json",
+   [
+    "wikidata:Q483551",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/d8.json",
+   [
+    "wikidata:Q483551",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/d8.json",
+   [
+    "wikidata:Q6412914",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/d8.json",
+   [
+    "wikidata:Q6412914",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/dc.json",
+   [
+    "wikidata:Q6410248",
+    "country_name"
+   ],
+   "'Mexico' -> None"
+  ],
+  [
+   "p/dc.json",
+   [
+    "wikidata:Q6410248",
+    "country"
+   ],
+   "'mx' -> None"
+  ],
+  [
+   "p/dd.json",
+   [
+    "wikidata:Q37158",
+    "country_name"
+   ],
+   "'United Arab Emirates' -> None"
+  ],
+  [
+   "p/dd.json",
+   [
+    "wikidata:Q37158",
+    "country"
+   ],
+   "'ae' -> None"
+  ],
+  [
+   "p/de.json",
+   [
+    "wikidata:Q115350320",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/de.json",
+   [
+    "wikidata:Q115350320",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/de.json",
+   [
+    "wikidata:Q5558336",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/de.json",
+   [
+    "wikidata:Q5558336",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/e0.json",
+   [
+    "wikidata:Q91948072",
+    "country_name"
+   ],
+   "'Denmark' -> None"
+  ],
+  [
+   "p/e0.json",
+   [
+    "wikidata:Q91948072",
+    "country"
+   ],
+   "'dk' -> None"
+  ],
+  [
+   "p/e1.json",
+   [
+    "wikidata:Q16994722",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/e1.json",
+   [
+    "wikidata:Q16994722",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/e4.json",
+   [
+    "wikidata:Q7580351",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/e4.json",
+   [
+    "wikidata:Q7580351",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/e5.json",
+   [
+    "wikidata:Q7427972",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/e5.json",
+   [
+    "wikidata:Q7427972",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/e8.json",
+   [
+    "wikidata:Q6166302",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/e8.json",
+   [
+    "wikidata:Q6166302",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/ed.json",
+   [
+    "wikidata:Q3239392",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/ed.json",
+   [
+    "wikidata:Q3239392",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/ed.json",
+   [
+    "wikidata:Q60749907",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/ed.json",
+   [
+    "wikidata:Q60749907",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/ed.json",
+   [
+    "wikidata:Q7825137",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/ed.json",
+   [
+    "wikidata:Q7825137",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/ee.json",
+   [
+    "wikidata:Q715583",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/ee.json",
+   [
+    "wikidata:Q715583",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/f1.json",
+   [
+    "wikidata:Q7156587",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/f1.json",
+   [
+    "wikidata:Q7156587",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/f2.json",
+   [
+    "wikidata:Q5890701",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/f2.json",
+   [
+    "wikidata:Q5890701",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/f7.json",
+   [
+    "wikidata:Q28233721",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/f7.json",
+   [
+    "wikidata:Q28233721",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/f8.json",
+   [
+    "wikidata:Q98550869",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/f8.json",
+   [
+    "wikidata:Q98550869",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/f8.json",
+   [
+    "wikidata:Q1972120",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/f8.json",
+   [
+    "wikidata:Q1972120",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/fc.json",
+   [
+    "wikidata:Q7817826",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/fc.json",
+   [
+    "wikidata:Q7817826",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "p/ff.json",
+   [
+    "wikidata:Q5646230",
+    "country_name"
+   ],
+   "'United States' -> None"
+  ],
+  [
+   "p/ff.json",
+   [
+    "wikidata:Q5646230",
+    "country"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    0,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    2,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    3,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    4,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    5,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    6,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    7,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    8,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    9,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    10,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    11,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    12,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    13,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    957,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    958,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    960,
+    "c"
+   ],
+   "'dk' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    961,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    962,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    963,
+    "c"
+   ],
+   "'it' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    964,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    965,
+    "c"
+   ],
+   "'om' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    966,
+    "c"
+   ],
+   "'ca' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    967,
+    "c"
+   ],
+   "'gb' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    968,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    969,
+    "c"
+   ],
+   "'ca' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    970,
+    "c"
+   ],
+   "'ae' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    971,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    972,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    973,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    974,
+    "c"
+   ],
+   "'pr' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    975,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    976,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    977,
+    "c"
+   ],
+   "'ni' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    978,
+    "c"
+   ],
+   "'es' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    979,
+    "c"
+   ],
+   "'cn' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    980,
+    "c"
+   ],
+   "'cn' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    981,
+    "c"
+   ],
+   "'gr' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    982,
+    "c"
+   ],
+   "'gb' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    983,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    984,
+    "c"
+   ],
+   "'dk' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    985,
+    "c"
+   ],
+   "'vn' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    986,
+    "c"
+   ],
+   "'de' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    987,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    988,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    989,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    990,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    991,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    992,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    993,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    994,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    995,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    996,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    997,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    998,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    999,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1000,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1001,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1002,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1003,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1004,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1005,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1006,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1007,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1008,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1009,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1010,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1011,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1012,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1013,
+    "c"
+   ],
+   "'sa' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1014,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1015,
+    "c"
+   ],
+   "'de' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1016,
+    "c"
+   ],
+   "'cn' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1017,
+    "c"
+   ],
+   "'cn' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1018,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1019,
+    "c"
+   ],
+   "'tw' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1020,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1021,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1022,
+    "c"
+   ],
+   "'mx' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1023,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1024,
+    "c"
+   ],
+   "'ca' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1025,
+    "c"
+   ],
+   "'ca' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1026,
+    "c"
+   ],
+   "'ca' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1027,
+    "c"
+   ],
+   "'ca' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1028,
+    "c"
+   ],
+   "'ca' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1029,
+    "c"
+   ],
+   "'ca' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1030,
+    "c"
+   ],
+   "'ca' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1031,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1032,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1033,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1034,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1035,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1036,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1037,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1038,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1039,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1040,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1041,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1042,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1043,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1044,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1045,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1046,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1047,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1048,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1049,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1050,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1051,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1052,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1053,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1054,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1055,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1056,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1057,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1058,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1059,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1060,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1061,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1062,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1063,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1064,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1065,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1066,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1067,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1068,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1069,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1070,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1071,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1072,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1073,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1074,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1075,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1076,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1077,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1078,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1079,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1080,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1081,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1082,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1083,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1084,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1085,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1086,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1087,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1088,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1089,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1090,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1091,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1092,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1093,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1094,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1095,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1096,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1097,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1098,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1099,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1100,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "search/dex.json",
+   [
+    1101,
+    "c"
+   ],
+   "'us' -> None"
+  ],
+  [
+   "manifest.json",
+   [
+    "brand_country"
+   ],
+   "key only in new"
+  ]
+ ],
+ "string_changes": [
+  {
+   "old": "Canada",
+   "new": "",
+   "values": 18
+  },
+  {
+   "old": "China",
+   "new": "",
+   "values": 8
+  },
+  {
+   "old": "Denmark",
+   "new": "",
+   "values": 4
+  },
+  {
+   "old": "Germany",
+   "new": "",
+   "values": 4
+  },
+  {
+   "old": "Greece",
+   "new": "",
+   "values": 2
+  },
+  {
+   "old": "Italy",
+   "new": "",
+   "values": 2
+  },
+  {
+   "old": "Mexico",
+   "new": "",
+   "values": 2
+  },
+  {
+   "old": "Nicaragua",
+   "new": "",
+   "values": 2
+  },
+  {
+   "old": "Oman",
+   "new": "",
+   "values": 2
+  },
+  {
+   "old": "Puerto Rico",
+   "new": "",
+   "values": 2
+  },
+  {
+   "old": "Saudi Arabia",
+   "new": "",
+   "values": 2
+  },
+  {
+   "old": "Spain",
+   "new": "",
+   "values": 2
+  },
+  {
+   "old": "Taiwan",
+   "new": "",
+   "values": 2
+  },
+  {
+   "old": "United Arab Emirates",
+   "new": "",
+   "values": 2
+  },
+  {
+   "old": "United Kingdom",
+   "new": "",
+   "values": 4
+  },
+  {
+   "old": "United States",
+   "new": "",
+   "values": 256
+  },
+  {
+   "old": "Vietnam",
+   "new": "",
+   "values": 2
+  }
+ ],
+ "string_changes_by_file": {
+  "p/00.json": 1,
+  "p/03.json": 1,
+  "p/04.json": 1,
+  "p/05.json": 1,
+  "p/0e.json": 1,
+  "p/10.json": 1,
+  "p/11.json": 1,
+  "p/12.json": 1,
+  "p/13.json": 1,
+  "p/14.json": 1,
+  "p/1a.json": 1,
+  "p/1f.json": 2,
+  "p/27.json": 1,
+  "p/28.json": 3,
+  "p/2a.json": 2,
+  "p/2f.json": 1,
+  "p/30.json": 1,
+  "p/31.json": 1,
+  "p/32.json": 1,
+  "p/33.json": 1,
+  "p/35.json": 1,
+  "p/37.json": 2,
+  "p/38.json": 1,
+  "p/3a.json": 1,
+  "p/3c.json": 1,
+  "p/3d.json": 1,
+  "p/3e.json": 1,
+  "p/40.json": 1,
+  "p/41.json": 2,
+  "p/42.json": 1,
+  "p/43.json": 1,
+  "p/44.json": 1,
+  "p/45.json": 1,
+  "p/4c.json": 1,
+  "p/53.json": 1,
+  "p/55.json": 1,
+  "p/56.json": 1,
+  "p/58.json": 1,
+  "p/59.json": 1,
+  "p/5a.json": 1,
+  "p/5b.json": 2,
+  "p/5e.json": 1,
+  "p/5f.json": 3,
+  "p/60.json": 1,
+  "p/63.json": 1,
+  "p/66.json": 1,
+  "p/68.json": 2,
+  "p/69.json": 1,
+  "p/6a.json": 2,
+  "p/6c.json": 1,
+  "p/6d.json": 1,
+  "p/6f.json": 2,
+  "p/70.json": 2,
+  "p/72.json": 2,
+  "p/73.json": 2,
+  "p/74.json": 1,
+  "p/75.json": 1,
+  "p/77.json": 4,
+  "p/7c.json": 2,
+  "p/80.json": 2,
+  "p/82.json": 1,
+  "p/83.json": 2,
+  "p/87.json": 3,
+  "p/8c.json": 3,
+  "p/91.json": 1,
+  "p/92.json": 1,
+  "p/93.json": 1,
+  "p/94.json": 1,
+  "p/95.json": 1,
+  "p/96.json": 1,
+  "p/9a.json": 2,
+  "p/9b.json": 2,
+  "p/a2.json": 1,
+  "p/a3.json": 1,
+  "p/a6.json": 1,
+  "p/a7.json": 1,
+  "p/a9.json": 1,
+  "p/aa.json": 1,
+  "p/ae.json": 1,
+  "p/b0.json": 2,
+  "p/b9.json": 2,
+  "p/bb.json": 1,
+  "p/bc.json": 1,
+  "p/bf.json": 2,
+  "p/c0.json": 1,
+  "p/c1.json": 3,
+  "p/c3.json": 2,
+  "p/c6.json": 1,
+  "p/c8.json": 2,
+  "p/cb.json": 1,
+  "p/cc.json": 2,
+  "p/cd.json": 1,
+  "p/d0.json": 1,
+  "p/d1.json": 1,
+  "p/d3.json": 1,
+  "p/d4.json": 2,
+  "p/d5.json": 1,
+  "p/d6.json": 2,
+  "p/d7.json": 1,
+  "p/d8.json": 2,
+  "p/dc.json": 1,
+  "p/dd.json": 1,
+  "p/de.json": 2,
+  "p/e0.json": 1,
+  "p/e1.json": 1,
+  "p/e4.json": 1,
+  "p/e5.json": 1,
+  "p/e8.json": 1,
+  "p/ed.json": 3,
+  "p/ee.json": 1,
+  "p/f1.json": 1,
+  "p/f2.json": 1,
+  "p/f7.json": 1,
+  "p/f8.json": 2,
+  "p/fc.json": 1,
+  "p/ff.json": 1,
+  "search/dex.json": 158
+ }
+}

@@ -1,0 +1,2 @@
+{"mode": "desktop", "cpu": 1.0, "first_key": {"n": 5, "med": 45, "p90": 63, "max": 85}, "later_keys": {"n": 32, "med": 22, "p90": 27, "max": 66}, "profile_open": {"n": 1, "med": 67, "p90": 67, "max": 67}, "event_timing_ge16ms": {"n": 94, "med": 24, "p90": 56, "max": 88}}
+{"mode": "mobile", "cpu": 4.0, "first_key": {"n": 5, "med": 183, "p90": 304, "max": 328}, "later_keys": {"n": 32, "med": 92, "p90": 107, "max": 343}, "profile_open": {"n": 1, "med": 141, "p90": 141, "max": 141}, "event_timing_ge16ms": {"n": 123, "med": 96, "p90": 200, "max": 376}}

@@ -1,0 +1,46 @@
+udx035 -> udx044: 1031 common files: 976 identical, 54 changed; only in udx035: 0, only in udx044: 0
+string leaf changes: 2 values, 2 unique old->new pairs, in 1 files
+non-string differences: 106; binary files changed (bytes only): []
+  OTHER ('meta.json', ['sha256', 'members/45.39e12a39.json'], 'key only in new')
+  OTHER ('meta.json', ['sha256', 'members/47.a1640576.json'], 'key only in new')
+  OTHER ('meta.json', ['sha256', 'members/27.1d516a4a.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/05.ba98ad3e.json'], 'key only in new')
+  OTHER ('meta.json', ['sha256', 'members/18.992fe935.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/48.96c7bfae.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/78.ae3c5eb6.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/16.c6160779.json'], 'key only in new')
+  OTHER ('meta.json', ['sha256', 'members/50.1880f1e6.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/56.eaec40e2.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/06.361b894f.json'], 'key only in new')
+  OTHER ('meta.json', ['sha256', 'members/22.a9bf0bb6.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/38.770b0284.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/69.15fcd023.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/01.4bba6389.json'], 'key only in new')
+  OTHER ('meta.json', ['sha256', 'members/35.5aa00e08.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/30.bcd09d47.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/02.ae4cd19e.json'], 'key only in new')
+  OTHER ('meta.json', ['sha256', 'members/78.51585d83.json'], 'key only in new')
+  OTHER ('meta.json', ['sha256', 'members/34.2bf4dfe1.json'], 'key only in new')
+  OTHER ('meta.json', ['sha256', 'members/08.85215bf4.json'], 'key only in new')
+  OTHER ('meta.json', ['sha256', 'members/17.087a5e35.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/47.4ab5a6c0.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/33.15a57d55.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/08.dcbd25d7.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/29.ce4ea125.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/60.c3ff272c.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/55.bf8c1c22.json'], 'key only in old')
+  OTHER ('meta.json', ['sha256', 'members/20.55638dc8.json'], 'key only in new')
+  OTHER ('meta.json', ['sha256', 'members/25.649c03c6.json'], 'key only in old')
+  'review/udx035-brand-country.csv' -> 'review/udx044-brand-country.csv' x1
+  "brand country = own hq_in location country, else a parent company's hq_in country, else a parent brand's country by this rule (udx.029), else none (dex.org.country for brands is the store-based country of udx.025)" -> "brand country = own hq_in location country (udx.044: always wins; several own hq_in countries -> none), else a parent company's hq_in country, else a parent brand's country by this rule (udx.029), else none (dex.org.country for brands is the store-based country of udx.025)" x1
+
+Explanation (udx.044):
+- 0 entity changes. Every listing row and profile is identical to udx035; review/udx044-brand-country.csv equals
+  udx035's (all 266 brands, same country, same reason). No brand in ultredex_main has an own hq_in row that a parent
+  overrode, and none has hq_in rows in more than one country, so the new own-first guard changes nothing.
+- 2 string changes, both in meta.json brand_country: the review CSV name (udx035 -> udx044) and the rule text
+  (adds "udx.044: always wins; several own hq_in countries -> none").
+- 106 non-string differences, all meta.json sha256 keys: 53 members/*.json files got new content hashes because
+  the exporter writes their county keys in a different order (set iteration); parsed JSON is equal (checked), so
+  no member data changed (verified: of 55 hashed files with a new hash, 53 members parse equal; the other 2 are manifest
+  and meta, which only reference those hashes plus the 2 strings above).

@@ -1,0 +1,28 @@
+{
+ "old": "udx025",
+ "new": "udx026",
+ "identical": 974,
+ "changed": 54,
+ "binary_changed": [],
+ "only_old": [],
+ "only_new": [],
+ "non_string_differences": [
+  [
+   "manifest.json",
+   [
+    "db_schema"
+   ],
+   "key only in new"
+  ]
+ ],
+ "string_changes": [
+  {
+   "old": "review/udx025-brand-country.csv",
+   "new": "review/udx026-brand-country.csv",
+   "values": 1
+  }
+ ],
+ "string_changes_by_file": {
+  "manifest.json": 1
+ }
+}

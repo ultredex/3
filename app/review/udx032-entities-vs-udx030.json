@@ -1,0 +1,93 @@
+{
+ "old": "udx030",
+ "new": "udx032",
+ "ledger": "/workspace/ultredex/fixes/ledger-main-20261029.tsv",
+ "listing_added": {
+  "n": 0,
+  "by_kind": {},
+  "by_ledger_country": {},
+  "by_old_country": {}
+ },
+ "listing_removed": {
+  "n": 0,
+  "by_kind": {},
+  "ids": []
+ },
+ "listing_changed": {
+  "ids": 0,
+  "by_field": {},
+  "by_field_ledger": {},
+  "examples": {}
+ },
+ "profiles_added": {
+  "n": 0
+ },
+ "profiles_removed": {
+  "n": 0,
+  "ids": []
+ },
+ "profiles_changed": {
+  "ids": 3,
+  "by_field": {
+   "map.points": 3,
+   "map.points_raw": 3
+  },
+  "by_field_ledger": {
+   "map.points": {
+    "fixes-20261029:hq_in:hq_from_wikidata": 2,
+    "no ledger row": 1
+   },
+   "map.points_raw": {
+    "fixes-20261029:hq_in:hq_from_wikidata": 2,
+    "no ledger row": 1,
+    "fixes-20261029:country:country_wrong": 1
+   }
+  },
+  "examples": {
+   "map.points": [
+    {
+     "id": "wikidata:Q112144357",
+     "old": "{'bbox': [-111.68501, 32.33997, -77.04124, 38.90214], 'n_points': 8, 'areas': [], 'points': [[-111.68501, 33.32413, 'Tempo by Hilton Mesa Gallery Park'], [-111.01532, 32.33997, 'Tempo by Hilton Tucson Uptown'], [-77.04124, 38.90214, 'Tempo by Hilton Washington DC Downtown'], [-85.7393, 38.2518, 'Tem",
+     "new": "{'bbox': [-111.68501, 32.33997, -77.04124, 38.90214], 'n_points': 8, 'areas': [], 'points': [[-111.68501, 33.32413, 'Tempo by Hilton Mesa Gallery Park'], [-111.01532, 32.33997, 'Tempo by Hilton Tucson Uptown'], [-77.04124, 38.90214, 'Tempo by Hilton Washington DC Downtown'], [-85.7393, 38.2518, 'Tem"
+    },
+    {
+     "id": "wikidata:Q19903424",
+     "old": "{'bbox': [-94.18827, 44.70669, -92.96403, 45.55304], 'n_points': 29, 'areas': [], 'points': [[-93.34725, 44.935, 'ST. LOUIS PARK  (+Wines & Spirits)'], [-93.35242, 44.99859, 'GOLDEN VALLEY (+Wines & Spirits)'], [-93.30936, 44.88957, 'RICHFIELD'], [-93.32812, 44.87319, 'FRANCE AVE EDINA'], [-94.18827",
+     "new": "{'bbox': [-94.18827, 44.70669, -92.96403, 45.55304], 'n_points': 29, 'areas': [], 'points': [[-93.34725, 44.935, 'ST. LOUIS PARK (+Wines & Spirits)'], [-93.35242, 44.99859, 'GOLDEN VALLEY (+Wines & Spirits)'], [-93.30936, 44.88957, 'RICHFIELD'], [-93.32812, 44.87319, 'FRANCE AVE EDINA'], [-94.18827,"
+    },
+    {
+     "id": "wikidata:Q5254663",
+     "old": "{'bbox': [-123.37515, -18.89911, 121.4839, 55.94039], 'n_points': 146, 'areas': [], 'points': [[-117.9158, 33.78712, 'Delta Hotels Anaheim Garden Grove'], [30.7324, 36.85836, 'Delta Hotels Antalya Lara'], [47.52078, -18.89911, 'Delta Hotels Antananarivo'], [-82.64088, 38.47943, 'Delta Hotels Ashland",
+     "new": "{'bbox': [-123.37515, -18.89911, 121.4839, 55.94039], 'n_points': 146, 'areas': [], 'points': [[-117.9158, 33.78712, 'Delta Hotels Anaheim Garden Grove'], [30.7324, 36.85836, 'Delta Hotels Antalya Lara'], [47.52078, -18.89911, 'Delta Hotels Antananarivo'], [-82.64088, 38.47943, 'Delta Hotels Ashland"
+    }
+   ],
+   "map.points_raw": [
+    {
+     "id": "wikidata:Q112144357",
+     "old": "{'bbox': [-111.68501, 32.33997, -77.04124, 38.90214], 'n_points': 8, 'areas': [], 'points': [[-111.68501, 33.32413, 'Tempo by Hilton Mesa Gallery Park'], [-111.01532, 32.33997, 'Tempo by Hilton Tucson Uptown'], [-77.04124, 38.90214, 'Tempo by Hilton Washington DC Downtown'], [-85.7393, 38.2518, 'Tem",
+     "new": "{'bbox': [-111.68501, 32.33997, -77.04124, 38.90214], 'n_points': 8, 'areas': [], 'points': [[-111.68501, 33.32413, 'Tempo by Hilton Mesa Gallery Park'], [-111.01532, 32.33997, 'Tempo by Hilton Tucson Uptown'], [-77.04124, 38.90214, 'Tempo by Hilton Washington DC Downtown'], [-85.7393, 38.2518, 'Tem"
+    },
+    {
+     "id": "wikidata:Q19903424",
+     "old": "{'bbox': [-94.18827, 44.70669, -92.96403, 45.55304], 'n_points': 29, 'areas': [], 'points': [[-93.34725, 44.935, 'ST. LOUIS PARK  (+Wines & Spirits)'], [-93.35242, 44.99859, 'GOLDEN VALLEY (+Wines & Spirits)'], [-93.30936, 44.88957, 'RICHFIELD'], [-93.32812, 44.87319, 'FRANCE AVE EDINA'], [-94.18827",
+     "new": "{'bbox': [-94.18827, 44.70669, -92.96403, 45.55304], 'n_points': 29, 'areas': [], 'points': [[-93.34725, 44.935, 'ST. LOUIS PARK (+Wines & Spirits)'], [-93.35242, 44.99859, 'GOLDEN VALLEY (+Wines & Spirits)'], [-93.30936, 44.88957, 'RICHFIELD'], [-93.32812, 44.87319, 'FRANCE AVE EDINA'], [-94.18827,"
+    },
+    {
+     "id": "wikidata:Q5254663",
+     "old": "{'bbox': [-123.37515, -18.89911, 121.4839, 55.94039], 'n_points': 146, 'areas': [], 'points': [[-117.9158, 33.78712, 'Delta Hotels Anaheim Garden Grove'], [30.7324, 36.85836, 'Delta Hotels Antalya Lara'], [47.52078, -18.89911, 'Delta Hotels Antananarivo'], [-82.64088, 38.47943, 'Delta Hotels Ashland",
+     "new": "{'bbox': [-123.37515, -18.89911, 121.4839, 55.94039], 'n_points': 146, 'areas': [], 'points': [[-117.9158, 33.78712, 'Delta Hotels Anaheim Garden Grove'], [30.7324, 36.85836, 'Delta Hotels Antalya Lara'], [47.52078, -18.89911, 'Delta Hotels Antananarivo'], [-82.64088, 38.47943, 'Delta Hotels Ashland"
+    }
+   ]
+  }
+ },
+ "changed_ids_without_ledger_row": [
+  "wikidata:Q112144357"
+ ],
+ "unexplained": {
+  "listing": {},
+  "profiles": {
+   "map.points": 1,
+   "map.points_raw": 1
+  }
+ }
+}

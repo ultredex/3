@@ -1,0 +1,31 @@
+diocese_id,diocese_name,expected_congregations,expected_source,found_parishes_and_missions,found_other_sites,found_total,coverage_pct
+church:acc-mishamikoweesh,Indigenous Spiritual Ministry of Mishamikoweesh,28,https://en.wikipedia.org/wiki/Indigenous_Spiritual_Ministry_of_Mishamikoweesh,4,0,4,14.3
+church:acc-territory-of-the-people,Anglican Parishes of the Central Interior (Territory of the People),19,https://en.wikipedia.org/wiki/Territory_of_the_People,13,0,13,68.4
+church:acc-the-arctic,Anglican Diocese of The Arctic,48,https://en.wikipedia.org/wiki/Diocese_of_the_Arctic,36,0,36,75.0
+church:acc-saskatchewan,Anglican Diocese of Saskatchewan,22,https://en.wikipedia.org/wiki/Diocese_of_Saskatchewan,18,0,18,81.8
+church:acc-yukon,Anglican Diocese of Yukon,13,https://en.wikipedia.org/wiki/Diocese_of_Yukon,12,0,12,92.3
+church:acc-quebec,Anglican Diocese of Quebec,65,https://en.wikipedia.org/wiki/Anglican_Diocese_of_Quebec,66,3,69,101.5
+church:acc-caledonia,Anglican Diocese of Caledonia,20,https://en.wikipedia.org/wiki/Diocese_of_Caledonia,21,0,21,105.0
+church:acc-moosonee,Anglican Diocese of Moosonee,21,https://en.wikipedia.org/wiki/Anglican_Diocese_of_Moosonee,23,0,23,109.5
+church:acc-calgary,Anglican Diocese of Calgary,67,https://en.wikipedia.org/wiki/Anglican_Diocese_of_Calgary,78,0,78,116.4
+church:acc-toronto,Anglican Diocese of Toronto,178,https://en.wikipedia.org/wiki/Anglican_Diocese_of_Toronto,217,1,218,121.9
+church:acc-edmonton,Anglican Diocese of Edmonton,44,https://en.wikipedia.org/wiki/Anglican_Diocese_of_Edmonton,54,0,54,122.7
+church:acc-eastern-newfoundland-and-labrador,Anglican Diocese of Eastern Newfoundland and Labrador,39,https://en.wikipedia.org/wiki/Diocese_of_Eastern_Newfoundland_and_Labrador,50,0,50,128.2
+church:acc-ruperts-land,Anglican Diocese of Rupert's Land,52,https://en.wikipedia.org/wiki/Diocese_of_Rupert's_Land,67,2,69,128.8
+church:acc-athabasca,Anglican Diocese of Athabasca,17,https://en.wikipedia.org/wiki/Diocese_of_Athabasca,22,0,22,129.4
+church:acc-ontario,Anglican Diocese of Ontario,46,https://en.wikipedia.org/wiki/Diocese_of_Ontario,61,1,62,132.6
+church:acc-montreal,Anglican Diocese of Montreal,68,https://en.wikipedia.org/wiki/Anglican_Diocese_of_Montreal,92,0,92,135.3
+church:acc-new-westminster,Anglican Diocese of New Westminster,62,https://en.wikipedia.org/wiki/Anglican_Diocese_of_New_Westminster,86,0,86,138.7
+church:acc-islands-and-inlets,Anglican Diocese of Islands and Inlets,45,https://en.wikipedia.org/wiki/Diocese_of_British_Columbia,63,0,63,140.0
+church:acc-algoma,Anglican Diocese of Algoma,52,https://en.wikipedia.org/wiki/Diocese_of_Algoma,74,0,74,142.3
+church:acc-huron,Anglican Diocese of Huron,124,https://en.wikipedia.org/wiki/Diocese_of_Huron,185,5,190,149.2
+church:acc-kootenay,Anglican Diocese of Kootenay,26,https://en.wikipedia.org/wiki/Diocese_of_Kootenay,40,0,40,153.8
+church:acc-quappelle,Anglican Diocese of Qu'Appelle,26,https://en.wikipedia.org/wiki/Diocese_of_Qu'Appelle,41,0,41,157.7
+church:acc-fredericton,Anglican Diocese of Fredericton,72,https://en.wikipedia.org/wiki/Diocese_of_Fredericton,120,1,121,166.7
+church:acc-western-newfoundland,Anglican Diocese of Western Newfoundland,30,https://en.wikipedia.org/wiki/Diocese_of_Western_Newfoundland,51,0,51,170.0
+church:acc-niagara,Anglican Diocese of Niagara,79,https://en.wikipedia.org/wiki/Diocese_of_Niagara,143,1,144,181.0
+church:acc-brandon,Anglican Diocese of Brandon,25,https://en.wikipedia.org/wiki/Diocese_of_Brandon,47,0,47,188.0
+church:acc-nova-scotia-and-prince-edward-island,Anglican Diocese of Nova Scotia and Prince Edward Island,94,https://en.wikipedia.org/wiki/Diocese_of_Nova_Scotia_and_Prince_Edward_Island,185,1,186,196.8
+church:acc-central-newfoundland,Anglican Diocese of Central Newfoundland,27,https://en.wikipedia.org/wiki/Diocese_of_Central_Newfoundland,59,0,59,218.5
+church:acc-saskatoon,Anglican Diocese of Saskatoon,19,https://en.wikipedia.org/wiki/Anglican_Diocese_of_Saskatoon,43,0,43,226.3
+church:acc-ottawa,Anglican Diocese of Ottawa,68,https://en.wikipedia.org/wiki/Anglican_Diocese_of_Ottawa,167,0,167,245.6

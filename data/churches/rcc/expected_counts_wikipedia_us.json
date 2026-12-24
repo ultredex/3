@@ -1,0 +1,982 @@
+{
+"church:rcc-us-archdiocese-of-mobile": {
+"wp_title": "Archdiocese of Mobile",
+"parishes": "76",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-diocese-of-birmingham": {
+"wp_title": "Roman Catholic Diocese of Birmingham",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-archdiocese-of-anchorage-juneau": {
+"wp_title": "Archdiocese of Anchorage\u2013Juneau",
+"parishes": "32",
+"parishes_year_hint": "2020"
+},
+"church:rcc-us-diocese-of-fairbanks": {
+"wp_title": "Diocese of Fairbanks",
+"parishes": "46",
+"parishes_year_hint": "2016"
+},
+"church:rcc-us-eparchy-of-holy-protection-of-mary-of-phoenix": {
+"wp_title": "Holy Protection of Mary Byzantine Catholic Eparchy of Phoenix",
+"parishes": "19",
+"parishes_year_hint": "2019"
+},
+"church:rcc-us-diocese-of-phoenix": {
+"wp_title": "Diocese of Phoenix",
+"parishes": "94",
+"parishes_year_hint": "2024"
+},
+"church:rcc-us-diocese-of-tucson": {
+"wp_title": "Diocese of Tucson",
+"parishes": "77",
+"parishes_year_hint": "2010"
+},
+"church:rcc-us-diocese-of-little-rock": {
+"wp_title": "Diocese of Little Rock",
+"parishes": "132",
+"parishes_year_hint": ""
+},
+"church:rcc-us-armenian-eparchy-of-our-lady-of-nareg-in-glendale": {
+"wp_title": "",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-chaldean-eparchy-of-saint-peter-apostle-of-san-diego": {
+"wp_title": "",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-archdiocese-of-los-angeles": {
+"wp_title": "Archdiocese of Los Angeles",
+"parishes": "287",
+"parishes_year_hint": "2015"
+},
+"church:rcc-us-archdiocese-of-san-francisco": {
+"wp_title": "Archdiocese of San Francisco",
+"parishes": "",
+"parishes_year_hint": "2020"
+},
+"church:rcc-us-diocese-of-fresno": {
+"wp_title": "Diocese of Fresno",
+"parishes": "87",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-diocese-of-monterey": {
+"wp_title": "Diocese of Monterey in California",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-diocese-of-oakland": {
+"wp_title": "Diocese of Oakland",
+"parishes": "84",
+"parishes_year_hint": ""
+},
+"church:rcc-us-diocese-of-orange": {
+"wp_title": "Roman Catholic Diocese of Orange",
+"parishes": "",
+"parishes_year_hint": "2024"
+},
+"church:rcc-us-diocese-of-sacramento": {
+"wp_title": "Diocese of Sacramento",
+"parishes": "",
+"parishes_year_hint": "2014"
+},
+"church:rcc-us-diocese-of-san-bernardino": {
+"wp_title": "Diocese of San Bernardino",
+"parishes": "92",
+"parishes_year_hint": "2019"
+},
+"church:rcc-us-diocese-of-san-diego": {
+"wp_title": "Roman Catholic Diocese of San Diego",
+"parishes": "98",
+"parishes_year_hint": "2017<ref name=\"GCATHOLIC\">{{cite web"
+},
+"church:rcc-us-diocese-of-san-jose": {
+"wp_title": "Diocese of San Jose",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-diocese-of-santa-rosa": {
+"wp_title": "Diocese of Santa Rosa in California",
+"parishes": "40",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-diocese-of-stockton": {
+"wp_title": "Diocese of Stockton",
+"parishes": "35",
+"parishes_year_hint": "2017"
+},
+"church:rcc-us-archdiocese-of-denver": {
+"wp_title": "Archdiocese of Denver",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-diocese-of-colorado-springs": {
+"wp_title": "Diocese of Colorado Springs",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-diocese-of-pueblo": {
+"wp_title": "Diocese of Pueblo",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-eparchy-of-stamford": {
+"wp_title": "Ukrainian Catholic Eparchy of Stamford",
+"parishes": "56",
+"parishes_year_hint": ""
+},
+"church:rcc-us-archdiocese-of-hartford": {
+"wp_title": "Archdiocese of Hartford",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-diocese-of-bridgeport": {
+"wp_title": "Diocese of Bridgeport",
+"parishes": "80",
+"parishes_year_hint": "2020"
+},
+"church:rcc-us-diocese-of-norwich": {
+"wp_title": "Diocese of Norwich, Connecticut",
+"parishes": "76",
+"parishes_year_hint": ""
+},
+"church:rcc-us-diocese-of-wilmington": {
+"wp_title": "Diocese of Wilmington",
+"parishes": "56",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-archdiocese-of-miami": {
+"wp_title": "Archdiocese of Miami",
+"parishes": "109",
+"parishes_year_hint": "2018"
+},
+"church:rcc-us-diocese-of-orlando": {
+"wp_title": "Diocese of Orlando",
+"parishes": "81",
+"parishes_year_hint": "2022"
+},
+"church:rcc-us-diocese-of-palm-beach": {
+"wp_title": "Diocese of Palm Beach",
+"parishes": "",
+"parishes_year_hint": "2022"
+},
+"church:rcc-us-diocese-of-pensacola-tallahassee": {
+"wp_title": "Diocese of Pensacola\u2013Tallahassee",
+"parishes": "53",
+"parishes_year_hint": "2022"
+},
+"church:rcc-us-diocese-of-saint-augustine": {
+"wp_title": "Diocese of St. Augustine",
+"parishes": "54",
+"parishes_year_hint": "2022"
+},
+"church:rcc-us-diocese-of-saint-petersburg": {
+"wp_title": "Diocese of Saint Petersburg",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-diocese-of-venice": {
+"wp_title": "Diocese of Venice in Florida",
+"parishes": "61",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-archdiocese-of-atlanta": {
+"wp_title": "Archdiocese of Atlanta",
+"parishes": "102",
+"parishes_year_hint": "2020"
+},
+"church:rcc-us-diocese-of-savannah": {
+"wp_title": "Diocese of Savannah",
+"parishes": "",
+"parishes_year_hint": "2025"
+},
+"church:rcc-us-diocese-of-honolulu": {
+"wp_title": "Diocese of Honolulu",
+"parishes": "66",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-diocese-of-boise": {
+"wp_title": "Diocese of Boise",
+"parishes": "52",
+"parishes_year_hint": "2015"
+},
+"church:rcc-us-eparchy-of-saint-nicholas-in-chicago": {
+"wp_title": "",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-syro-malabar-eparchy-of-saint-thomas-apostle-of-chicago": {
+"wp_title": "",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-archdiocese-of-chicago": {
+"wp_title": "Archdiocese of Chicago",
+"parishes": "216",
+"parishes_year_hint": "2026"
+},
+"church:rcc-us-diocese-of-belleville": {
+"wp_title": "Diocese of Belleville",
+"parishes": "101",
+"parishes_year_hint": "2012"
+},
+"church:rcc-us-diocese-of-joliet": {
+"wp_title": "Diocese of Joliet",
+"parishes": "117",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-diocese-of-peoria": {
+"wp_title": "Diocese of Peoria",
+"parishes": "158",
+"parishes_year_hint": "2015"
+},
+"church:rcc-us-diocese-of-rockford": {
+"wp_title": "Diocese of Rockford",
+"parishes": "107",
+"parishes_year_hint": "2010"
+},
+"church:rcc-us-diocese-of-springfield-in-illinois": {
+"wp_title": "Diocese of Springfield in Illinois",
+"parishes": "129",
+"parishes_year_hint": "2010"
+},
+"church:rcc-us-archdiocese-of-indianapolis": {
+"wp_title": "Archdiocese of Indianapolis",
+"parishes": "133",
+"parishes_year_hint": "2010"
+},
+"church:rcc-us-diocese-of-evansville": {
+"wp_title": "Diocese of Evansville",
+"parishes": "53",
+"parishes_year_hint": "2010"
+},
+"church:rcc-us-diocese-of-fort-wayne-south-bend": {
+"wp_title": "Diocese of Fort Wayne\u2013South Bend",
+"parishes": "84",
+"parishes_year_hint": "2006"
+},
+"church:rcc-us-diocese-of-gary": {
+"wp_title": "Diocese of Gary",
+"parishes": "64",
+"parishes_year_hint": "2021"
+},
+"church:rcc-us-diocese-of-lafayette-in-indiana": {
+"wp_title": "Diocese of Lafayette in Indiana",
+"parishes": "61",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-archdiocese-of-dubuque": {
+"wp_title": "Archdiocese of Dubuque",
+"parishes": "166",
+"parishes_year_hint": "2018<ref name=\"GC\">{{cite web"
+},
+"church:rcc-us-diocese-of-davenport": {
+"wp_title": "Diocese of Davenport",
+"parishes": "78",
+"parishes_year_hint": "2013"
+},
+"church:rcc-us-diocese-of-des-moines": {
+"wp_title": "Diocese of Des Moines",
+"parishes": "79",
+"parishes_year_hint": "2013"
+},
+"church:rcc-us-diocese-of-sioux-city": {
+"wp_title": "Diocese of Sioux City",
+"parishes": "73",
+"parishes_year_hint": "2020"
+},
+"church:rcc-us-archdiocese-of-kansas-city-in-kansas": {
+"wp_title": "Archdiocese of Kansas City in Kansas",
+"parishes": "120",
+"parishes_year_hint": "2012"
+},
+"church:rcc-us-diocese-of-dodge-city": {
+"wp_title": "Diocese of Dodge City",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-diocese-of-salina": {
+"wp_title": "Diocese of Salina",
+"parishes": "86",
+"parishes_year_hint": "2010"
+},
+"church:rcc-us-diocese-of-wichita": {
+"wp_title": "Diocese of Wichita",
+"parishes": "90",
+"parishes_year_hint": "2010"
+},
+"church:rcc-us-archdiocese-of-louisville": {
+"wp_title": "Archdiocese of Louisville",
+"parishes": "110",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-diocese-of-covington": {
+"wp_title": "Diocese of Covington",
+"parishes": "47",
+"parishes_year_hint": ""
+},
+"church:rcc-us-diocese-of-lexington": {
+"wp_title": "Roman Catholic Diocese of Lexington",
+"parishes": "",
+"parishes_year_hint": "2017"
+},
+"church:rcc-us-diocese-of-owensboro": {
+"wp_title": "Diocese of Owensboro",
+"parishes": "78",
+"parishes_year_hint": ""
+},
+"church:rcc-us-archdiocese-of-new-orleans": {
+"wp_title": "Archdiocese of New Orleans",
+"parishes": "112",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-diocese-of-alexandria": {
+"wp_title": "Patriarchate of Alexandria (disambiguation)",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-diocese-of-baton-rouge": {
+"wp_title": "Diocese of Baton Rouge",
+"parishes": "64",
+"parishes_year_hint": "2012"
+},
+"church:rcc-us-diocese-of-houma-thibodaux": {
+"wp_title": "Diocese of Houma\u2013Thibodaux",
+"parishes": "39",
+"parishes_year_hint": ""
+},
+"church:rcc-us-diocese-of-lafayette-in-louisiana": {
+"wp_title": "Diocese of Lafayette in Louisiana",
+"parishes": "121",
+"parishes_year_hint": "2013"
+},
+"church:rcc-us-diocese-of-lake-charles": {
+"wp_title": "Diocese of Lake Charles",
+"parishes": "37",
+"parishes_year_hint": ""
+},
+"church:rcc-us-diocese-of-shreveport": {
+"wp_title": "Diocese of Shreveport",
+"parishes": "25",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-diocese-of-portland": {
+"wp_title": "Diocese of Portland",
+"parishes": "48",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-archdiocese-of-baltimore": {
+"wp_title": "Archdiocese of Baltimore",
+"parishes": "137",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-melkite-eparchy-of-newton-our-lady-of-annunciation-in-boston": {
+"wp_title": "Melkite Greek Catholic Eparchy of Newton",
+"parishes": "51",
+"parishes_year_hint": "2022"
+},
+"church:rcc-us-archdiocese-of-boston": {
+"wp_title": "Archdiocese of Boston",
+"parishes": "266",
+"parishes_year_hint": "2021<ref name=GC>{{cite encyclopedia"
+},
+"church:rcc-us-diocese-of-fall-river": {
+"wp_title": "Diocese of Fall River",
+"parishes": "78",
+"parishes_year_hint": "2021"
+},
+"church:rcc-us-diocese-of-springfield-in-massachusetts": {
+"wp_title": "",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-diocese-of-worcester": {
+"wp_title": "Diocese of Worcester, Massachusetts",
+"parishes": "",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-chaldean-eparchy-of-saint-thomas-apostle-of-detroit": {
+"wp_title": "",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-syrian-eparchy-of-our-lady-of-deliverance-of-newark": {
+"wp_title": "",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-archdiocese-of-detroit": {
+"wp_title": "Archdiocese of Detroit",
+"parishes": "214",
+"parishes_year_hint": "2025"
+},
+"church:rcc-us-diocese-of-gaylord": {
+"wp_title": "Diocese of Gaylord",
+"parishes": "75",
+"parishes_year_hint": "2018"
+},
+"church:rcc-us-diocese-of-grand-rapids": {
+"wp_title": "Diocese of Grand Rapids",
+"parishes": "80",
+"parishes_year_hint": "2021"
+},
+"church:rcc-us-diocese-of-kalamazoo": {
+"wp_title": "Diocese of Kalamazoo",
+"parishes": "46",
+"parishes_year_hint": ""
+},
+"church:rcc-us-diocese-of-lansing": {
+"wp_title": "Diocese of Lansing",
+"parishes": "72",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-diocese-of-marquette": {
+"wp_title": "Roman Catholic Diocese of Marquette",
+"parishes": "74",
+"parishes_year_hint": "2004"
+},
+"church:rcc-us-diocese-of-saginaw": {
+"wp_title": "Diocese of Saginaw",
+"parishes": "56",
+"parishes_year_hint": "2017"
+},
+"church:rcc-us-archdiocese-of-saint-paul-and-minneapolis": {
+"wp_title": "Archdiocese of Saint Paul and Minneapolis",
+"parishes": "186",
+"parishes_year_hint": "2017"
+},
+"church:rcc-us-diocese-of-crookston": {
+"wp_title": "Diocese of Crookston",
+"parishes": "67",
+"parishes_year_hint": "2006"
+},
+"church:rcc-us-diocese-of-duluth": {
+"wp_title": "Roman Catholic Diocese of Duluth",
+"parishes": "74",
+"parishes_year_hint": "2016"
+},
+"church:rcc-us-diocese-of-new-ulm": {
+"wp_title": "Diocese of New Ulm",
+"parishes": "55",
+"parishes_year_hint": "2024"
+},
+"church:rcc-us-diocese-of-saint-cloud": {
+"wp_title": "Diocese of Saint Cloud",
+"parishes": "135",
+"parishes_year_hint": "2010"
+},
+"church:rcc-us-diocese-of-winona-rochester": {
+"wp_title": "Diocese of Winona\u2013Rochester",
+"parishes": "98",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-diocese-of-biloxi": {
+"wp_title": "Diocese of Biloxi",
+"parishes": "43",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-diocese-of-jackson": {
+"wp_title": "Diocese of Jackson",
+"parishes": "74",
+"parishes_year_hint": "2013"
+},
+"church:rcc-us-maronite-eparchy-of-our-lady-of-lebanon-of-los-angeles": {
+"wp_title": "",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-archdiocese-of-saint-louis": {
+"wp_title": "Archdiocese of St. Louis",
+"parishes": "178",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-diocese-of-jefferson-city": {
+"wp_title": "Diocese of Jefferson City",
+"parishes": "92",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-diocese-of-kansas-city-saint-joseph": {
+"wp_title": "Diocese of Kansas City\u2013Saint Joseph",
+"parishes": "87",
+"parishes_year_hint": "2012"
+},
+"church:rcc-us-diocese-of-springfield-cape-girardeau": {
+"wp_title": "Diocese of Springfield\u2013Cape Girardeau",
+"parishes": "66",
+"parishes_year_hint": "2010"
+},
+"church:rcc-us-diocese-of-great-falls-billings": {
+"wp_title": "Diocese of Great Falls\u2013Billings",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-diocese-of-helena": {
+"wp_title": "Diocese of Helena",
+"parishes": "57",
+"parishes_year_hint": "2025"
+},
+"church:rcc-us-archdiocese-of-omaha": {
+"wp_title": "Archdiocese of Omaha",
+"parishes": "122",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-diocese-of-grand-island": {
+"wp_title": "Diocese of Grand Island",
+"parishes": "67",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-diocese-of-lincoln": {
+"wp_title": "Catholic Diocese of Lincoln",
+"parishes": "134",
+"parishes_year_hint": "2020"
+},
+"church:rcc-us-archdiocese-of-las-vegas": {
+"wp_title": "Archdiocese of Las Vegas",
+"parishes": "",
+"parishes_year_hint": "2018"
+},
+"church:rcc-us-diocese-of-reno": {
+"wp_title": "Diocese of Reno",
+"parishes": "",
+"parishes_year_hint": "2010"
+},
+"church:rcc-us-diocese-of-manchester": {
+"wp_title": "Diocese of Manchester, New Hampshire",
+"parishes": "",
+"parishes_year_hint": "2019"
+},
+"church:rcc-us-eparchy-of-passaic": {
+"wp_title": "Eparchy of Passaic",
+"parishes": "84",
+"parishes_year_hint": "2009"
+},
+"church:rcc-us-archdiocese-of-newark": {
+"wp_title": "Archdiocese of Newark",
+"parishes": "",
+"parishes_year_hint": "2016"
+},
+"church:rcc-us-diocese-of-camden": {
+"wp_title": "Diocese of Camden",
+"parishes": "62",
+"parishes_year_hint": "2020"
+},
+"church:rcc-us-diocese-of-metuchen": {
+"wp_title": "Diocese of Metuchen",
+"parishes": "90",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-diocese-of-paterson": {
+"wp_title": "Diocese of Paterson",
+"parishes": "",
+"parishes_year_hint": "2004"
+},
+"church:rcc-us-diocese-of-trenton": {
+"wp_title": "Diocese of Trenton",
+"parishes": "109",
+"parishes_year_hint": ""
+},
+"church:rcc-us-archdiocese-of-santa-fe": {
+"wp_title": "Archdiocese of Santa Fe",
+"parishes": "93",
+"parishes_year_hint": "2014"
+},
+"church:rcc-us-diocese-of-gallup": {
+"wp_title": "Diocese of Gallup",
+"parishes": "56",
+"parishes_year_hint": "2006"
+},
+"church:rcc-us-diocese-of-las-cruces": {
+"wp_title": "Diocese of Las Cruces",
+"parishes": "45",
+"parishes_year_hint": "2010"
+},
+"church:rcc-us-maronite-eparchy-of-saint-maron-of-brooklyn": {
+"wp_title": "Maronite Catholic Eparchy of Saint Maron of Brooklyn",
+"parishes": "34",
+"parishes_year_hint": "2017"
+},
+"church:rcc-us-syro-malankara-eparchy-of-saint-mary-queen-of-peace-in-usa-and-canada": {
+"wp_title": "",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-archdiocese-of-new-york": {
+"wp_title": "Archdiocese of New York",
+"parishes": "288",
+"parishes_year_hint": "2019"
+},
+"church:rcc-us-diocese-of-albany": {
+"wp_title": "Roman Catholic Diocese of Albany",
+"parishes": "129",
+"parishes_year_hint": "December 2012"
+},
+"church:rcc-us-diocese-of-brooklyn": {
+"wp_title": "Diocese of Brooklyn",
+"parishes": "185",
+"parishes_year_hint": "July 2017"
+},
+"church:rcc-us-diocese-of-buffalo": {
+"wp_title": "Diocese of Buffalo",
+"parishes": "161",
+"parishes_year_hint": "2018"
+},
+"church:rcc-us-diocese-of-ogdensburg": {
+"wp_title": "Diocese of Ogdensburg",
+"parishes": "84",
+"parishes_year_hint": "2020"
+},
+"church:rcc-us-diocese-of-rochester": {
+"wp_title": "Roman Catholic Diocese of Rochester",
+"parishes": "106",
+"parishes_year_hint": "2014"
+},
+"church:rcc-us-diocese-of-rockville-centre": {
+"wp_title": "Diocese of Rockville Centre",
+"parishes": "134",
+"parishes_year_hint": "2014"
+},
+"church:rcc-us-diocese-of-syracuse": {
+"wp_title": "Diocese of Syracuse",
+"parishes": "116",
+"parishes_year_hint": "2020"
+},
+"church:rcc-us-diocese-of-charlotte": {
+"wp_title": "Diocese of Charlotte",
+"parishes": "96",
+"parishes_year_hint": "Oct 2023"
+},
+"church:rcc-us-diocese-of-raleigh": {
+"wp_title": "Diocese of Raleigh",
+"parishes": "81",
+"parishes_year_hint": "2025"
+},
+"church:rcc-us-diocese-of-bismarck": {
+"wp_title": "Diocese of Bismarck",
+"parishes": "98",
+"parishes_year_hint": "2025"
+},
+"church:rcc-us-diocese-of-fargo": {
+"wp_title": "Diocese of Fargo",
+"parishes": "129",
+"parishes_year_hint": "2021"
+},
+"church:rcc-us-eparchy-of-parma": {
+"wp_title": "Eparchy of Parma",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-romanian-eparchy-of-saint-george-s-in-canton": {
+"wp_title": "",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-eparchy-of-saint-josaphat-in-parma": {
+"wp_title": "",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-archdiocese-of-cincinnati": {
+"wp_title": "Archdiocese of Cincinnati",
+"parishes": "214",
+"parishes_year_hint": "2013"
+},
+"church:rcc-us-diocese-of-cleveland": {
+"wp_title": "Diocese of Cleveland",
+"parishes": "185",
+"parishes_year_hint": "2019"
+},
+"church:rcc-us-diocese-of-columbus": {
+"wp_title": "Diocese of Columbus",
+"parishes": "81",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-diocese-of-steubenville": {
+"wp_title": "Diocese of Steubenville",
+"parishes": "50",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-diocese-of-toledo": {
+"wp_title": "Diocese of Toledo, Ohio",
+"parishes": "121",
+"parishes_year_hint": "2010"
+},
+"church:rcc-us-diocese-of-youngstown": {
+"wp_title": "Diocese of Youngstown",
+"parishes": "86",
+"parishes_year_hint": "2020"
+},
+"church:rcc-us-archdiocese-of-oklahoma-city": {
+"wp_title": "Archdiocese of Oklahoma City",
+"parishes": "",
+"parishes_year_hint": "2021"
+},
+"church:rcc-us-diocese-of-tulsa": {
+"wp_title": "Diocese of Tulsa",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-archdiocese-of-portland": {
+"wp_title": "Archdiocese of Portland in Oregon",
+"parishes": "124",
+"parishes_year_hint": "2016"
+},
+"church:rcc-us-diocese-of-baker": {
+"wp_title": "Diocese of Baker",
+"parishes": "31",
+"parishes_year_hint": "2012"
+},
+"church:rcc-us-archeparchy-of-pittsburgh": {
+"wp_title": "Byzantine Catholic Archeparchy of Pittsburgh",
+"parishes": "79",
+"parishes_year_hint": "2009"
+},
+"church:rcc-us-archeparchy-of-philadelphia": {
+"wp_title": "Ukrainian Catholic Archeparchy of Philadelphia",
+"parishes": "64",
+"parishes_year_hint": ""
+},
+"church:rcc-us-archdiocese-of-philadelphia": {
+"wp_title": "Archdiocese of Philadelphia",
+"parishes": "214",
+"parishes_year_hint": "2019"
+},
+"church:rcc-us-diocese-of-allentown": {
+"wp_title": "Diocese of Allentown",
+"parishes": "78",
+"parishes_year_hint": "2025"
+},
+"church:rcc-us-diocese-of-altoona-johnstown": {
+"wp_title": "Diocese of Altoona\u2013Johnstown",
+"parishes": "88",
+"parishes_year_hint": "2012"
+},
+"church:rcc-us-diocese-of-erie": {
+"wp_title": "Diocese of Erie",
+"parishes": "96",
+"parishes_year_hint": "2021"
+},
+"church:rcc-us-diocese-of-greensburg": {
+"wp_title": "Diocese of Greensburg",
+"parishes": "78",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-diocese-of-harrisburg": {
+"wp_title": "Roman Catholic Diocese of Harrisburg",
+"parishes": "89",
+"parishes_year_hint": "2020"
+},
+"church:rcc-us-diocese-of-pittsburgh": {
+"wp_title": "Roman Catholic Diocese of Pittsburgh",
+"parishes": "107",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-diocese-of-scranton": {
+"wp_title": "Diocese of Scranton",
+"parishes": "114",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-diocese-of-providence": {
+"wp_title": "Diocese of Providence",
+"parishes": "",
+"parishes_year_hint": "2018"
+},
+"church:rcc-us-diocese-of-charleston": {
+"wp_title": "Diocese of Charleston",
+"parishes": "",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-diocese-of-rapid-city": {
+"wp_title": "Diocese of Rapid City",
+"parishes": "88",
+"parishes_year_hint": "2010"
+},
+"church:rcc-us-diocese-of-sioux-falls": {
+"wp_title": "Diocese of Sioux Falls",
+"parishes": "150",
+"parishes_year_hint": "2010"
+},
+"church:rcc-us-diocese-of-knoxville": {
+"wp_title": "Diocese of Knoxville",
+"parishes": "",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-diocese-of-memphis": {
+"wp_title": "Roman Catholic Diocese of Memphis",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-diocese-of-nashville": {
+"wp_title": "Diocese of Nashville",
+"parishes": "61",
+"parishes_year_hint": "2025"
+},
+"church:rcc-us-archdiocese-of-galveston-houston": {
+"wp_title": "Archdiocese of Galveston\u2013Houston",
+"parishes": "146",
+"parishes_year_hint": "2022"
+},
+"church:rcc-us-archdiocese-of-san-antonio": {
+"wp_title": "Archdiocese of San Antonio",
+"parishes": "170",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-diocese-of-amarillo": {
+"wp_title": "Diocese of Amarillo",
+"parishes": "38",
+"parishes_year_hint": "2012"
+},
+"church:rcc-us-diocese-of-austin": {
+"wp_title": "Diocese of Austin",
+"parishes": "123",
+"parishes_year_hint": "2016"
+},
+"church:rcc-us-diocese-of-beaumont": {
+"wp_title": "Diocese of Beaumont",
+"parishes": "44",
+"parishes_year_hint": "2016"
+},
+"church:rcc-us-diocese-of-brownsville": {
+"wp_title": "Diocese of Brownsville",
+"parishes": "72",
+"parishes_year_hint": "2020"
+},
+"church:rcc-us-diocese-of-corpus-christi": {
+"wp_title": "Diocese of Corpus Christi",
+"parishes": "",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-diocese-of-dallas": {
+"wp_title": "Roman Catholic Diocese of Dallas",
+"parishes": "69",
+"parishes_year_hint": "2021"
+},
+"church:rcc-us-diocese-of-el-paso": {
+"wp_title": "Diocese of El Paso",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-diocese-of-fort-worth": {
+"wp_title": "Roman Catholic Diocese of Fort Worth",
+"parishes": "92",
+"parishes_year_hint": ""
+},
+"church:rcc-us-diocese-of-laredo": {
+"wp_title": "Diocese of Laredo",
+"parishes": "32",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-diocese-of-lubbock": {
+"wp_title": "Diocese of Lubbock",
+"parishes": "61",
+"parishes_year_hint": ""
+},
+"church:rcc-us-diocese-of-san-angelo": {
+"wp_title": "Diocese of San Angelo",
+"parishes": "",
+"parishes_year_hint": "2022"
+},
+"church:rcc-us-personal-ordinariate-of-chair-of-saint-peter": {
+"wp_title": "",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-diocese-of-tyler": {
+"wp_title": "Diocese of Tyler",
+"parishes": "",
+"parishes_year_hint": "2024"
+},
+"church:rcc-us-diocese-of-victoria": {
+"wp_title": "Diocese of Victoria",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-diocese-of-salt-lake-city": {
+"wp_title": "Diocese of Salt Lake City",
+"parishes": "48",
+"parishes_year_hint": "2020"
+},
+"church:rcc-us-diocese-of-burlington": {
+"wp_title": "Diocese of Burlington",
+"parishes": "74",
+"parishes_year_hint": "2015"
+},
+"church:rcc-us-diocese-of-saint-thomas-in-u-s-virgin-islands": {
+"wp_title": "",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-diocese-of-arlington": {
+"wp_title": "Diocese of Arlington",
+"parishes": "70",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-diocese-of-richmond": {
+"wp_title": "Diocese of Richmond",
+"parishes": "142",
+"parishes_year_hint": "2015"
+},
+"church:rcc-us-archdiocese-of-seattle": {
+"wp_title": "Archdiocese of Seattle",
+"parishes": "136",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-diocese-of-spokane": {
+"wp_title": "Roman Catholic Diocese of Spokane",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-diocese-of-yakima": {
+"wp_title": "Diocese of Yakima",
+"parishes": "39",
+"parishes_year_hint": "2022"
+},
+"church:rcc-us-archdiocese-for-military-services-usa": {
+"wp_title": "Archdiocese for the Military Services, USA",
+"parishes": "",
+"parishes_year_hint": ""
+},
+"church:rcc-us-archdiocese-of-washington": {
+"wp_title": "Archdiocese of Washington",
+"parishes": "139",
+"parishes_year_hint": "2023"
+},
+"church:rcc-us-diocese-of-wheeling-charleston": {
+"wp_title": "Diocese of Wheeling\u2013Charleston",
+"parishes": "91",
+"parishes_year_hint": "2018"
+},
+"church:rcc-us-archdiocese-of-milwaukee": {
+"wp_title": "Archdiocese of Milwaukee",
+"parishes": "204",
+"parishes_year_hint": "2013"
+},
+"church:rcc-us-diocese-of-green-bay": {
+"wp_title": "Diocese of Green Bay",
+"parishes": "169",
+"parishes_year_hint": "2006"
+},
+"church:rcc-us-diocese-of-la-crosse": {
+"wp_title": "Diocese of La Crosse",
+"parishes": "160",
+"parishes_year_hint": "2004"
+},
+"church:rcc-us-diocese-of-madison": {
+"wp_title": "Diocese of Madison",
+"parishes": "102",
+"parishes_year_hint": "2020"
+},
+"church:rcc-us-diocese-of-superior": {
+"wp_title": "Diocese of Superior",
+"parishes": "105",
+"parishes_year_hint": "2010"
+},
+"church:rcc-us-diocese-of-cheyenne": {
+"wp_title": "Diocese of Cheyenne",
+"parishes": "",
+"parishes_year_hint": ""
+}
+}

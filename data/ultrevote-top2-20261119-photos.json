@@ -1,0 +1,798 @@
+{
+ "source": "https://v3.ge0r9b.workers.dev/member-photos.json",
+ "build": "202611191529",
+ "retrieved": "2026-11-19",
+ "note": "License, credit, and source_url copied from the Ultrevote member photo record whose photo_url is this URL or the same Congress bioguide file at another size. Rows with no such record are absent; the shard says not recorded.",
+ "by_url": {
+  "https://unitedstates.github.io/images/congress/450x550/A000376.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/A000382.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/A000377.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/A000368.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/B001230.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/B001299.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/B001269.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/B001261.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://v3.ge0r9b.workers.dev/img/people/curtis-bashaw.jpg": {
+   "license": "CC0",
+   "credit": "Photo: Ghyuty17, CC0 (public domain dedication), via Wikimedia Commons File:Curtis_Bashaw_2024.jpg, cropped",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Curtis_Bashaw_2024.jpg"
+  },
+  "https://v3.ge0r9b.workers.dev/img/people/cheri-beasley.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "Staff of Rep. G. K. Butterfield (US government work), via Wikimedia Commons File:Cheri_Beasley_of_the_NC_Supreme_Court.jpg, cropped",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cheri_Beasley_of_the_NC_Supreme_Court.jpg"
+  },
+  "https://unitedstates.github.io/images/congress/original/B000287.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://v3.ge0r9b.workers.dev/img/people/brian-l-bengs.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Air Force (official portrait); Wikimedia Commons File:Brian_Bengs_Air_Force.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Brian_Bengs_Air_Force.jpg"
+  },
+  "https://unitedstates.github.io/images/congress/original/B001267.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/B001243.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/B001277.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/B000575.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://v3.ge0r9b.workers.dev/img/people/donald-c-bolduc.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Army (official portrait of Brig. Gen. Donald C. Bolduc); Wikimedia Commons File:BG_Donald_C._Bolduc.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:BG_Donald_C._Bolduc.jpg"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/B001288.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/B001236.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/B001310.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/B001319.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://v3.ge0r9b.workers.dev/img/people/sam-brown.jpg": {
+   "license": "public domain (released by the author under the Flickr Public Domain Mark)",
+   "credit": "Sam Brown for Nevada (Flickr); Wikimedia Commons File:Sam_Brown_Nevada_(cropped).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sam_Brown_Nevada_(cropped).jpg"
+  },
+  "https://unitedstates.github.io/images/congress/original/B000944.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/B001305.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/B001135.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/C000127.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://v3.ge0r9b.workers.dev/img/people/hung-cao.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Navy (official portrait of Under Secretary of the Navy Hung Cao); Wikimedia Commons File:Hung_Cao.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hung_Cao.jpg"
+  },
+  "https://unitedstates.github.io/images/congress/original/C001047.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/C000141.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/C000174.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/C001075.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/C001129.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/C001035.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/C001088.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/C001056.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/C001095.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/C001096.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/C000880.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/C001111.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/C001098.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/C001122.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/C001114.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/D000618.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/D000627.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/D000621.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/D000607.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/D000622.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/D000563.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://v3.ge0r9b.workers.dev/img/people/glenn-elliott.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "Office of U.S. Sen. Joe Manchin; Wikimedia Commons File:Glenn_Elliott_WV.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Glenn_Elliott_WV.jpg"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/E000295.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/F000062.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/F000479.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/F000463.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://v3.ge0r9b.workers.dev/img/people/michael-franken.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Navy (official portrait of Vice Adm. Michael T. Franken); Wikimedia Commons File:VICE_ADMIRAL_MICHAEL_T._FRANKEN.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:VICE_ADMIRAL_MICHAEL_T._FRANKEN.jpg"
+  },
+  "https://unitedstates.github.io/images/congress/original/G000574.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/G000562.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://v3.ge0r9b.workers.dev/img/people/steve-garvey.jpg": {
+   "license": "public domain (released by the author)",
+   "credit": "Phil Konstantin, released into the public domain by the author (PD-self), via Wikimedia Commons File:SteveGarveyByPhilKonstantin.jpg, cropped",
+   "source_url": "https://commons.wikimedia.org/wiki/File:SteveGarveyByPhilKonstantin.jpg"
+  },
+  "https://unitedstates.github.io/images/congress/original/G000584.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/G000555.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://v3.ge0r9b.workers.dev/img/people/caroline-gleich.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Navy photo by Samuel Wagner (221019-N-MW880-1342); Wikimedia Commons File:Caroline_Gleich_talks_to_sailors_aboard_George_H.W._Bush_(CVN_77)_(cropped).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Caroline_Gleich_talks_to_sailors_aboard_George_H.W._Bush_(CVN_77)_(cropped).jpg"
+  },
+  "https://v3.ge0r9b.workers.dev/img/people/darline-graham.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "Rosa Pineda, United States Senate; Wikimedia Commons File:Official_portrait_of_Darline_Graham,_member_of_the_United_States_Senate_from_South_Carolina_(2026).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Darline_Graham,_member_of_the_United_States_Senate_from_South_Carolina_(2026).jpg"
+  },
+  "https://unitedstates.github.io/images/congress/original/G000359.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/G000386.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/L000580.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/H001096.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/H000601.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/H001075.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/H001076.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/H001089.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/H001055.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/H001046.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/H001069.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/H001041.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/H000273.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/H001091.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/H001042.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/H001061.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://v3.ge0r9b.workers.dev/img/people/larry-hogan.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Department of State photo by Ron Przysucha (US government work), via Wikimedia Commons File:Secretary_Pompeo_Poses_for_a_Photo_with_Maryland_Gov._Hogan_Before_Delivering_Remarks_to_the_National_Governors_Association_2020_Winter_Meeting_(49506943598).jpg, cropped",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Secretary_Pompeo_Poses_for_a_Photo_with_Maryland_Gov._Hogan_Before_Delivering_Remarks_to_the_National_Governors_Association_2020_Winter_Meeting_(49506943598).jpg"
+  },
+  "https://unitedstates.github.io/images/congress/original/V000128.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/H001083.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/H001079.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/M001183.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/I000024.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/I000055.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/J000307.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://v3.ge0r9b.workers.dev/img/people/gloria-johnson.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "The White House (US government work), via Wikimedia Commons File:Gloria_Johnson_April_2023_(cropped).jpg, cropped",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gloria_Johnson_April_2023_(cropped).jpg"
+  },
+  "https://unitedstates.github.io/images/congress/original/J000293.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/J000300.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/K000383.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/C001083.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/C001070.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/J000312.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/K000384.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/K000377.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/K000393.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/K000394.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/K000360.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/K000368.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/K000367.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://v3.ge0r9b.workers.dev/img/people/lucas-kunce.jpg": {
+   "license": "CC0",
+   "credit": "Photo: Horizon Falling, CC0 (public domain dedication), via Wikimedia Commons File:Lucas_Kunce_(Machinists_Union_Rally)_(cropped).jpg, cropped",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lucas_Kunce_(Machinists_Union_Rally)_(cropped).jpg"
+  },
+  "https://unitedstates.github.io/images/congress/original/L000575.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/L000174.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/L000577.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/L000595.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://v3.ge0r9b.workers.dev/img/people/leora-r-levy.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Senate (office of Sen. Bob Menendez; still from her confirmation hearing video); Wikimedia Commons File:Leora_Levy_confirmation_hearing.png",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Leora_Levy_confirmation_hearing.png"
+  },
+  "https://unitedstates.github.io/images/congress/original/L000587.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/L000594.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/L000570.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/L000571.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/M000133.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/M001198.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/C001113.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/M000303.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/M001170.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/M000355.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/M001243.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://v3.ge0r9b.workers.dev/img/people/evan-mcmullin.jpg": {
+   "license": "CC0",
+   "credit": "Remember the dot, CC0 (public domain dedication), via Wikimedia Commons File:Evan_McMullin_2016-10-21_headshot.jpg, cropped",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Evan_McMullin_2016-10-21_headshot.jpg"
+  },
+  "https://unitedstates.github.io/images/congress/original/M001197.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/M000639.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/M001176.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/M001244.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/M001212.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/M000934.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/M001242.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/M001207.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/M001190.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/M001153.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/M001169.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/M001191.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/M001111.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/N000032.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/N000184.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/O000170.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/O000174.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://v3.ge0r9b.workers.dev/img/people/oz-mehmet.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Centers for Medicare & Medicaid Services (official CMS Administrator portrait, 2025; Wikimedia Commons File:CMS_Admin_Dr_Mehmet_Oz.png)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/P000145.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/P000603.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/P000588.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/P000612.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/P000595.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/P000598.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/P000449.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/R000122.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/R000578.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/R000586.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/R000618.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/R000584.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/B001303.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/R000572.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/R000615.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/R000608.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/R000103.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/R000305.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/R000605.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/R000595.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/R000577.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/S000030.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/S000033.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/S001197.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/S001194.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/S001150.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/S001228.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/S001227.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/S000148.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/S001217.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/S001184.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/S001181.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/S001232.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/S000320.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/S001207.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/S001191.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/S001208.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://v3.ge0r9b.workers.dev/img/people/tiffany-smiley.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "Office of U.S. Rep. Cathy McMorris Rodgers; Wikimedia Commons File:Tiffany_Smiley_GOP_Retreat_(cropped).jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tiffany_Smiley_GOP_Retreat_(cropped).jpg"
+  },
+  "https://unitedstates.github.io/images/congress/original/S001203.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/S001209.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/S000770.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/S001198.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/T000464.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/T000250.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/T000476.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/T000461.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/T000278.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://v3.ge0r9b.workers.dev/img/people/herschel-junior-walker.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Department of State (official portrait of Ambassador Herschel Walker); Wikimedia Commons File:United_States_Ambassador_to_the_Bahamas_Herschel_Junior_Walker.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:United_States_Ambassador_to_the_Bahamas_Herschel_Junior_Walker.jpg"
+  },
+  "https://unitedstates.github.io/images/congress/original/W000799.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/W000805.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/450x550/W000790.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/W000817.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/W000800.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/W000802.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/W000437.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/W000779.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/Y000064.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  },
+  "https://unitedstates.github.io/images/congress/original/Z000017.jpg": {
+   "license": "public domain (US government work)",
+   "credit": "U.S. Government Publishing Office (GPO Member Guide)"
+  }
+ }
+}

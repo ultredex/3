@@ -1,0 +1,98 @@
+diocese_id,diocese_name,expected_congregations,expected_source,found_parishes_and_missions,found_other_sites,found_total,coverage_pct
+church:tec-puerto-rico,Episcopal Diocese of Puerto Rico,56,https://extranet.generalconvention.org/staff/files/download/32588,5,0,5,8.9
+church:tec-navajoland,Episcopal Church in Navajoland,10,https://extranet.generalconvention.org/staff/files/download/32588,1,0,1,10.0
+church:tec-south-dakota,Episcopal Diocese of South Dakota,77,https://extranet.generalconvention.org/staff/files/download/32588,17,0,17,22.1
+church:tec-virgin-islands,Episcopal Diocese of Virgin Islands,13,https://extranet.generalconvention.org/staff/files/download/32588,3,0,3,23.1
+church:tec-eastern-oregon,Episcopal Diocese of Eastern Oregon,20,https://extranet.generalconvention.org/staff/files/download/32588,5,0,5,25.0
+church:tec-wyoming,Episcopal Diocese of Wyoming,45,https://extranet.generalconvention.org/staff/files/download/32588,13,3,16,28.9
+church:tec-nevada,Episcopal Diocese of Nevada,29,https://extranet.generalconvention.org/staff/files/download/32588,10,1,11,34.5
+church:tec-alaska,Episcopal Diocese of Alaska,46,https://extranet.generalconvention.org/staff/files/download/32588,16,0,16,34.8
+church:tec-north-dakota,Episcopal Diocese of North Dakota,19,https://extranet.generalconvention.org/staff/files/download/32588,7,0,7,36.8
+church:tec-delaware,Episcopal Diocese of Delaware,32,https://extranet.generalconvention.org/staff/files/download/32588,13,0,13,40.6
+church:tec-northwestern-pennsylvania,Episcopal Diocese of Northwestern Pennsylvania,32,https://extranet.generalconvention.org/staff/files/download/32588,14,0,14,43.8
+church:tec-lexington,Episcopal Diocese of Lexington,34,https://extranet.generalconvention.org/staff/files/download/32588,16,1,17,47.1
+church:tec-wisconsin,Episcopal Diocese of Wisconsin,99,https://extranet.generalconvention.org/staff/files/download/32588,47,2,49,47.5
+church:tec-indianapolis,Episcopal Diocese of Indianapolis,48,https://extranet.generalconvention.org/staff/files/download/32588,23,1,24,47.9
+church:tec-western-new-york,Episcopal Diocese of Western New York,56,https://extranet.generalconvention.org/staff/files/download/32588,28,1,29,50.0
+church:tec-colorado,Episcopal Diocese of Colorado,93,https://extranet.generalconvention.org/staff/files/download/32588,50,2,52,53.8
+church:tec-susquehanna,Episcopal Diocese of Susquehanna,61,https://extranet.generalconvention.org/staff/files/download/32588,33,0,33,54.1
+church:tec-western-north-carolina,Episcopal Diocese of Western North Carolina,60,https://extranet.generalconvention.org/staff/files/download/32588,33,2,35,55.0
+church:tec-idaho,Episcopal Diocese of Idaho,27,https://extranet.generalconvention.org/staff/files/download/32588,15,1,16,55.6
+church:tec-arizona,Episcopal Diocese of Arizona,58,https://extranet.generalconvention.org/staff/files/download/32588,33,1,34,56.9
+church:tec-southern-virginia,Episcopal Diocese of Southern Virginia,100,https://extranet.generalconvention.org/staff/files/download/32588,60,3,63,60.0
+church:tec-western-louisiana,Episcopal Diocese of Western Louisiana,42,https://extranet.generalconvention.org/staff/files/download/32588,26,1,27,61.9
+church:tec-kentucky,Episcopal Diocese of Kentucky,32,https://extranet.generalconvention.org/staff/files/download/32588,20,0,20,62.5
+church:tec-mississippi,Episcopal Diocese of Mississippi,80,https://extranet.generalconvention.org/staff/files/download/32588,51,2,53,63.8
+church:tec-northern-indiana,Episcopal Diocese of Northern Indiana,31,https://extranet.generalconvention.org/staff/files/download/32588,21,1,22,67.7
+church:tec-rochester,Episcopal Diocese of Rochester,48,https://extranet.generalconvention.org/staff/files/download/32588,33,0,33,68.8
+church:tec-massachusetts,Episcopal Diocese of Massachusetts,162,https://extranet.generalconvention.org/staff/files/download/32588,113,4,117,69.8
+church:tec-michigan,Episcopal Diocese of Michigan,70,https://extranet.generalconvention.org/staff/files/download/32588,49,0,49,70.0
+church:tec-rio-grande,Episcopal Diocese of Rio Grande,48,https://extranet.generalconvention.org/staff/files/download/32588,34,0,34,70.8
+church:tec-bethlehem,Episcopal Diocese of Bethlehem,56,https://extranet.generalconvention.org/staff/files/download/32588,40,0,40,71.4
+church:tec-alabama,Episcopal Diocese of Alabama,88,https://extranet.generalconvention.org/staff/files/download/32588,64,2,66,72.7
+church:tec-virginia,Episcopal Diocese of Virginia,179,https://extranet.generalconvention.org/staff/files/download/32588,132,3,135,73.7
+church:tec-new-york,Episcopal Diocese of New York,191,https://extranet.generalconvention.org/staff/files/download/32588,142,4,146,74.3
+church:tec-southeast-florida,Episcopal Diocese of Southeast Florida,74,https://extranet.generalconvention.org/staff/files/download/32588,55,1,56,74.3
+church:tec-central-gulf-coast,Episcopal Diocese of Central Gulf Coast,61,https://extranet.generalconvention.org/staff/files/download/32588,46,0,46,75.4
+church:tec-central-new-york,Episcopal Diocese of Central New York,78,https://extranet.generalconvention.org/staff/files/download/32588,59,0,59,75.6
+church:tec-tennessee,Episcopal Diocese of Tennessee,45,https://extranet.generalconvention.org/staff/files/download/32588,34,0,34,75.6
+church:tec-new-jersey,Episcopal Diocese of New Jersey,136,https://extranet.generalconvention.org/staff/files/download/32588,106,0,106,77.9
+church:tec-easton,Episcopal Diocese of Easton,38,https://extranet.generalconvention.org/staff/files/download/32588,30,1,31,78.9
+church:tec-long-island,Episcopal Diocese of Long Island,126,https://extranet.generalconvention.org/staff/files/download/32588,100,2,102,79.4
+church:tec-albany,Episcopal Diocese of Albany,102,https://extranet.generalconvention.org/staff/files/download/32588,82,2,84,80.4
+church:tec-connecticut,Episcopal Diocese of Connecticut,152,https://extranet.generalconvention.org/staff/files/download/32588,123,2,125,80.9
+church:tec-western-kansas,Episcopal Diocese of Western Kansas,21,https://extranet.generalconvention.org/staff/files/download/32588,17,0,17,81.0
+church:tec-arkansas,Episcopal Diocese of Arkansas,55,https://extranet.generalconvention.org/staff/files/download/32588,45,1,46,81.8
+church:tec-spokane,Episcopal Diocese of Spokane,33,https://extranet.generalconvention.org/staff/files/download/32588,27,1,28,81.8
+church:tec-springfield,Episcopal Diocese of Springfield,33,https://extranet.generalconvention.org/staff/files/download/32588,27,2,29,81.8
+church:tec-southwestern-virginia,Episcopal Diocese of Southwestern Virginia,50,https://extranet.generalconvention.org/staff/files/download/32588,41,0,41,82.0
+church:tec-western-massachusetts,Episcopal Diocese of Western Massachusetts,50,https://extranet.generalconvention.org/staff/files/download/32588,41,1,42,82.0
+church:tec-northern-california,Episcopal Diocese of Northern California,63,https://extranet.generalconvention.org/staff/files/download/32588,52,2,54,82.5
+church:tec-west-virginia,Episcopal Diocese of West Virginia,60,https://extranet.generalconvention.org/staff/files/download/32588,50,0,50,83.3
+church:tec-georgia,Episcopal Diocese of Georgia,67,https://extranet.generalconvention.org/staff/files/download/32588,57,1,58,85.1
+church:tec-west-tennessee,Episcopal Diocese of West Tennessee,29,https://extranet.generalconvention.org/staff/files/download/32588,25,1,26,86.2
+church:tec-western-oregon,Episcopal Diocese of Western Oregon,67,https://extranet.generalconvention.org/staff/files/download/32588,58,2,60,86.6
+church:tec-florida,Episcopal Diocese of Florida,66,https://extranet.generalconvention.org/staff/files/download/32588,58,3,61,87.9
+church:tec-los-angeles,Episcopal Diocese of Los Angeles,128,https://extranet.generalconvention.org/staff/files/download/32588,113,3,116,88.3
+church:tec-great-lakes,Episcopal Diocese of Great Lakes,97,https://extranet.generalconvention.org/staff/files/download/32588,86,0,86,88.7
+church:tec-newark,Episcopal Diocese of Newark,93,https://extranet.generalconvention.org/staff/files/download/32588,83,0,83,89.2
+church:tec-chicago,Episcopal Diocese of Chicago,120,https://extranet.generalconvention.org/staff/files/download/32588,108,0,108,90.0
+church:tec-nebraska,Episcopal Diocese of Nebraska,50,https://extranet.generalconvention.org/staff/files/download/32588,46,1,47,92.0
+church:tec-hawaii,Episcopal Diocese of Hawai'i,35,https://extranet.generalconvention.org/staff/files/download/32588,33,2,35,94.3
+church:tec-san-diego,Episcopal Diocese of San Diego,41,https://extranet.generalconvention.org/staff/files/download/32588,39,0,39,95.1
+church:tec-east-carolina,Episcopal Diocese of East Carolina,67,https://extranet.generalconvention.org/staff/files/download/32588,64,1,65,95.5
+church:tec-southern-ohio,Episcopal Diocese of Southern Ohio,71,https://extranet.generalconvention.org/staff/files/download/32588,68,1,69,95.8
+church:tec-new-hampshire,Episcopal Diocese of New Hampshire,41,https://extranet.generalconvention.org/staff/files/download/32588,40,0,40,97.6
+church:tec-southwest-florida,Episcopal Diocese of Southwest Florida,78,https://extranet.generalconvention.org/staff/files/download/32588,77,0,77,98.7
+church:tec-pittsburgh,Episcopal Diocese of Pittsburgh,33,https://extranet.generalconvention.org/staff/files/download/32588,33,0,33,100.0
+church:tec-upper-south-carolina,Episcopal Diocese of Upper South Carolina,59,https://extranet.generalconvention.org/staff/files/download/32588,60,0,60,101.7
+church:tec-north-carolina,Episcopal Diocese of North Carolina,106,https://extranet.generalconvention.org/staff/files/download/32588,109,4,113,102.8
+church:tec-missouri,Episcopal Diocese of Missouri,39,https://extranet.generalconvention.org/staff/files/download/32588,41,0,41,105.1
+church:tec-texas,Episcopal Diocese of Texas,165,https://extranet.generalconvention.org/staff/files/download/32588,174,2,176,105.5
+church:tec-east-tennessee,Episcopal Diocese of East Tennessee,46,https://extranet.generalconvention.org/staff/files/download/32588,49,0,49,106.5
+church:tec-iowa,Episcopal Diocese of Iowa,58,https://extranet.generalconvention.org/staff/files/download/32588,63,1,64,108.6
+church:tec-vermont,Episcopal Diocese of Vermont,45,https://extranet.generalconvention.org/staff/files/download/32588,49,2,51,108.9
+church:tec-ohio,Episcopal Diocese of Ohio,80,https://extranet.generalconvention.org/staff/files/download/32588,88,0,88,110.0
+church:tec-louisiana,Episcopal Diocese of Louisiana,47,https://extranet.generalconvention.org/staff/files/download/32588,52,1,53,110.6
+church:tec-kansas,Episcopal Diocese of Kansas,44,https://extranet.generalconvention.org/staff/files/download/32588,49,2,51,111.4
+church:tec-atlanta,Episcopal Diocese of Atlanta,91,https://extranet.generalconvention.org/staff/files/download/32588,103,3,106,113.2
+church:tec-central-florida,Episcopal Diocese of Central Florida,82,https://extranet.generalconvention.org/staff/files/download/32588,93,2,95,113.4
+church:tec-utah,Episcopal Diocese of Utah,22,https://extranet.generalconvention.org/staff/files/download/32588,25,0,25,113.6
+church:tec-northern-michigan,Episcopal Diocese of Northern Michigan,21,https://extranet.generalconvention.org/staff/files/download/32588,24,0,24,114.3
+church:tec-washington,Episcopal Diocese of Washington,85,https://extranet.generalconvention.org/staff/files/download/32588,98,5,103,115.3
+church:tec-west-missouri,Episcopal Diocese of West Missouri,47,https://extranet.generalconvention.org/staff/files/download/32588,55,1,56,117.0
+church:tec-west-texas,Episcopal Diocese of West Texas,86,https://extranet.generalconvention.org/staff/files/download/32588,101,1,102,117.4
+church:tec-maine,Episcopal Diocese of Maine,57,https://extranet.generalconvention.org/staff/files/download/32588,67,1,68,117.5
+church:tec-olympia,Episcopal Diocese of Olympia,90,https://extranet.generalconvention.org/staff/files/download/32588,108,0,108,120.0
+church:tec-oklahoma,Episcopal Diocese of Oklahoma,64,https://extranet.generalconvention.org/staff/files/download/32588,78,1,79,121.9
+church:tec-maryland,Episcopal Diocese of Maryland,100,https://extranet.generalconvention.org/staff/files/download/32588,132,1,133,132.0
+church:tec-el-camino-real,Episcopal Diocese of El Camino Real,40,https://extranet.generalconvention.org/staff/files/download/32588,53,0,53,132.5
+church:tec-dallas,Episcopal Diocese of Dallas,61,https://extranet.generalconvention.org/staff/files/download/32588,81,1,82,132.8
+church:tec-minnesota,Episcopal Diocese of Minnesota,89,https://extranet.generalconvention.org/staff/files/download/32588,119,0,119,133.7
+church:tec-pennsylvania,Episcopal Diocese of Pennsylvania,133,https://extranet.generalconvention.org/staff/files/download/32588,178,2,180,133.8
+church:tec-california,Episcopal Diocese of California,74,https://extranet.generalconvention.org/staff/files/download/32588,104,2,106,140.5
+church:tec-rhode-island,Episcopal Diocese of Rhode Island,52,https://extranet.generalconvention.org/staff/files/download/32588,75,2,77,144.2
+church:tec-montana,Episcopal Diocese of Montana,32,https://extranet.generalconvention.org/staff/files/download/32588,52,0,52,162.5
+church:tec-san-joaquin,Episcopal Diocese of San Joaquin,19,https://extranet.generalconvention.org/staff/files/download/32588,35,0,35,184.2
+church:tec-northwest-texas,Episcopal Diocese of Northwest Texas,25,https://extranet.generalconvention.org/staff/files/download/32588,53,0,53,212.0
+church:tec-south-carolina,Episcopal Diocese of South Carolina,31,https://extranet.generalconvention.org/staff/files/download/32588,66,2,68,212.9

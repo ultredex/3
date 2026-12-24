@@ -1,0 +1,781 @@
+{
+"church:tec-alabama": {
+"parishes": 88,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Alabama"
+]
+},
+"church:tec-alaska": {
+"parishes": 46,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Alaska"
+]
+},
+"church:tec-albany": {
+"parishes": 102,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Albany"
+]
+},
+"church:tec-arizona": {
+"parishes": 58,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Arizona"
+]
+},
+"church:tec-arkansas": {
+"parishes": 55,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Arkansas"
+]
+},
+"church:tec-atlanta": {
+"parishes": 91,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Atlanta"
+]
+},
+"church:tec-bethlehem": {
+"parishes": 56,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Bethlehem"
+]
+},
+"church:tec-california": {
+"parishes": 74,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"California"
+]
+},
+"church:tec-central-florida": {
+"parishes": 82,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Central Florida"
+]
+},
+"church:tec-central-gulf-coast": {
+"parishes": 61,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Central Gulf Coast"
+]
+},
+"church:tec-central-new-york": {
+"parishes": 78,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Central New York"
+]
+},
+"church:tec-chicago": {
+"parishes": 120,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Chicago"
+]
+},
+"church:tec-colorado": {
+"parishes": 93,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Colorado"
+]
+},
+"church:tec-connecticut": {
+"parishes": 152,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Connecticut"
+]
+},
+"church:tec-dallas": {
+"parishes": 61,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Dallas"
+]
+},
+"church:tec-delaware": {
+"parishes": 32,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Delaware"
+]
+},
+"church:tec-east-carolina": {
+"parishes": 67,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"East Carolina"
+]
+},
+"church:tec-east-tennessee": {
+"parishes": 46,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"East Tennessee"
+]
+},
+"church:tec-eastern-oregon": {
+"parishes": 20,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Eastern Oregon"
+]
+},
+"church:tec-easton": {
+"parishes": 38,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Easton"
+]
+},
+"church:tec-el-camino-real": {
+"parishes": 40,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"El Camino Real"
+]
+},
+"church:tec-florida": {
+"parishes": 66,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Florida"
+]
+},
+"church:tec-georgia": {
+"parishes": 67,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Georgia"
+]
+},
+"church:tec-great-lakes": {
+"parishes": 97,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Eastern Michigan",
+"Western Michigan"
+]
+},
+"church:tec-hawaii": {
+"parishes": 35,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Hawaii"
+]
+},
+"church:tec-idaho": {
+"parishes": 27,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Idaho"
+]
+},
+"church:tec-indianapolis": {
+"parishes": 48,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Indianapolis"
+]
+},
+"church:tec-iowa": {
+"parishes": 58,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Iowa"
+]
+},
+"church:tec-kansas": {
+"parishes": 44,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Kansas"
+]
+},
+"church:tec-kentucky": {
+"parishes": 32,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Kentucky"
+]
+},
+"church:tec-lexington": {
+"parishes": 34,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Lexington"
+]
+},
+"church:tec-long-island": {
+"parishes": 126,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Long Island"
+]
+},
+"church:tec-los-angeles": {
+"parishes": 128,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Los Angeles"
+]
+},
+"church:tec-louisiana": {
+"parishes": 47,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Louisiana"
+]
+},
+"church:tec-maine": {
+"parishes": 57,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Maine"
+]
+},
+"church:tec-maryland": {
+"parishes": 100,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Maryland"
+]
+},
+"church:tec-massachusetts": {
+"parishes": 162,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Massachusetts"
+]
+},
+"church:tec-michigan": {
+"parishes": 70,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Michigan"
+]
+},
+"church:tec-minnesota": {
+"parishes": 89,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Minnesota"
+]
+},
+"church:tec-mississippi": {
+"parishes": 80,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Mississippi"
+]
+},
+"church:tec-missouri": {
+"parishes": 39,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Missouri"
+]
+},
+"church:tec-montana": {
+"parishes": 32,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Montana"
+]
+},
+"church:tec-navajoland": {
+"parishes": 10,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Navajo Missions"
+]
+},
+"church:tec-nebraska": {
+"parishes": 50,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Nebraska"
+]
+},
+"church:tec-nevada": {
+"parishes": 29,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Nevada"
+]
+},
+"church:tec-new-hampshire": {
+"parishes": 41,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"New Hampshire"
+]
+},
+"church:tec-new-jersey": {
+"parishes": 136,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"New Jersey"
+]
+},
+"church:tec-new-york": {
+"parishes": 191,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"New York"
+]
+},
+"church:tec-newark": {
+"parishes": 93,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Newark"
+]
+},
+"church:tec-north-carolina": {
+"parishes": 106,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"North Carolina"
+]
+},
+"church:tec-north-dakota": {
+"parishes": 19,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"North Dakota"
+]
+},
+"church:tec-northern-california": {
+"parishes": 63,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Northern California"
+]
+},
+"church:tec-northern-indiana": {
+"parishes": 31,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Northern Indiana"
+]
+},
+"church:tec-northern-michigan": {
+"parishes": 21,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Northern Michigan"
+]
+},
+"church:tec-northwest-texas": {
+"parishes": 25,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Northwest Texas"
+]
+},
+"church:tec-northwestern-pennsylvania": {
+"parishes": 32,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Northwestern Pennsylvania"
+]
+},
+"church:tec-ohio": {
+"parishes": 80,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Ohio"
+]
+},
+"church:tec-oklahoma": {
+"parishes": 64,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Oklahoma"
+]
+},
+"church:tec-olympia": {
+"parishes": 90,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Olympia"
+]
+},
+"church:tec-pennsylvania": {
+"parishes": 133,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Pennsylvania"
+]
+},
+"church:tec-pittsburgh": {
+"parishes": 33,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Pittsburgh"
+]
+},
+"church:tec-puerto-rico": {
+"parishes": 56,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Puerto Rico"
+]
+},
+"church:tec-rhode-island": {
+"parishes": 52,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Rhode Island"
+]
+},
+"church:tec-rio-grande": {
+"parishes": 48,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Rio Grande"
+]
+},
+"church:tec-rochester": {
+"parishes": 48,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Rochester"
+]
+},
+"church:tec-san-diego": {
+"parishes": 41,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"San Diego"
+]
+},
+"church:tec-san-joaquin": {
+"parishes": 19,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"San Joaquin"
+]
+},
+"church:tec-south-carolina": {
+"parishes": 31,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"South Carolina"
+]
+},
+"church:tec-south-dakota": {
+"parishes": 77,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"South Dakota"
+]
+},
+"church:tec-southeast-florida": {
+"parishes": 74,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Southeast Florida"
+]
+},
+"church:tec-southern-ohio": {
+"parishes": 71,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Southern Ohio"
+]
+},
+"church:tec-southern-virginia": {
+"parishes": 100,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Southern Virginia"
+]
+},
+"church:tec-southwest-florida": {
+"parishes": 78,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Southwest Florida"
+]
+},
+"church:tec-southwestern-virginia": {
+"parishes": 50,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Southwestern Virginia"
+]
+},
+"church:tec-spokane": {
+"parishes": 33,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Spokane"
+]
+},
+"church:tec-springfield": {
+"parishes": 33,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Springfield"
+]
+},
+"church:tec-susquehanna": {
+"parishes": 61,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Central Pennsylvania"
+]
+},
+"church:tec-tennessee": {
+"parishes": 45,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Tennessee"
+]
+},
+"church:tec-texas": {
+"parishes": 165,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Texas"
+]
+},
+"church:tec-upper-south-carolina": {
+"parishes": 59,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Upper South Carolina"
+]
+},
+"church:tec-utah": {
+"parishes": 22,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Utah"
+]
+},
+"church:tec-vermont": {
+"parishes": 45,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Vermont"
+]
+},
+"church:tec-virgin-islands": {
+"parishes": 13,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Virgin Islands"
+]
+},
+"church:tec-virginia": {
+"parishes": 179,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Virginia"
+]
+},
+"church:tec-washington": {
+"parishes": 85,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Washington"
+]
+},
+"church:tec-west-missouri": {
+"parishes": 47,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"West Missouri"
+]
+},
+"church:tec-west-tennessee": {
+"parishes": 29,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"West Tennessee"
+]
+},
+"church:tec-west-texas": {
+"parishes": 86,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"West Texas"
+]
+},
+"church:tec-west-virginia": {
+"parishes": 60,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"West Virginia"
+]
+},
+"church:tec-western-kansas": {
+"parishes": 21,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Western Kansas"
+]
+},
+"church:tec-western-louisiana": {
+"parishes": 42,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Western Louisiana"
+]
+},
+"church:tec-western-massachusetts": {
+"parishes": 50,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Western Massachusetts"
+]
+},
+"church:tec-western-new-york": {
+"parishes": 56,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Western New York"
+]
+},
+"church:tec-western-north-carolina": {
+"parishes": 60,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Western North Carolina"
+]
+},
+"church:tec-western-oregon": {
+"parishes": 67,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Oregon"
+]
+},
+"church:tec-wisconsin": {
+"parishes": 99,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Eau Claire",
+"Fond du Lac",
+"Milwaukee"
+]
+},
+"church:tec-wyoming": {
+"parishes": 45,
+"source": "TEC Office of the General Convention, Table of Statistics from 2023 Parochial Reports (open parishes & missions)",
+"source_url": "https://extranet.generalconvention.org/staff/files/download/32588",
+"table_rows": [
+"Wyoming"
+]
+}
+}

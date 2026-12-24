@@ -1,0 +1,59 @@
+node_modules/
+dist/
+.venv/
+.env
+.env.*
+.neon
+*.dump
+*.sql.gz
+*.db
+*.sqlite
+backups/
+raw/
+cache/
+work/
+staging/
+*.pmtiles
+*.pmtiles.r.json
+*.pmtiles.r/
+deploy/stage/
+deploy/stage-*/
+app/public/data/
+app/public/**/*.br
+app/public/*.gz
+app/public/lib/*.gz
+*credentials*
+*.pem
+*.key
+app/qa/**/*.png
+app/qa/**/*.tsv
+app/public/packs/parishes.*.json
+
+# State silhouettes. Built by app/tools/build_state_shapes.mjs onto the deploy stage.
+app/public/img/shapes/*.svg
+
+# dex267 candidate photos. Fetched at deploy from the cand-photos.json pins.
+app/public/img/cand/
+
+# Europe ADM packs are built into the ultredex-geo sidecar. Not the ultredex Worker.
+geo-worker/public/wadm-2026/geo/
+geo-worker/public/wadm-2026/wadm/index.*.json
+
+# Municipal government county-subdivision ids. Built by app/tools/build_muni_gov.py.
+app/public/muni-gov/
+
+# ZIP1/ZIP2 outlines. Built by tools/postal/build_zip_tiers.py. Not committed.
+app/public/geo/uszip*.json.gz
+
+# Fetched ZCTA pin (ge0r9b/v3 v3/app/public/data/uszcta.js). Not committed.
+data/postal/cache/
+
+# Dissolved dates and county directory counts. export_snapshot.py writes this;
+# deploy/prepare-worker-assets.sh rebuilds it onto the stage from the snapshot.
+app/public/valid-to.json
+
+# Minified boot bundles. app/tools/minify_boot.mjs writes them into the deploy
+# stage, and --local writes gitignored copies here for tests. Not committed.
+app/public/app.dex300.*.js
+app/public/app.dex256.*.css
+app/public/wadm.dex279.*.js

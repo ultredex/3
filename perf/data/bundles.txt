@@ -1,0 +1,12 @@
+app.dex249.0b65d3348cc019a22930f84db3af5f07.js raw=372531 gz9=127298 br11=0 wire_br=123105
+app.dex232.72057700c5e9861b2d0bccec07e6df8b.css raw=81664 gz9=18370 br11=0 wire_br=19321
+lib/leaflet.js raw=147552 gz9=42360 br11=0 wire_br=44178
+lib/leaflet.css raw=14806 gz9=3538 br11=0 wire_br=3627
+listpts.js raw=11167 gz9=4904 br11=0 wire_br=5095
+uv-usstates.js raw=121551 gz9=46546 br11=0 wire_br=47617
+wadm.dex197.2b5633602ded138e38de1dc21a97cc75.js raw=9596 gz9=3869 br11=0 wire_br=3965
+snap/udx046/search/dex.cd72a872.json raw=4130738 gz9=297199 br11=0 wire_br=346107
+snap/udx046/search/people.0b756bf2.json raw=499460 gz9=66167 br11=0 wire_br=72107
+snap/udx046/geo-index.501575c8.counties.json raw=272196 gz9=77231 br11=0 wire_br=80614
+valid-to.json raw=187813 gz9=37598 br11=0 wire_br=36938
+snap/udx046/lp/35e4df14/nat.json raw=202617 gz9=43577 br11=0 wire_br=44414

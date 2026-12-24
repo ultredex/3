@@ -1,0 +1,74 @@
+{
+ "old": "udx030",
+ "new": "udx032",
+ "identical": 973,
+ "changed": 55,
+ "binary_changed": [],
+ "only_old": [],
+ "only_new": [],
+ "non_string_differences": [
+  [
+   "p/4c.json",
+   [
+    "wikidata:Q112144357",
+    "map",
+    "points_raw"
+   ],
+   "key only in new"
+  ],
+  [
+   "p/59.json",
+   [
+    "wikidata:Q5254663",
+    "map",
+    "points_raw"
+   ],
+   "key only in new"
+  ],
+  [
+   "p/d0.json",
+   [
+    "wikidata:Q19903424",
+    "map",
+    "points_raw"
+   ],
+   "key only in new"
+  ],
+  [
+   "manifest.json",
+   [
+    "name_ws",
+    "point_labels"
+   ],
+   "key only in new"
+  ]
+ ],
+ "string_changes": [
+  {
+   "old": "Delta Hotels by Marriott  Xi’an",
+   "new": "Delta Hotels by Marriott Xi’an",
+   "values": 1
+  },
+  {
+   "old": "ST. LOUIS PARK  (+Wines & Spirits)",
+   "new": "ST. LOUIS PARK (+Wines & Spirits)",
+   "values": 1
+  },
+  {
+   "old": "Tempo by Hilton  Nashville Midtown",
+   "new": "Tempo by Hilton Nashville Midtown",
+   "values": 1
+  },
+  {
+   "old": "review/udx030-brand-country.csv",
+   "new": "review/udx032-brand-country.csv",
+   "values": 1
+  }
+ ],
+ "string_changes_by_file": {
+  "manifest.json": 1,
+  "p/4c.json": 1,
+  "p/59.json": 1,
+  "p/d0.json": 1
+ }
+}

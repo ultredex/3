@@ -1,0 +1,134 @@
+{
+ "old": "udx018",
+ "new": "udx019",
+ "identical": 920,
+ "changed": 106,
+ "binary_changed": [],
+ "only_old": [],
+ "only_new": [
+  "tiles/world/world_countries_lsib11_4.pmtiles",
+  "world/countries.json.gz"
+ ],
+ "non_string_differences": [
+  [
+   "geo-index.json",
+   [
+    "default",
+    "alias"
+   ],
+   "key only in new"
+  ],
+  [
+   "p/4e.json",
+   [
+    "nation:us"
+   ],
+   "key only in old"
+  ],
+  [
+   "p/ee.json",
+   [
+    "country:us"
+   ],
+   "key only in new"
+  ],
+  [
+   "search/dex.json",
+   [
+    956,
+    "al"
+   ],
+   "list length 0 -> 1"
+  ],
+  [
+   "manifest.json",
+   [
+    "id_alias_exact"
+   ],
+   "key only in new"
+  ],
+  [
+   "manifest.json",
+   [
+    "lazy_muni",
+    "world"
+   ],
+   "key only in new"
+  ],
+  [
+   "manifest.json",
+   [
+    "world"
+   ],
+   "key only in new"
+  ],
+  [
+   "manifest.json",
+   [
+    "default_geo",
+    "alias"
+   ],
+   "key only in new"
+  ]
+ ],
+ "string_changes": [
+  {
+   "old": "nation:us",
+   "new": "country:us",
+   "values": 57
+  }
+ ],
+ "string_changes_by_file": {
+  "geo-index.json": 2,
+  "manifest.json": 1,
+  "p/02.json": 1,
+  "p/03.json": 1,
+  "p/06.json": 1,
+  "p/0c.json": 1,
+  "p/11.json": 1,
+  "p/14.json": 1,
+  "p/1d.json": 1,
+  "p/1e.json": 1,
+  "p/27.json": 1,
+  "p/2c.json": 2,
+  "p/35.json": 1,
+  "p/3a.json": 1,
+  "p/3e.json": 1,
+  "p/4d.json": 1,
+  "p/51.json": 1,
+  "p/54.json": 1,
+  "p/5a.json": 1,
+  "p/5f.json": 1,
+  "p/61.json": 2,
+  "p/6a.json": 1,
+  "p/6b.json": 1,
+  "p/72.json": 1,
+  "p/75.json": 1,
+  "p/79.json": 1,
+  "p/7c.json": 2,
+  "p/80.json": 1,
+  "p/81.json": 1,
+  "p/84.json": 1,
+  "p/8d.json": 1,
+  "p/8e.json": 1,
+  "p/94.json": 2,
+  "p/96.json": 1,
+  "p/9a.json": 1,
+  "p/9f.json": 1,
+  "p/a3.json": 1,
+  "p/aa.json": 1,
+  "p/af.json": 1,
+  "p/b2.json": 1,
+  "p/b3.json": 1,
+  "p/bd.json": 1,
+  "p/c5.json": 2,
+  "p/ca.json": 1,
+  "p/d0.json": 1,
+  "p/d1.json": 1,
+  "p/d5.json": 1,
+  "p/f1.json": 1,
+  "p/f6.json": 1,
+  "p/f9.json": 1,
+  "search/dex.json": 1
+ }
+}

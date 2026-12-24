@@ -1,0 +1,2359 @@
+{
+ "old": "udx020",
+ "new": "udx022",
+ "identical": 952,
+ "changed": 76,
+ "binary_changed": [],
+ "only_old": [],
+ "only_new": [],
+ "non_string_differences": [
+  [
+   "ca/ca-ab.json.gz",
+   [
+    "rows",
+    1,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-ab.json.gz",
+   [
+    "rows",
+    2,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-ab.json.gz",
+   [
+    "rows",
+    3,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-ab.json.gz",
+   [
+    "rows",
+    4,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-ab.json.gz",
+   [
+    "rows",
+    5,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-ab.json.gz",
+   [
+    "rows",
+    6,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-ab.json.gz",
+   [
+    "rows",
+    7,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-ab.json.gz",
+   [
+    "rows",
+    8,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-ab.json.gz",
+   [
+    "rows",
+    9,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-mb.json.gz",
+   [
+    "rows",
+    1,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-mb.json.gz",
+   [
+    "rows",
+    2,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-mb.json.gz",
+   [
+    "rows",
+    3,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-mb.json.gz",
+   [
+    "rows",
+    4,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-mb.json.gz",
+   [
+    "rows",
+    5,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-mb.json.gz",
+   [
+    "rows",
+    6,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-mb.json.gz",
+   [
+    "rows",
+    7,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-mb.json.gz",
+   [
+    "rows",
+    8,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-mb.json.gz",
+   [
+    "rows",
+    9,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-mb.json.gz",
+   [
+    "rows",
+    36,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    1,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    2,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    3,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    4,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    5,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    6,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    7,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    8,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    9,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    12,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    16,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    23,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    31,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    33,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    37,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    40,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    49,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    51,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    55,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    60,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    64,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    68,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    72,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    75,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    77,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    78,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    83,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    85,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    92,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    106,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    107,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    110,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    112,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    118,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    123,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    127,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    129,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    131,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    139,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    140,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    142,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    147,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    149,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    153,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    157,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    158,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    161,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    165,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    166,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    169,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    170,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    171,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    173,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    179,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    183,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    184,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    188,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    191,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    196,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    199,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    209,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    211,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    215,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    223,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    225,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    226,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    227,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    229,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    232,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    236,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    240,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    241,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    245,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    252,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    258,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    260,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    264,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    267,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    270,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    272,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    276,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    281,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    285,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    289,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    294,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    301,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    303,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    309,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    322,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    326,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    337,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    345,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    351,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-nl.json.gz",
+   [
+    "rows",
+    353,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-sk.json.gz",
+   [
+    "rows",
+    1,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-sk.json.gz",
+   [
+    "rows",
+    2,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-sk.json.gz",
+   [
+    "rows",
+    3,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-sk.json.gz",
+   [
+    "rows",
+    4,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-sk.json.gz",
+   [
+    "rows",
+    5,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-sk.json.gz",
+   [
+    "rows",
+    6,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-sk.json.gz",
+   [
+    "rows",
+    7,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-sk.json.gz",
+   [
+    "rows",
+    8,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/ca-sk.json.gz",
+   [
+    "rows",
+    9,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    0,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    1,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    2,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    3,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    4,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    5,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    6,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    7,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    8,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    194,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    195,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    196,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    197,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    198,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    199,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    200,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    201,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    202,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    217,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    218,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    219,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    220,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    221,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    222,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    223,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    224,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    225,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    235,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    236,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    237,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    238,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    239,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    240,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    241,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    242,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "ca/geo-index.json",
+   [
+    "cd",
+    243,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "p/08.json",
+   [
+    "ipeds:212276",
+    "relations",
+    0,
+    "name_raw"
+   ],
+   "key only in new"
+  ],
+  [
+   "p/26.json",
+   [
+    "cd119:3616",
+    "people",
+    2,
+    "name_raw"
+   ],
+   "key only in new"
+  ],
+  [
+   "p/34.json",
+   [
+    "ipeds:212294",
+    "relations",
+    0,
+    "name_raw"
+   ],
+   "key only in new"
+  ],
+  [
+   "p/3f.json",
+   [
+    "fec:H6MI08262",
+    "name_raw"
+   ],
+   "key only in new"
+  ],
+  [
+   "p/4b.json",
+   [
+    "ipeds:210711",
+    "name_raw"
+   ],
+   "key only in new"
+  ],
+  [
+   "p/56.json",
+   [
+    "fec:H8KS04120",
+    "name_raw"
+   ],
+   "key only in new"
+  ],
+  [
+   "p/7d.json",
+   [
+    "ipeds:430227",
+    "relations",
+    0,
+    "name_raw"
+   ],
+   "key only in new"
+  ],
+  [
+   "p/95.json",
+   [
+    "ipeds:458830",
+    "relations",
+    0,
+    "name_raw"
+   ],
+   "key only in new"
+  ],
+  [
+   "p/b6.json",
+   [
+    "cd118:3616",
+    "people",
+    2,
+    "name_raw"
+   ],
+   "key only in new"
+  ],
+  [
+   "p/b7.json",
+   [
+    "ipeds:212328",
+    "name_raw"
+   ],
+   "key only in new"
+  ],
+  [
+   "p/c9.json",
+   [
+    "ipeds:444307",
+    "relations",
+    0,
+    "name_raw"
+   ],
+   "key only in new"
+  ],
+  [
+   "p/e1.json",
+   [
+    "fec:H2NY16115",
+    "name_raw"
+   ],
+   "key only in new"
+  ],
+  [
+   "p/e3.json",
+   [
+    "fec:H6OH08331",
+    "name_raw"
+   ],
+   "key only in new"
+  ],
+  [
+   "p/ed.json",
+   [
+    "fec:H4FL17037",
+    "name_raw"
+   ],
+   "key only in new"
+  ],
+  [
+   "p/f4.json",
+   [
+    "fec:H8VT01065",
+    "name_raw"
+   ],
+   "key only in new"
+  ],
+  [
+   "search/dex.json",
+   [
+    7106,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "search/dex.json",
+   [
+    7277,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "search/people.json",
+   [
+    765,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "search/people.json",
+   [
+    862,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "search/people.json",
+   [
+    879,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "search/people.json",
+   [
+    2456,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "search/people.json",
+   [
+    2631,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "search/people.json",
+   [
+    2689,
+    "nr"
+   ],
+   "key only in new"
+  ],
+  [
+   "manifest.json",
+   [
+    "name_ws"
+   ],
+   "key only in new"
+  ]
+ ],
+ "string_changes": [
+  {
+   "old": "Allen  # Ellison",
+   "new": "Allen # Ellison",
+   "values": 2
+  },
+  {
+   "old": "Anya  # Tynio",
+   "new": "Anya # Tynio",
+   "values": 2
+  },
+  {
+   "old": "Division No.  1",
+   "new": "Division No. 1",
+   "values": 8
+  },
+  {
+   "old": "Division No.  1, AB",
+   "new": "Division No. 1, AB",
+   "values": 6
+  },
+  {
+   "old": "Division No.  1, MB",
+   "new": "Division No. 1, MB",
+   "values": 13
+  },
+  {
+   "old": "Division No.  1, NL",
+   "new": "Division No. 1, NL",
+   "values": 95
+  },
+  {
+   "old": "Division No.  1, SK",
+   "new": "Division No. 1, SK",
+   "values": 57
+  },
+  {
+   "old": "Division No.  1, Subd. A",
+   "new": "Division No. 1, Subd. A",
+   "values": 1
+  },
+  {
+   "old": "Division No.  1, Subd. B",
+   "new": "Division No. 1, Subd. B",
+   "values": 1
+  },
+  {
+   "old": "Division No.  1, Subd. C",
+   "new": "Division No. 1, Subd. C",
+   "values": 1
+  },
+  {
+   "old": "Division No.  1, Subd. D",
+   "new": "Division No. 1, Subd. D",
+   "values": 1
+  },
+  {
+   "old": "Division No.  1, Subd. E",
+   "new": "Division No. 1, Subd. E",
+   "values": 1
+  },
+  {
+   "old": "Division No.  1, Subd. F",
+   "new": "Division No. 1, Subd. F",
+   "values": 1
+  },
+  {
+   "old": "Division No.  1, Subd. G",
+   "new": "Division No. 1, Subd. G",
+   "values": 1
+  },
+  {
+   "old": "Division No.  1, Subd. H",
+   "new": "Division No. 1, Subd. H",
+   "values": 1
+  },
+  {
+   "old": "Division No.  1, Subd. I",
+   "new": "Division No. 1, Subd. I",
+   "values": 1
+  },
+  {
+   "old": "Division No.  1, Subd. J",
+   "new": "Division No. 1, Subd. J",
+   "values": 1
+  },
+  {
+   "old": "Division No.  1, Subd. K",
+   "new": "Division No. 1, Subd. K",
+   "values": 1
+  },
+  {
+   "old": "Division No.  1, Subd. L",
+   "new": "Division No. 1, Subd. L",
+   "values": 1
+  },
+  {
+   "old": "Division No.  1, Subd. M",
+   "new": "Division No. 1, Subd. M",
+   "values": 1
+  },
+  {
+   "old": "Division No.  1, Subd. N",
+   "new": "Division No. 1, Subd. N",
+   "values": 1
+  },
+  {
+   "old": "Division No.  1, Subd. O",
+   "new": "Division No. 1, Subd. O",
+   "values": 1
+  },
+  {
+   "old": "Division No.  1, Subd. R",
+   "new": "Division No. 1, Subd. R",
+   "values": 1
+  },
+  {
+   "old": "Division No.  1, Subd. U",
+   "new": "Division No. 1, Subd. U",
+   "values": 1
+  },
+  {
+   "old": "Division No.  1, Subd. V",
+   "new": "Division No. 1, Subd. V",
+   "values": 1
+  },
+  {
+   "old": "Division No.  1, Subd. W",
+   "new": "Division No. 1, Subd. W",
+   "values": 1
+  },
+  {
+   "old": "Division No.  1, Subd. X",
+   "new": "Division No. 1, Subd. X",
+   "values": 1
+  },
+  {
+   "old": "Division No.  1, Subd. Y",
+   "new": "Division No. 1, Subd. Y",
+   "values": 1
+  },
+  {
+   "old": "Division No.  1, Unorganized",
+   "new": "Division No. 1, Unorganized",
+   "values": 1
+  },
+  {
+   "old": "Division No.  2",
+   "new": "Division No. 2",
+   "values": 8
+  },
+  {
+   "old": "Division No.  2, AB",
+   "new": "Division No. 2, AB",
+   "values": 22
+  },
+  {
+   "old": "Division No.  2, MB",
+   "new": "Division No. 2, MB",
+   "values": 13
+  },
+  {
+   "old": "Division No.  2, NL",
+   "new": "Division No. 2, NL",
+   "values": 35
+  },
+  {
+   "old": "Division No.  2, SK",
+   "new": "Division No. 2, SK",
+   "values": 41
+  },
+  {
+   "old": "Division No.  2, Subd. C",
+   "new": "Division No. 2, Subd. C",
+   "values": 1
+  },
+  {
+   "old": "Division No.  2, Subd. D",
+   "new": "Division No. 2, Subd. D",
+   "values": 1
+  },
+  {
+   "old": "Division No.  2, Subd. E",
+   "new": "Division No. 2, Subd. E",
+   "values": 1
+  },
+  {
+   "old": "Division No.  2, Subd. F",
+   "new": "Division No. 2, Subd. F",
+   "values": 1
+  },
+  {
+   "old": "Division No.  2, Subd. G",
+   "new": "Division No. 2, Subd. G",
+   "values": 1
+  },
+  {
+   "old": "Division No.  2, Subd. H",
+   "new": "Division No. 2, Subd. H",
+   "values": 1
+  },
+  {
+   "old": "Division No.  2, Subd. I",
+   "new": "Division No. 2, Subd. I",
+   "values": 1
+  },
+  {
+   "old": "Division No.  2, Subd. J",
+   "new": "Division No. 2, Subd. J",
+   "values": 1
+  },
+  {
+   "old": "Division No.  2, Subd. K",
+   "new": "Division No. 2, Subd. K",
+   "values": 1
+  },
+  {
+   "old": "Division No.  2, Subd. L",
+   "new": "Division No. 2, Subd. L",
+   "values": 1
+  },
+  {
+   "old": "Division No.  3",
+   "new": "Division No. 3",
+   "values": 8
+  },
+  {
+   "old": "Division No.  3, AB",
+   "new": "Division No. 3, AB",
+   "values": 18
+  },
+  {
+   "old": "Division No.  3, MB",
+   "new": "Division No. 3, MB",
+   "values": 12
+  },
+  {
+   "old": "Division No.  3, NL",
+   "new": "Division No. 3, NL",
+   "values": 27
+  },
+  {
+   "old": "Division No.  3, SK",
+   "new": "Division No. 3, SK",
+   "values": 35
+  },
+  {
+   "old": "Division No.  3, Subd. A",
+   "new": "Division No. 3, Subd. A",
+   "values": 1
+  },
+  {
+   "old": "Division No.  3, Subd. B",
+   "new": "Division No. 3, Subd. B",
+   "values": 1
+  },
+  {
+   "old": "Division No.  3, Subd. C",
+   "new": "Division No. 3, Subd. C",
+   "values": 1
+  },
+  {
+   "old": "Division No.  3, Subd. D",
+   "new": "Division No. 3, Subd. D",
+   "values": 1
+  },
+  {
+   "old": "Division No.  3, Subd. E",
+   "new": "Division No. 3, Subd. E",
+   "values": 1
+  },
+  {
+   "old": "Division No.  3, Subd. F",
+   "new": "Division No. 3, Subd. F",
+   "values": 1
+  },
+  {
+   "old": "Division No.  3, Subd. H",
+   "new": "Division No. 3, Subd. H",
+   "values": 1
+  },
+  {
+   "old": "Division No.  3, Subd. I",
+   "new": "Division No. 3, Subd. I",
+   "values": 1
+  },
+  {
+   "old": "Division No.  3, Subd. J",
+   "new": "Division No. 3, Subd. J",
+   "values": 1
+  },
+  {
+   "old": "Division No.  4",
+   "new": "Division No. 4",
+   "values": 8
+  },
+  {
+   "old": "Division No.  4, AB",
+   "new": "Division No. 4, AB",
+   "values": 10
+  },
+  {
+   "old": "Division No.  4, MB",
+   "new": "Division No. 4, MB",
+   "values": 6
+  },
+  {
+   "old": "Division No.  4, NL",
+   "new": "Division No. 4, NL",
+   "values": 14
+  },
+  {
+   "old": "Division No.  4, SK",
+   "new": "Division No. 4, SK",
+   "values": 23
+  },
+  {
+   "old": "Division No.  4, Subd. A",
+   "new": "Division No. 4, Subd. A",
+   "values": 1
+  },
+  {
+   "old": "Division No.  4, Subd. B",
+   "new": "Division No. 4, Subd. B",
+   "values": 1
+  },
+  {
+   "old": "Division No.  4, Subd. C",
+   "new": "Division No. 4, Subd. C",
+   "values": 1
+  },
+  {
+   "old": "Division No.  4, Subd. D",
+   "new": "Division No. 4, Subd. D",
+   "values": 1
+  },
+  {
+   "old": "Division No.  4, Subd. E",
+   "new": "Division No. 4, Subd. E",
+   "values": 1
+  },
+  {
+   "old": "Division No.  5",
+   "new": "Division No. 5",
+   "values": 8
+  },
+  {
+   "old": "Division No.  5, AB",
+   "new": "Division No. 5, AB",
+   "values": 24
+  },
+  {
+   "old": "Division No.  5, MB",
+   "new": "Division No. 5, MB",
+   "values": 8
+  },
+  {
+   "old": "Division No.  5, NL",
+   "new": "Division No. 5, NL",
+   "values": 26
+  },
+  {
+   "old": "Division No.  5, SK",
+   "new": "Division No. 5, SK",
+   "values": 67
+  },
+  {
+   "old": "Division No.  5, Subd. A",
+   "new": "Division No. 5, Subd. A",
+   "values": 1
+  },
+  {
+   "old": "Division No.  5, Subd. C",
+   "new": "Division No. 5, Subd. C",
+   "values": 1
+  },
+  {
+   "old": "Division No.  5, Subd. D",
+   "new": "Division No. 5, Subd. D",
+   "values": 1
+  },
+  {
+   "old": "Division No.  5, Subd. E",
+   "new": "Division No. 5, Subd. E",
+   "values": 1
+  },
+  {
+   "old": "Division No.  5, Subd. F",
+   "new": "Division No. 5, Subd. F",
+   "values": 1
+  },
+  {
+   "old": "Division No.  5, Subd. G",
+   "new": "Division No. 5, Subd. G",
+   "values": 1
+  },
+  {
+   "old": "Division No.  6",
+   "new": "Division No. 6",
+   "values": 8
+  },
+  {
+   "old": "Division No.  6, AB",
+   "new": "Division No. 6, AB",
+   "values": 22
+  },
+  {
+   "old": "Division No.  6, MB",
+   "new": "Division No. 6, MB",
+   "values": 6
+  },
+  {
+   "old": "Division No.  6, NL",
+   "new": "Division No. 6, NL",
+   "values": 16
+  },
+  {
+   "old": "Division No.  6, SK",
+   "new": "Division No. 6, SK",
+   "values": 93
+  },
+  {
+   "old": "Division No.  6, Subd. A",
+   "new": "Division No. 6, Subd. A",
+   "values": 1
+  },
+  {
+   "old": "Division No.  6, Subd. C",
+   "new": "Division No. 6, Subd. C",
+   "values": 1
+  },
+  {
+   "old": "Division No.  6, Subd. D",
+   "new": "Division No. 6, Subd. D",
+   "values": 1
+  },
+  {
+   "old": "Division No.  6, Subd. E",
+   "new": "Division No. 6, Subd. E",
+   "values": 1
+  },
+  {
+   "old": "Division No.  7",
+   "new": "Division No. 7",
+   "values": 8
+  },
+  {
+   "old": "Division No.  7, AB",
+   "new": "Division No. 7, AB",
+   "values": 29
+  },
+  {
+   "old": "Division No.  7, MB",
+   "new": "Division No. 7, MB",
+   "values": 12
+  },
+  {
+   "old": "Division No.  7, NL",
+   "new": "Division No. 7, NL",
+   "values": 39
+  },
+  {
+   "old": "Division No.  7, SK",
+   "new": "Division No. 7, SK",
+   "values": 50
+  },
+  {
+   "old": "Division No.  7, Subd. A",
+   "new": "Division No. 7, Subd. A",
+   "values": 1
+  },
+  {
+   "old": "Division No.  7, Subd. B",
+   "new": "Division No. 7, Subd. B",
+   "values": 1
+  },
+  {
+   "old": "Division No.  7, Subd. D",
+   "new": "Division No. 7, Subd. D",
+   "values": 1
+  },
+  {
+   "old": "Division No.  7, Subd. E",
+   "new": "Division No. 7, Subd. E",
+   "values": 1
+  },
+  {
+   "old": "Division No.  7, Subd. F",
+   "new": "Division No. 7, Subd. F",
+   "values": 1
+  },
+  {
+   "old": "Division No.  7, Subd. G",
+   "new": "Division No. 7, Subd. G",
+   "values": 1
+  },
+  {
+   "old": "Division No.  7, Subd. I",
+   "new": "Division No. 7, Subd. I",
+   "values": 1
+  },
+  {
+   "old": "Division No.  7, Subd. J",
+   "new": "Division No. 7, Subd. J",
+   "values": 1
+  },
+  {
+   "old": "Division No.  7, Subd. K",
+   "new": "Division No. 7, Subd. K",
+   "values": 1
+  },
+  {
+   "old": "Division No.  7, Subd. L",
+   "new": "Division No. 7, Subd. L",
+   "values": 1
+  },
+  {
+   "old": "Division No.  7, Subd. M",
+   "new": "Division No. 7, Subd. M",
+   "values": 1
+  },
+  {
+   "old": "Division No.  7, Subd. N",
+   "new": "Division No. 7, Subd. N",
+   "values": 1
+  },
+  {
+   "old": "Division No.  8",
+   "new": "Division No. 8",
+   "values": 8
+  },
+  {
+   "old": "Division No.  8, AB",
+   "new": "Division No. 8, AB",
+   "values": 28
+  },
+  {
+   "old": "Division No.  8, MB",
+   "new": "Division No. 8, MB",
+   "values": 6
+  },
+  {
+   "old": "Division No.  8, NL",
+   "new": "Division No. 8, NL",
+   "values": 58
+  },
+  {
+   "old": "Division No.  8, SK",
+   "new": "Division No. 8, SK",
+   "values": 41
+  },
+  {
+   "old": "Division No.  8, Subd. A",
+   "new": "Division No. 8, Subd. A",
+   "values": 1
+  },
+  {
+   "old": "Division No.  8, Subd. C",
+   "new": "Division No. 8, Subd. C",
+   "values": 1
+  },
+  {
+   "old": "Division No.  8, Subd. D",
+   "new": "Division No. 8, Subd. D",
+   "values": 1
+  },
+  {
+   "old": "Division No.  8, Subd. E",
+   "new": "Division No. 8, Subd. E",
+   "values": 1
+  },
+  {
+   "old": "Division No.  8, Subd. F",
+   "new": "Division No. 8, Subd. F",
+   "values": 1
+  },
+  {
+   "old": "Division No.  8, Subd. G",
+   "new": "Division No. 8, Subd. G",
+   "values": 1
+  },
+  {
+   "old": "Division No.  8, Subd. H",
+   "new": "Division No. 8, Subd. H",
+   "values": 1
+  },
+  {
+   "old": "Division No.  8, Subd. I",
+   "new": "Division No. 8, Subd. I",
+   "values": 1
+  },
+  {
+   "old": "Division No.  8, Subd. L",
+   "new": "Division No. 8, Subd. L",
+   "values": 1
+  },
+  {
+   "old": "Division No.  8, Subd. M",
+   "new": "Division No. 8, Subd. M",
+   "values": 1
+  },
+  {
+   "old": "Division No.  8, Subd. O",
+   "new": "Division No. 8, Subd. O",
+   "values": 1
+  },
+  {
+   "old": "Division No.  8, Subd. P",
+   "new": "Division No. 8, Subd. P",
+   "values": 1
+  },
+  {
+   "old": "Division No.  9",
+   "new": "Division No. 9",
+   "values": 8
+  },
+  {
+   "old": "Division No.  9, AB",
+   "new": "Division No. 9, AB",
+   "values": 7
+  },
+  {
+   "old": "Division No.  9, MB",
+   "new": "Division No. 9, MB",
+   "values": 7
+  },
+  {
+   "old": "Division No.  9, NL",
+   "new": "Division No. 9, NL",
+   "values": 33
+  },
+  {
+   "old": "Division No.  9, SK",
+   "new": "Division No. 9, SK",
+   "values": 47
+  },
+  {
+   "old": "Division No.  9, Subd. A",
+   "new": "Division No. 9, Subd. A",
+   "values": 1
+  },
+  {
+   "old": "Division No.  9, Subd. C",
+   "new": "Division No. 9, Subd. C",
+   "values": 1
+  },
+  {
+   "old": "Division No.  9, Subd. D",
+   "new": "Division No. 9, Subd. D",
+   "values": 1
+  },
+  {
+   "old": "Division No.  9, Subd. F",
+   "new": "Division No. 9, Subd. F",
+   "values": 1
+  },
+  {
+   "old": "Division No.  9, Subd. G",
+   "new": "Division No. 9, Subd. G",
+   "values": 1
+  },
+  {
+   "old": "Division No.  9, Subd. H",
+   "new": "Division No. 9, Subd. H",
+   "values": 1
+  },
+  {
+   "old": "Empire Beauty  School-Lehigh Valley",
+   "new": "Empire Beauty School-Lehigh Valley",
+   "values": 7
+  },
+  {
+   "old": "James A. Thompson",
+   "new": "James A. Thompson",
+   "values": 2
+  },
+  {
+   "old": "Miriam L.  # Flisser",
+   "new": "Miriam L. # Flisser",
+   "values": 4
+  },
+  {
+   "old": "Steven  ## Fought",
+   "new": "Steven ## Fought",
+   "values": 2
+  },
+  {
+   "old": "Suzanna  # Shkreli",
+   "new": "Suzanna # Shkreli",
+   "values": 2
+  },
+  {
+   "old": "The  Beauty Institute",
+   "new": "The Beauty Institute",
+   "values": 2
+  }
+ ],
+ "string_changes_by_file": {
+  "ca/ca-ab.json.gz": 175,
+  "ca/ca-mb.json.gz": 93,
+  "ca/ca-nl.json.gz": 437,
+  "ca/ca-sk.json.gz": 463,
+  "ca/geo-index.json": 36,
+  "p/08.json": 1,
+  "p/26.json": 1,
+  "p/34.json": 1,
+  "p/3f.json": 1,
+  "p/4b.json": 1,
+  "p/56.json": 1,
+  "p/7d.json": 1,
+  "p/95.json": 1,
+  "p/b6.json": 1,
+  "p/b7.json": 1,
+  "p/c9.json": 1,
+  "p/e1.json": 1,
+  "p/e3.json": 1,
+  "p/ed.json": 1,
+  "p/f4.json": 1,
+  "search/dex.json": 2,
+  "search/people.json": 6
+ }
+}

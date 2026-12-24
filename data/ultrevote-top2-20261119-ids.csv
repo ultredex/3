@@ -1,0 +1,519 @@
+name,state,title,person_id,how
+Greg Abbott,TX,Governor,cand:abbott-greg,name-state
+Stacey Abrams,GA,Governor,cand:uv-abrams-stacey,mint
+Todd Achilles,ID,U.S. Senator,cand:uv-achilles-todd,mint
+Dan Ahlers,SD,U.S. Senator,cand:uv-ahlers-dan,mint
+Duke Tupai Aiona,HI,Governor,cand:uv-aiona-duke-tupai,mint
+Colin Z. Allred,TX,U.S. Senator,bioguide:A000376,bioguide
+Kurt Alme,MT,U.S. Senator,cand:uv-alme-kurt,mint
+Angela Alsobrooks,MD,U.S. Senator,bioguide:A000382,bioguide
+Rachel Fetty Anderson,WV,U.S. Senator,cand:uv-anderson-rachel-fetty,mint
+Annie Andrews,SC,U.S. Senator,fec:H2SC01127,name-state
+Robert B. Arlett,DE,U.S. Senator,cand:uv-arlett-robert-b,mint
+Kelly Armstrong,ND,Governor,bioguide:A000377,bioguide
+Kelly Ayotte,NH,Governor,bioguide:A000368,bioguide
+Darren Bailey,IL,Governor,cand:uv-bailey-darren,mint
+Mark Baisley,CO,U.S. Senator,cand:uv-baisley-mark,name-mismatch
+Baker,MA,Governor,cand:uv-baker,mint
+Tammy Baldwin,WI,U.S. Senator,bioguide:B001230,bioguide
+Alani Bankhead,MT,U.S. Senator,cand:uv-bankhead-alani,mint
+Jim Banks,IN,U.S. Senator,bioguide:B001299,bioguide
+David Baria,MS,U.S. Senator,cand:uv-baria-david,mint
+Jim Barksdale,GA,U.S. Senator,cand:uv-barksdale-jim,mint
+Lou Barletta,PA,U.S. Senator,bioguide:B001269,bioguide
+Eric Barlow,WY,Governor,cand:uv-barlow-eric,name-mismatch
+Mandela Barnes,WI,U.S. Senator,cand:barnes-mandela,name-state
+John Barrasso,WY,U.S. Senator,bioguide:B001261,bioguide
+Curtis Bashaw,NJ,U.S. Senator,cand:bashaw-curtis,name-state
+Evan Bayh,IN,U.S. Senator,cand:uv-bayh-evan,mint
+Cheri Beasley,NC,U.S. Senator,cand:beasley-cheri,name-state
+Xavier Becerra,CA,Governor,bioguide:B000287,bioguide
+Mark Begich,AK,Governor,cand:uv-begich-mark,mint
+Brian L. Bengs,SD,U.S. Senator,cand:bengs-brian-l,name-state
+Michael F. Bennet,CO,U.S. Senator,bioguide:B001267,bioguide
+Andy Beshear,KY,Governor,cand:beshear-andy,name-state
+Matt Bevin,KY,Governor,cand:uv-bevin-matt,mint
+Rebecca Bextel,WY,Governor,cand:uv-bextel-rebecca,mint
+Joe Biden,,President,cand:uv-biden-joe,mint
+Marsha Blackburn,TN,Governor,bioguide:B001243,bioguide
+Kenneth Block,RI,Governor,cand:uv-block-kenneth,mint
+Carol Blood,NE,Governor,fec:H4NE01189,name-state
+Richard Blumenthal,CT,U.S. Senator,bioguide:B001277,bioguide
+Roy Blunt,MO,U.S. Senator,bioguide:B000575,bioguide
+Donald C. Bolduc,NH,U.S. Senator,cand:bolduc-donald-c,name-state
+Barbara Bollier,KS,U.S. Senator,cand:uv-bollier-barbara,mint
+Colin Bonini,DE,Governor,cand:uv-bonini-colin,mint
+Charles Booker,KY,U.S. Senator,cand:booker-charles,name-state
+Cory A. Booker,NJ,U.S. Senator,bioguide:B001288,bioguide
+John Boozman,AR,U.S. Senator,bioguide:B001236,bioguide
+Keisha Lance Bottoms,GA,Governor,cand:uv-bottoms-keisha-lance,mint
+Will Boyd,AL,U.S. Senator,cand:uv-boyd-will,ambiguous
+Marquita Bradshaw,TN,U.S. Senator,cand:uv-bradshaw-marquita,mint
+Eric L. Brakey,ME,U.S. Senator,cand:uv-brakey-eric-l,mint
+Mike Braun,IN,Governor,bioguide:B001310,bioguide
+Phil Bredesen,TN,U.S. Senator,cand:uv-bredesen-phil,mint
+Katie Britt,AL,U.S. Senator,bioguide:B001319,bioguide
+Kate Brown,OR,Governor,cand:uv-brown-kate,mint
+Sam Brown,NV,U.S. Senator,cand:brown-sam,name-state
+Sherrod Brown,OH,U.S. Senator,bioguide:B000944,bioguide
+Abby Broyles,OK,U.S. Senator,cand:uv-broyles-abby,mint
+Bill Bryant,WA,Governor,cand:uv-bryant-bill,mint
+Ted Budd,NC,U.S. Senator,bioguide:B001305,bioguide
+Knute Buehler,OR,Governor,cand:uv-buehler-knute,mint
+Steve Bullock,MT,U.S. Senator,cand:uv-bullock-steve,mint
+Doug Burgum,ND,Governor,cand:uv-burgum-doug,mint
+Richard Burr,NC,U.S. Senator,bioguide:B001135,bioguide
+Ryan Busse,MT,Governor,cand:uv-busse-ryan,mint
+James Byrd,WY,U.S. Senator,cand:uv-byrd-james,mint
+Mark Callahan,OR,U.S. Senator,fec:H8OR05198,name-state
+Daniel Cameron,KY,Governor,cand:uv-cameron-daniel,mint
+Foster Campbell,LA,U.S. Senator,cand:uv-campbell-foster,mint
+Tony Campbell,MD,U.S. Senator,cand:uv-campbell-tony,mint
+Maria Cantwell,WA,U.S. Senator,bioguide:C000127,bioguide
+Hung Cao,VA,U.S. Senator,fec:H2VA10240,name-state
+Shelley Moore Capito,WV,U.S. Senator,bioguide:C001047,bioguide
+Benjamin L. Cardin,MD,U.S. Senator,bioguide:C000141,bioguide
+Thomas R. Carper,DE,U.S. Senator,bioguide:C000174,bioguide
+John Carroll,HI,U.S. Senator,cand:uv-carroll-john,mint
+Dan Carter,CT,U.S. Senator,cand:uv-carter-dan,mint
+Bill Cassidy,LA,U.S. Senator,bioguide:C001075,bioguide
+Chris Chaffee,MD,U.S. Senator,cand:chaffee-chris,name-state
+Esther Charlestin,VT,Governor,cand:uv-charlestin-esther,mint
+Patricia R. Chesbro,AK,U.S. Senator,cand:chesbro-patricia-r,name-state
+Katrina Christiansen,ND,U.S. Senator,cand:christiansen-katrina,name-state
+Jack Ciattarelli,NJ,Governor,cand:uv-ciattarelli-jack,mint
+Hillary Clinton,,President,cand:uv-clinton-hillary,mint
+Bill Cole,WV,Governor,cand:uv-cole-bill,mint
+Mike Collins,GA,U.S. Senator,bioguide:C001129,bioguide
+Susan M. Collins,ME,U.S. Senator,bioguide:C001035,bioguide
+Mike Cooney,MT,Governor,cand:uv-cooney-mike,mint
+Christopher A. Coons,DE,U.S. Senator,bioguide:C001088,bioguide
+Roy Cooper,NC,U.S. Senator,cand:uv-cooper-roy,name-mismatch
+Gary Cordery,HI,Governor,cand:uv-cordery-gary,mint
+Richard Cordray,OH,Governor,cand:uv-cordray-richard,mint
+Matthew M. Corey,CT,U.S. Senator,fec:H2CT01189,name-state
+John Cornyn,TX,U.S. Senator,bioguide:C001056,bioguide
+Tom Cotton,AR,U.S. Senator,bioguide:C001095,bioguide
+Dan Cox,MD,Governor,fec:H6MD08564,name-state
+John H. Cox,CA,Governor,cand:uv-cox-john-h,mint
+Spencer J. Cox,UT,Governor,cand:uv-cox-spencer-j,mint
+Joyce Craig,NH,Governor,cand:uv-craig-joyce,mint
+Kevin Cramer,ND,U.S. Senator,bioguide:C001096,bioguide
+Mike Crapo,ID,U.S. Senator,bioguide:C000880,bioguide
+Charlie Crist,FL,Governor,bioguide:C001111,bioguide
+Ron Crumpton,AL,U.S. Senator,cand:uv-crumpton-ron,mint
+Ted Cruz,TX,U.S. Senator,bioguide:C001098,bioguide
+Loren Culp,WA,Governor,cand:uv-culp-loren,mint
+Cal Cunningham,NC,U.S. Senator,cand:uv-cunningham-cal,mint
+Joe Cunningham,SC,Governor,bioguide:C001122,bioguide
+Andrew M. Cuomo,NY,Governor,cand:uv-cuomo-andrew-m,mint
+John R. Curtis,UT,U.S. Senator,bioguide:C001114,bioguide
+Ron Curtis,HI,U.S. Senator,fec:H0HI01298,name-state
+Brian Dahle,CA,Governor,cand:uv-dahle-brian,mint
+Steve Daines,MT,U.S. Senator,bioguide:D000618,bioguide
+Merav Ben David,WY,U.S. Senator,cand:uv-ben-david-merav,mint
+"""Jamie"" Davis",LA,U.S. Senator,cand:uv-davis,mint
+Karl Dean,TN,Governor,cand:uv-dean-karl,mint
+John Deaton,MA,U.S. Senator,cand:deaton-john,name-state
+Deidre DeJear,IA,Governor,cand:uv-dejear-deidre,mint
+Val Butler Demings,FL,U.S. Senator,bioguide:D000627,bioguide
+Ron DeSantis,FL,Governor,bioguide:D000621,bioguide
+Mike Dewine,OH,Governor,cand:dewine-mike,name-state
+Geoff Diehl,MA,Governor,cand:uv-diehl-geoff,mint
+Thomas Dixon,SC,U.S. Senator,cand:uv-dixon-thomas,mint
+Tudor M. Dixon,MI,Governor,cand:uv-dixon-tudor-m,mint
+Nella Louise Domenici,NM,U.S. Senator,cand:domenici-nella-louise,name-state
+Donalds,FL,Governor,cand:uv-donalds,mint
+Joe Donnelly,IN,U.S. Senator,bioguide:D000607,bioguide
+Christine Drazan,OR,Governor,cand:uv-drazan-christine,name-mismatch
+Doug Ducey,AZ,Governor,cand:uv-ducey-doug,mint
+Tammy Duckworth,IL,U.S. Senator,bioguide:D000622,bioguide
+Michael Dunleavy,AK,Governor,cand:uv-dunleavy-michael,mint
+Richard J. Durbin,IL,U.S. Senator,bioguide:D000563,bioguide
+Winsome Earle-Sears,VA,Governor,cand:uv-earlesears-winsome,mint
+Drew Edmondson,OK,Governor,cand:uv-edmondson-drew,mint
+John Bel Edwards,LA,Governor,cand:uv-edwards-john-bel,mint
+Conner Eldridge,AR,U.S. Senator,cand:uv-eldridge-conner,mint
+Glenn Elliott,WV,U.S. Senator,cand:elliott-glenn,name-state
+Joni Ernst,IA,U.S. Senator,bioguide:E000295,bioguide
+Mike Espy,MS,U.S. Senator,cand:uv-espy-mike,mint
+Tony Evers,WI,Governor,cand:evers-tony,name-state
+Chele Chiavacci Farley,NY,U.S. Senator,cand:uv-farley-chele-chiavacci,mint
+Russ Feingold,WI,U.S. Senator,cand:uv-feingold-russ,mint
+Dianne Feinstein,CA,U.S. Senator,bioguide:F000062,bioguide
+Dan Feltes,NH,Governor,cand:uv-feltes-dan,mint
+Bob Ferguson,WA,Governor,cand:ferguson-bob,name-state
+John Fetterman,PA,U.S. Senator,bioguide:F000479,bioguide
+Deb Fischer,NE,U.S. Senator,bioguide:F000463,bioguide
+Peggy Flanagan,MN,U.S. Senator,cand:flanagan-peggy,name-state
+Yolanda Rochelle Flowers,AL,Governor,cand:uv-flowers-yolanda-rochelle,mint
+Dan Forest,NC,Governor,cand:uv-forest-dan,mint
+Helena Buonanno Foulkes,RI,Governor,cand:uv-foulkes-helena-buonanno,mint
+Michael Franken,IA,U.S. Senator,cand:franken-michael,name-state
+Allan W Fung,RI,Governor,fec:H2RI02226,name-state
+Daniel M. Gade,VA,U.S. Senator,cand:uv-gade-daniel-m,mint
+Ruben Gallego,AZ,U.S. Senator,bioguide:G000574,bioguide
+Nicole Galloway,MO,Governor,cand:uv-galloway-nicole,mint
+Heidi Ganahl,CO,Governor,cand:uv-ganahl-heidi,mint
+Les Gara,AK,Governor,cand:uv-gara-les,mint
+David Garcia,AZ,Governor,cand:uv-garcia-david,mint
+Raul Garcia,WA,U.S. Senator,cand:garcia-raul,name-state
+Cory Gardner,CO,U.S. Senator,bioguide:G000562,bioguide
+Steve Garvey,CA,U.S. Senator,cand:garvey-steve,name-state
+Greg Gianforte,MT,Governor,bioguide:G000584,bioguide
+Sara I. Gideon,ME,U.S. Senator,cand:uv-gideon-sara-i,mint
+Edward W. Gillespie,VA,Governor,cand:uv-gillespie-edward-w,mint
+Kirsten E. Gillibrand,NY,U.S. Senator,bioguide:G000555,bioguide
+Andrew Gillum,FL,Governor,cand:uv-gillum-andrew,mint
+Eliot Glassheim,ND,U.S. Senator,cand:uv-glassheim-eliot,mint
+Caroline Gleich,UT,U.S. Senator,cand:gleich-caroline,name-state
+Darryl Glenn,CO,U.S. Senator,cand:uv-glenn-darryl,mint
+Gonzalez,MA,Governor,cand:uv-gonzalez,mint
+Mark Gordon,WY,Governor,cand:gordon-mark,name-state
+Darline Graham,SC,U.S. Senator,bioguide:G000608,bioguide
+Lindsey Graham,SC,U.S. Senator,bioguide:G000359,bioguide
+Chuck Grassley,IA,U.S. Senator,bioguide:G000386,bioguide
+Jim Gray,KY,U.S. Senator,cand:uv-gray-jim,mint
+Jerri Green,TN,Governor,cand:uv-green-jerri,mint
+Josh Luke Green,HI,Governor,cand:uv-green-josh-luke,mint
+Theresa Greenfield,IA,U.S. Senator,cand:uv-greenfield-theresa,mint
+John R. Gregg,IN,Governor,cand:uv-gregg-john-r,mint
+Eric Greitens,MO,Governor,cand:uv-greitens-eric,mint
+Michelle Lujan Grisham,NM,Governor,bioguide:L000580,bioguide
+Al Gross,AK,U.S. Senator,cand:uv-gross-al,mint
+Kim Guadagno,NJ,Governor,cand:uv-guadagno-kim,mint
+Harriet Hageman,WY,U.S. Senator,bioguide:H001096,bioguide
+Bill Hagerty,TN,U.S. Senator,bioguide:H000601,bioguide
+Christine Hallquist,VT,Governor,cand:uv-hallquist-christine,mint
+Eric Hansen,DE,U.S. Senator,cand:hansen-eric,name-state
+Kamala D. Harris,CA,President,bioguide:H001075,bioguide
+Jaime Harrison,SC,U.S. Senator,cand:uv-harrison-jaime,mint
+Maggie Hassan,NH,U.S. Senator,bioguide:H001076,bioguide
+Josh Hawley,MO,U.S. Senator,bioguide:H001089,bioguide
+Maura Healey,MA,Governor,cand:healey-maura,name-state
+Joseph J. Heck,NV,U.S. Senator,bioguide:H001055,bioguide
+Mary “MJ” Hegar,TX,U.S. Senator,cand:uv-hegar-mary,mint
+Stephen Heidt,ID,Governor,cand:uv-heidt-stephen,mint
+Martin Heinrich,NM,U.S. Senator,bioguide:H001046,bioguide
+Heidi Heitkamp,ND,U.S. Senator,bioguide:H001069,bioguide
+Dean Heller,NV,U.S. Senator,bioguide:H001041,bioguide
+Jared K Henderson,AR,Governor,cand:uv-henderson-jared-k,mint
+Gary R. Herbert,UT,Governor,cand:uv-herbert-gary-r,mint
+John W. Hickenlooper,CO,U.S. Senator,bioguide:H000273,bioguide
+Steve Hilton,CA,Governor,cand:uv-hilton-steve,mint
+Gina Hinojosa,TX,Governor,cand:uv-hinojosa-gina,name-mismatch
+Ashley Hinson,IA,U.S. Senator,bioguide:H001091,bioguide
+Mazie K. Hirono,HI,U.S. Senator,bioguide:H001042,bioguide
+Katie Hobbs,AZ,Governor,cand:hobbs-katie,name-state
+Kathy C Hochul,NY,Governor,cand:uv-hochul-kathy-c,mint
+John Hoeven,ND,U.S. Senator,bioguide:H001061,bioguide
+Joy Hofmeister,OK,Governor,cand:uv-hofmeister-joy,mint
+Larry Hogan,MD,U.S. Senator,cand:hogan-larry,name-state
+Eric Holcomb,IN,Governor,cand:uv-holcomb-eric,mint
+Mark R. Holland,KS,U.S. Senator,cand:holland-mark-r,name-state
+Chris Van Hollen,MD,U.S. Senator,bioguide:V000128,bioguide
+Jim Hood,MS,Governor,cand:uv-hood-jim,mint
+Kendra Horn,OK,U.S. Senator,bioguide:H001083,bioguide
+Madison Horn,OK,U.S. Senator,fec:H4OK05199,name-state
+Karin Housley,MN,U.S. Senator,cand:uv-housley-karin,name-mismatch
+Eric Hovde,WI,U.S. Senator,cand:hovde-eric,name-state
+Fred Hubbell,IA,Governor,cand:uv-hubbell-fred,mint
+Bob Hugin,NJ,U.S. Senator,cand:uv-hugin-bob,mint
+Asa Hutchinson,AR,Governor,cand:uv-hutchinson-asa,mint
+Susan Hutchison,WA,U.S. Senator,cand:uv-hutchison-susan,mint
+Cindy Hyde-Smith,MS,U.S. Senator,bioguide:H001079,bioguide
+Ige,HI,Governor,cand:uv-ige,mint
+Joe Manchin III,WV,U.S. Senator,bioguide:M001183,bioguide
+James M. Inhofe,OK,U.S. Senator,bioguide:I000024,bioguide
+Jay Inslee,WA,Governor,cand:uv-inslee-jay,mint
+Johnny Isakson,GA,U.S. Senator,bioguide:I000055,bioguide
+Kay Ivey,AL,Governor,cand:ivey-kay,name-state
+Rick Jackson,GA,Governor,cand:uv-jackson-rick,mint
+John James,MI,U.S. Senator,bioguide:J000307,bioguide
+Natalie James,AR,U.S. Senator,cand:james-natalie,name-state
+Chris Janicek,NE,U.S. Senator,cand:uv-janicek-chris,mint
+Ben Jealous,MD,Governor,cand:uv-jealous-ben,mint
+Scott Jensen,MN,Governor,cand:uv-jensen-scott,mint
+Gloria Johnson,TN,U.S. Senator,cand:uv-johnson-gloria,ambiguous
+Jeff Johnson,MN,Governor,cand:uv-johnson-jeff,mint
+Jermaine Johnson,SC,Governor,cand:uv-johnson-jermaine,mint
+Ron Johnson,WI,U.S. Senator,bioguide:J000293,bioguide
+Jolly,FL,Governor,cand:uv-jolly,mint
+Chris Jones,AR,Governor,cand:uv-jones-chris,mint
+Doug Jones,AL,Governor,bioguide:J000300,bioguide
+Paulette Jordan,ID,U.S. Senator,cand:uv-jordan-paulette,mint
+Gary Chambers Jr,LA,U.S. Senator,cand:chambers-gary-jr,name-state
+Preston Love Jr,NE,U.S. Senator,cand:love-preston-jr,name-state
+Thomas M. McDermott Jr,IN,U.S. Senator,cand:mcdermott-thomas-m-jr,name-state
+"Angus S. King, Jr.",ME,U.S. Senator,bioguide:K000383,bioguide
+John C. Carney Jr.,DE,Governor,bioguide:C001083,bioguide
+"Mark C. Curran, Jr.",IL,U.S. Senator,cand:uv-curran-mark-c-jr,mint
+"Ricky Dale Harrington, Jr.",AR,U.S. Senator,cand:uv-harrington-ricky-dale-jr,mint
+"Robert G. Flanders, Jr.",RI,U.S. Senator,cand:uv-flanders-robert-g-jr,mint
+"Robert P. Casey, Jr.",PA,U.S. Senator,bioguide:C001070,bioguide
+Patty Judge,IA,U.S. Senator,cand:uv-judge-patty,mint
+Jim Justice,WV,U.S. Senator,bioguide:J000312,bioguide
+Tim Kaine,VA,U.S. Senator,bioguide:K000384,bioguide
+Ashley Marie Kalus,RI,Governor,cand:uv-kalus-ashley-marie,mint
+Jason Kander,MO,U.S. Senator,cand:uv-kander-jason,mint
+"Michael ""Dr. Mike"" Katz",DE,U.S. Senator,cand:katz-michael,name-state
+Mike Kehoe,MO,Governor,cand:kehoe-mike,name-state
+Jim Pillen and Joe Kelly,NE,Governor,cand:uv-kelly-jim-pillen-and-joe,mint
+Laura Kelly,KS,Governor,cand:kelly-laura,name-state
+Mark Kelly,AZ,U.S. Senator,bioguide:K000377,bioguide
+Molly Kelly,NH,Governor,cand:uv-kelly-molly,mint
+Brian Kemp,GA,Governor,cand:kemp-brian,name-state
+John Kennedy,LA,U.S. Senator,bioguide:K000393,bioguide
+Andy Kim,NJ,U.S. Senator,bioguide:K000394,bioguide
+Brian Smith King,UT,Governor,cand:uv-king-brian-smith,mint
+Mark Kirk,IL,U.S. Senator,bioguide:K000360,bioguide
+Ann Kirkpatrick,AZ,U.S. Senator,bioguide:K000368,bioguide
+Amy Klobuchar,MN,U.S. Senator,bioguide:K000367,bioguide
+Kris Kobach,KS,Governor,cand:kobach-kris,name-state
+Chris Koster,MO,Governor,cand:uv-koster-chris,mint
+Tina Kotek,OR,Governor,cand:kotek-tina,name-state
+Demi Kouzounas,ME,U.S. Senator,cand:kouzounas-demi,name-state
+Bob Krist,NE,Governor,cand:uv-krist-bob,mint
+Dan Cox and Rob Krop,MD,Governor,cand:uv-krop-dan-cox-and-rob,mint
+Lucas Kunce,MO,U.S. Senator,cand:kunce-lucas,name-state
+Kari Lake,AZ,U.S. Senator,cand:lake-kari,name-state
+Ned Lamont,CT,Governor,cand:lamont-ned,name-state
+Jeff Landry,LA,Governor,cand:landry-jeff,name-state
+James Lankford,OK,U.S. Senator,bioguide:L000575,bioguide
+Adam Paul Laxalt,NV,U.S. Senator,cand:laxalt-adam-paul,name-state
+Patrick J. Leahy,VT,U.S. Senator,bioguide:L000174,bioguide
+Bill Lee,TN,Governor,cand:lee-bill,name-state
+Mike Lee,UT,U.S. Senator,bioguide:L000577,bioguide
+Shelley Lenz,ND,Governor,cand:uv-lenz-shelley,mint
+Kevin de Leon,CA,U.S. Senator,cand:uv-de-leon-kevin,mint
+Paul R Lepage,ME,Governor,cand:uv-lepage-paul-r,mint
+Julia Letlow,LA,U.S. Senator,bioguide:L000595,bioguide
+Leora R. Levy,CT,U.S. Senator,cand:levy-leora-r,name-state
+Jason Lewis,MN,U.S. Senator,bioguide:L000587,bioguide
+Brad Little,ID,Governor,cand:little-brad,name-state
+Theresa A. Livingston,WY,Governor,cand:uv-livingston-theresa-a,mint
+Kelly Loeffler,GA,U.S. Senator,bioguide:L000594,bioguide
+Joe Lombardo,NV,Governor,cand:lombardo-joe,name-state
+Wendy Long,NY,U.S. Senator,cand:uv-long-wendy,mint
+Ben Ray Luján,NM,U.S. Senator,bioguide:L000570,bioguide
+Cynthia M. Lummis,WY,U.S. Senator,bioguide:L000571,bioguide
+Walt Maddox,AL,Governor,cand:maddox-walt,name-state
+Gerald Malloy,VT,U.S. Senator,cand:malloy-gerald,name-state
+Edward J. Markey,MA,U.S. Senator,bioguide:M000133,bioguide
+Roger W. Marshall,KS,U.S. Senator,bioguide:M001198,bioguide
+Jason Brantley Martin,TN,Governor,cand:uv-martin-jason-brantley,mint
+Victor Marx,CO,Governor,cand:uv-marx-victor,mint
+Blake Masters,AZ,U.S. Senator,cand:masters-blake,name-state
+Catherine Cortez Masto,NV,U.S. Senator,bioguide:C001113,bioguide
+Douglas V Mastriano,PA,Governor,cand:uv-mastriano-douglas-v,mint
+Krystle Matthews,SC,U.S. Senator,cand:matthews-krystle,name-state
+Terence R. McAuliffe,VA,Governor,cand:uv-mcauliffe-terence-r,mint
+John McCain,AZ,U.S. Senator,bioguide:M000303,bioguide
+Claire McCaskill,MO,U.S. Senator,bioguide:M001170,bioguide
+Dan Ahlers and Steven McCleerey,SD,Governor,cand:uv-mccleerey-dan-ahlers-and-steven,mint
+Mitch McConnell,KY,U.S. Senator,bioguide:M000355,bioguide
+Dave McCormick,PA,U.S. Senator,bioguide:M001243,bioguide
+Jennifer G. McCormick,IN,Governor,cand:uv-mccormick-jennifer-g,mint
+Valerie McCray,IN,U.S. Senator,cand:mccray-valerie,name-state
+Pat McCrory,NC,Governor,cand:uv-mccrory-pat,mint
+Bob McDermott,HI,U.S. Senator,cand:mcdermott-bob,name-state
+Katie McGinty,PA,U.S. Senator,cand:uv-mcginty-katie,mint
+Amy McGrath,KY,U.S. Senator,fec:H8KY06164,name-state
+Raymond T. McKay,RI,U.S. Senator,cand:uv-mckay-raymond-t,mint
+Daniel J McKee,RI,Governor,cand:uv-mckee-daniel-j,mint
+Henry McMaster,SC,Governor,cand:mcmaster-henry,name-state
+Evan McMullin,UT,U.S. Senator,cand:mcmullin-evan,name-state
+Martha McSally,AZ,U.S. Senator,bioguide:M001197,bioguide
+Rikin “Rik” Mehta,NJ,U.S. Senator,cand:uv-mehta-rikin,mint
+Robert Menendez,NJ,U.S. Senator,bioguide:M000639,bioguide
+Jeff Merkley,OR,U.S. Senator,bioguide:M001176,bioguide
+Corky Messner,NH,U.S. Senator,cand:uv-messner-corky,mint
+Ray Metcalfe,AK,U.S. Senator,cand:uv-metcalfe-ray,mint
+Mark P. Meuser,CA,U.S. Senator,cand:meuser-mark-p,name-state
+Matt Meyer,DE,Governor,cand:meyer-matt,name-state
+Tim Michels,WI,Governor,cand:uv-michels-tim,mint
+Wes Moore and Aruna Miller,MD,Governor,cand:uv-miller-wes-moore-and-aruna,mint
+Janet T Mills,ME,Governor,cand:uv-mills-janet-t,mint
+Scott Milne,VT,U.S. Senator,cand:uv-milne-scott,mint
+Sue Minter,VT,Governor,cand:uv-minter-sue,mint
+Bert Mizusawa,VA,U.S. Senator,cand:uv-mizusawa-bert,mint
+Marc Molinaro,NY,Governor,cand:uv-molinaro-marc,mint
+Ashley Moody,FL,U.S. Senator,bioguide:M001244,bioguide
+Shawn H Moody,ME,Governor,cand:uv-moody-shawn-h,mint
+Barry Moore,AL,U.S. Senator,bioguide:M001212,bioguide
+Wes Moore,MD,Governor,cand:moore-wes,name-state
+Jerry Moran,KS,U.S. Senator,bioguide:M000934,bioguide
+Bernie Moreno,OH,U.S. Senator,bioguide:M001242,bioguide
+Patricia L. Morgan,RI,U.S. Senator,cand:morgan-patricia-l,name-state
+Patrick Morrisey,WV,Governor,cand:morrisey-patrick,name-state
+Scott D. Morrow,WY,U.S. Senator,cand:morrow-scott-d,name-state
+Debbie Mucarsel-Powell,FL,U.S. Senator,bioguide:M001207,bioguide
+Rob Sand and Dave Muhlbauer,IA,Governor,cand:uv-muhlbauer-rob-sand-and-dave,mint
+Markwayne Mullin,OK,U.S. Senator,bioguide:M001190,bioguide
+Lisa Murkowski,AK,U.S. Senator,bioguide:M001153,bioguide
+Christopher Murphy,CT,U.S. Senator,bioguide:M001169,bioguide
+Patrick Murphy,FL,U.S. Senator,bioguide:M001191,bioguide
+Phil Murphy,NJ,Governor,cand:uv-murphy-phil,mint
+Julianne E. Murray,DE,Governor,cand:uv-murray-julianne-e,mint
+Patty Murray,WA,U.S. Senator,bioguide:M001111,bioguide
+Woodrow (Woody) Myers,IN,Governor,cand:uv-myers-woodrow-woody,mint
+Bill Nelson,FL,U.S. Senator,bioguide:N000032,bioguide
+Marvin E Nelson,ND,Governor,cand:uv-nelson-marvin-e,mint
+Jim Newberger,MN,U.S. Senator,cand:uv-newberger-jim,mint
+Gavin Newsom,CA,Governor,cand:newsom-gavin,name-state
+Angie Nixon,FL,U.S. Senator,cand:uv-angie-nixon,name-mismatch
+Kristi Noem,SD,Governor,bioguide:N000184,bioguide
+Ralph S. Northam,VA,Governor,cand:uv-northam-ralph-s,mint
+O'Rourke,TX,Governor,bioguide:O000170,bioguide
+Dan Osborn,NE,U.S. Senator,cand:osborn-dan,name-state
+Jon Ossoff,GA,U.S. Senator,bioguide:O000174,bioguide
+Colin Van Ostern,NH,Governor,cand:uv-ostern-colin-van,mint
+Mehmet Oz,PA,U.S. Senator,cand:oz-mehmet,name-state
+Kevin J. O’Connor,MA,U.S. Senator,cand:uv-oconnor-kevin-j,mint
+Joe O’Dea,CO,U.S. Senator,cand:o’dea-joe,name-state
+Beto O’Rourke,TX,U.S. Senator,bioguide:O000170,bioguide
+Alex Padilla,CA,U.S. Senator,bioguide:P000145,bioguide
+Mike Parson,MO,Governor,cand:uv-parson-mike,mint
+Rand Paul,KY,U.S. Senator,bioguide:P000603,bioguide
+Ken Paxton,TX,U.S. Senator,cand:paxton-ken,name-state
+Steve Pearce,NM,Governor,bioguide:P000588,bioguide
+David Perdue,GA,U.S. Senator,bioguide:P000612,bioguide
+Adrian Perkins,LA,U.S. Senator,cand:uv-perkins-adrian,mint
+Jo Rae Perkins,OR,U.S. Senator,cand:perkins-jo-rae,name-state
+Gary C. Peters,MI,U.S. Senator,bioguide:P000595,bioguide
+Chris Peterson,UT,Governor,cand:uv-peterson-chris,mint
+Terri Pickens,ID,Governor,cand:uv-pickens-terri,mint
+Merrill Piepkorn,ND,Governor,cand:uv-piepkorn-merrill,mint
+Jim Pillen,NE,Governor,cand:pillen-jim,name-state
+Joe Pinion,NY,U.S. Senator,cand:pinion-joe,name-state
+Ty Pinkins,MS,U.S. Senator,cand:pinkins-ty,name-state
+Jared Polis,CO,Governor,bioguide:P000598,bioguide
+Rob Portman,OH,U.S. Senator,bioguide:P000449,bioguide
+Brandon Presley,MS,Governor,cand:uv-presley-brandon,mint
+Jb Pritzker,IL,Governor,cand:pritzker-jb,name-state
+Crystal Quade,MO,Governor,cand:uv-quade-crystal,mint
+Gina M Raimondo,RI,Governor,cand:uv-raimondo-gina-m,mint
+Mike Ramone,DE,Governor,cand:uv-ramone-mike,mint
+Bruce Rauner,IL,Governor,cand:uv-rauner-bruce,mint
+Jane Raybould,NE,U.S. Senator,cand:uv-raybould-jane,name-mismatch
+Jack Reed,RI,U.S. Senator,bioguide:R000122,bioguide
+John F. Reed,RI,U.S. Senator,cand:uv-reed-john-f,mint
+Tate Reeves,MS,Governor,cand:reeves-tate,name-state
+Dave Reichert,WA,Governor,bioguide:R000578,bioguide
+James B. Renacci,OH,U.S. Senator,bioguide:R000586,bioguide
+Kim Reynolds,IA,Governor,cand:reynolds-kim,name-state
+Mick Rich,NM,U.S. Senator,cand:uv-rich-mick,mint
+Pete Ricketts,NE,U.S. Senator,bioguide:R000618,bioguide
+James E. Risch,ID,U.S. Senator,bioguide:R000584,bioguide
+Eddie Rispone,LA,Governor,cand:uv-rispone-eddie,mint
+Mark Robinson,NC,Governor,cand:uv-robinson-mark,mint
+Lisa Blunt Rochester,DE,U.S. Senator,bioguide:B001303,bioguide
+Mike Rogers,MI,U.S. Senator,bioguide:R000572,bioguide
+Mitt Romney,UT,U.S. Senator,bioguide:R000615,bioguide
+Mark V. Ronchetti,NM,Governor,cand:uv-ronchetti-mark-v,mint
+Jacky Rosen,NV,U.S. Senator,bioguide:R000608,bioguide
+Matt Rosendale,MT,U.S. Senator,bioguide:R000103,bioguide
+Deborah K. Ross,NC,U.S. Senator,bioguide:R000305,bioguide
+David Roth,ID,U.S. Senator,fec:H4ID02089,name-state
+Mike Rounds,SD,U.S. Senator,bioguide:R000605,bioguide
+Marco Rubio,FL,U.S. Senator,bioguide:R000595,bioguide
+Tim Ryan,OH,U.S. Senator,bioguide:R000577,bioguide
+Ben Salango,WV,Governor,cand:uv-salango-ben,mint
+Kathy Salvi,IL,U.S. Senator,cand:salvi-kathy,name-state
+Loretta Sanchez,CA,U.S. Senator,bioguide:S000030,bioguide
+Bernard Sanders,VT,U.S. Senator,bioguide:S000033,bioguide
+Sarah Huckabee Sanders,AR,Governor,cand:sanders-sarah,name-state
+Michael D. Sapraicone,NY,U.S. Senator,cand:sapraicone-michael-d,name-state
+Ben Sasse,NE,U.S. Senator,bioguide:S001197,bioguide
+Brian Schatz,HI,U.S. Senator,bioguide:S001194,bioguide
+Adam B. Schiff,CA,U.S. Senator,bioguide:S001150,bioguide
+Derek Schmidt,KS,Governor,bioguide:S001228,bioguide
+Eric Schmitt,MO,U.S. Senator,bioguide:S001227,bioguide
+Bill Schuette,MI,Governor,cand:uv-schuette-bill,name-mismatch
+Charles E. Schumer,NY,U.S. Senator,bioguide:S000148,bioguide
+Phil Scott,VT,Governor,cand:uv-scott-phil,ambiguous
+Rick Scott,FL,U.S. Senator,bioguide:S001217,bioguide
+Tim Scott,SC,U.S. Senator,bioguide:S001184,bioguide
+Jeanne Shaheen,NH,U.S. Senator,bioguide:S001181,bioguide
+Joshua D Shapiro,PA,Governor,cand:uv-shapiro-joshua-d,mint
+Tim Sheehy,MT,U.S. Senator,bioguide:S001232,bioguide
+Richard C. Shelby,AL,U.S. Senator,bioguide:S000320,bioguide
+Tom Sherman,NH,Governor,cand:uv-sherman-tom,mint
+Mikie Sherrill,NJ,Governor,bioguide:S001207,bioguide
+Brenda Siegel,VT,Governor,cand:uv-siegel-brenda,mint
+Kyrsten Sinema,AZ,U.S. Senator,bioguide:S001191,bioguide
+Steve Sisolak,NV,Governor,cand:uv-sisolak-steve,mint
+Elissa Slotkin,MI,U.S. Senator,bioguide:S001208,bioguide
+Tiffany Smiley,WA,U.S. Senator,cand:smiley-tiffany,name-state
+David Brock Smith,OR,U.S. Senator,cand:uv-smith-david-brock,name-mismatch
+James Smith,SC,Governor,cand:uv-smith-james,mint
+Jamie Smith,SD,Governor,cand:uv-smith-jamie,name-mismatch
+Tina Smith,MN,U.S. Senator,bioguide:S001203,bioguide
+Misty K. Snow,UT,U.S. Senator,cand:uv-snow-misty-k,mint
+Abigail D. Spanberger,VA,Governor,bioguide:S001209,bioguide
+Debbie Stabenow,MI,U.S. Senator,bioguide:S000770,bioguide
+Walker Stapleton,CO,Governor,cand:uv-stapleton-walker,mint
+Bob Stefanowski,CT,Governor,cand:uv-stefanowski-bob,mint
+Lynne Walz and Ben Steffen,NE,Governor,cand:uv-steffen-lynne-walz-and-ben,mint
+Josh Stein,NC,Governor,cand:stein-josh,name-state
+Corey A. Stewart,VA,U.S. Senator,cand:uv-stewart-corey-a,mint
+Kevin Stitt,OK,Governor,cand:stitt-kevin,name-state
+Ted Strickland,OH,U.S. Senator,cand:uv-strickland-ted,mint
+Jerry Sturgill,ID,U.S. Senator,cand:uv-sturgill-jerry,mint
+Dan Sullivan,AK,U.S. Senator,bioguide:S001198,bioguide
+Chris Sununu,NH,Governor,cand:uv-sununu-chris,mint
+Billie Sutton,SD,Governor,cand:uv-sutton-billie,mint
+Paula Jean Swearengin,WV,U.S. Senator,cand:uv-swearengin-paula-jean,mint
+Kathy Szeliga,MD,U.S. Senator,cand:uv-szeliga-kathy,name-mismatch
+Michele Tafoya,MN,U.S. Senator,cand:uv-tafoya-michele,mint
+James Talarico,TX,U.S. Senator,cand:uv-talarico-james,name-mismatch
+Jon Tester,MT,U.S. Senator,bioguide:T000464,bioguide
+Mary A Throne,WY,Governor,cand:uv-throne-mary-a,mint
+John R. Thune,SD,U.S. Senator,bioguide:T000250,bioguide
+Thom Tillis,NC,U.S. Senator,bioguide:T000476,bioguide
+Patrick J. Toomey,PA,U.S. Senator,bioguide:T000461,bioguide
+Gary Trauner,WY,U.S. Senator,cand:uv-trauner-gary,mint
+Donald Trump,,President,cand:uv-trump-donald,mint
+Tommy Tuberville,AL,Governor,bioguide:T000278,bioguide
+Tupola,HI,Governor,cand:uv-tupola,mint
+Josh Turek,IA,U.S. Senator,cand:uv-turek-josh,name-mismatch
+Valdez,TX,Governor,cand:uv-valdez,mint
+Trudy Busch Valentine,MO,U.S. Senator,cand:valentine-trudy-busch,name-state
+Chris Vance,WA,U.S. Senator,cand:uv-vance-chris,mint
+JD Vance,OH,U.S. Senator,bioguide:V000137,name-state
+Larry Rhoden and Tony Venhuizen,SD,Governor,cand:uv-venhuizen-larry-rhoden-and-tony,mint
+Leah Vukmir,WI,U.S. Senator,cand:uv-vukmir-leah,mint
+Scott R Wagner,PA,Governor,cand:uv-wagner-scott-r,mint
+Herschel Junior Walker,GA,U.S. Senator,cand:walker-herschel-junior,name-state
+Scott Walker,WI,Governor,cand:uv-walker-scott,name-mismatch
+Tim Walz,MN,Governor,bioguide:W000799,bioguide
+Mark R. Warner,VA,U.S. Senator,bioguide:W000805,bioguide
+Raphael G. Warnock,GA,U.S. Senator,bioguide:W000790,bioguide
+Elizabeth Warren,MA,U.S. Senator,bioguide:W000817,bioguide
+Allen R. Waters,RI,U.S. Senator,fec:H2RI01202,name-state
+Mike Weinholtz,UT,Governor,cand:uv-weinholtz-mike,mint
+Phil Weiser,CO,Governor,cand:weiser-phil,name-state
+Peter Welch,VT,U.S. Senator,bioguide:W000800,bioguide
+Everett Wess,AL,U.S. Senator,cand:uv-everett-wess,mint
+Nan Whaley,OH,Governor,cand:uv-whaley-nan,mint
+Michael Whatley,NC,U.S. Senator,cand:uv-whatley-michael,mint
+Royce White,MN,U.S. Senator,cand:white-royce,name-state
+Sheldon Whitehouse,RI,U.S. Senator,bioguide:W000802,bioguide
+Gretchen Whitmer,MI,Governor,cand:whitmer-gretchen,name-state
+Roger F. Wicker,MS,U.S. Senator,bioguide:W000437,bioguide
+Patrick Wiesner,KS,U.S. Senator,cand:uv-wiesner-patrick,mint
+Jay Williams,SD,U.S. Senator,cand:uv-williams-jay,mint
+Steve Williams,WV,Governor,cand:uv-williams-steve,name-mismatch
+Alan Wilson,SC,Governor,cand:wilson-alan,name-state
+Jenny Wilson,UT,U.S. Senator,cand:uv-wilson-jenny,mint
+Shawn D. Wilson,LA,Governor,cand:uv-wilson-shawn-d,mint
+Lauren Witzke,DE,U.S. Senator,cand:uv-witzke-lauren,mint
+Thomas W Wolf,PA,Governor,cand:uv-wolf-thomas-w,mint
+Mike Workman,OK,U.S. Senator,cand:uv-workman-mike,mint
+Zach Lahn and Derek Wulf,IA,Governor,cand:uv-wulf-zach-lahn-and-derek,mint
+Ron Wyden,OR,U.S. Senator,bioguide:W000779,bioguide
+Todd C. Young,IN,U.S. Senator,bioguide:Y000064,bioguide
+Glenn A. Youngkin,VA,Governor,cand:uv-youngkin-glenn-a,mint
+Lee Zeldin,NY,Governor,bioguide:Z000017,bioguide
+David Zuckerman,VT,Governor,cand:uv-zuckerman-david,mint
+Lawrence Zupan,VT,U.S. Senator,cand:uv-zupan-lawrence,mint

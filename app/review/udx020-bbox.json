@@ -1,0 +1,1468 @@
+{
+ "snapshot": "udx020",
+ "files": 941,
+ "bboxes": 101918,
+ "global": 1,
+ "failures": [],
+ "wide_point_sets": 55,
+ "wide_point_sets_narrower_across_180": [
+  {
+   "id": "wikidata:Q5653536",
+   "bbox": [
+    -157.85988,
+    -37.82822,
+    153.42718,
+    59.38126
+   ],
+   "n_points": 290,
+   "narrowest_lon_extent": 307.61,
+   "narrowest_west_east": [
+    81.385,
+    388.999
+   ],
+   "naive_width": 311.29
+  },
+  {
+   "id": "wikidata:Q3918608",
+   "bbox": [
+    -157.82251,
+    -37.81344,
+    177.26097,
+    61.21561
+   ],
+   "n_points": 650,
+   "narrowest_lon_extent": 323.19,
+   "narrowest_west_east": [
+    -9.686,
+    313.508
+   ],
+   "naive_width": 335.08
+  },
+  {
+   "id": "wikidata:Q2746220",
+   "bbox": [
+    -149.88333,
+    -45.0333,
+    177.43006,
+    61.17359
+   ],
+   "n_points": 442,
+   "narrowest_lon_extent": 311.6,
+   "narrowest_west_east": [
+    -9.225,
+    302.372
+   ],
+   "naive_width": 327.31
+  },
+  {
+   "id": "wikidata:Q1969162",
+   "bbox": [
+    -157.82664,
+    -37.81556,
+    177.36955,
+    53.5422
+   ],
+   "n_points": 253,
+   "narrowest_lon_extent": 331.83,
+   "narrowest_west_east": [
+    -123.531,
+    208.298
+   ],
+   "naive_width": 335.2
+  },
+  {
+   "id": "wikidata:Q38076",
+   "bbox": [
+    -159.58488,
+    -79.86448,
+    178.02582,
+    66.49549
+   ],
+   "n_points": 34826,
+   "narrowest_lon_extent": 328.31,
+   "narrowest_west_east": [
+    91.127,
+    419.438
+   ],
+   "naive_width": 337.61
+  },
+  {
+   "id": "wikidata:Q598884",
+   "bbox": [
+    -157.83603,
+    -45.0287,
+    177.37889,
+    64.1396
+   ],
+   "n_points": 525,
+   "narrowest_lon_extent": 333.55,
+   "narrowest_west_east": [
+    -123.14,
+    210.414
+   ],
+   "naive_width": 335.21
+  },
+  {
+   "id": "wikidata:Q5880423",
+   "bbox": [
+    -157.83101,
+    -38.71212,
+    174.76468,
+    61.17718
+   ],
+   "n_points": 3268,
+   "narrowest_lon_extent": 320.87,
+   "narrowest_west_east": [
+    -9.3,
+    311.572
+   ],
+   "naive_width": 332.6
+  },
+  {
+   "id": "wikidata:Q13636126",
+   "bbox": [
+    -159.44363,
+    13.10562,
+    139.13131,
+    57.05568
+   ],
+   "n_points": 80,
+   "narrowest_lon_extent": 244.37,
+   "narrowest_west_east": [
+    127.859,
+    372.233
+   ],
+   "naive_width": 298.57
+  },
+  {
+   "id": "wikidata:Q259340",
+   "bbox": [
+    -130.32454,
+    -38.35706,
+    153.54524,
+    59.85914
+   ],
+   "n_points": 54073,
+   "narrowest_lon_extent": 279.83,
+   "narrowest_west_east": [
+    98.274,
+    378.103
+   ],
+   "naive_width": 283.87
+  },
+  {
+   "id": "wikidata:Q113152464",
+   "bbox": [
+    -124.20956,
+    -43.49839,
+    172.61003,
+    67.85144
+   ],
+   "n_points": 248,
+   "narrowest_lon_extent": 264.66,
+   "narrowest_west_east": [
+    115.932,
+    380.593
+   ],
+   "naive_width": 296.82
+  },
+  {
+   "id": "wikidata:Q864407",
+   "bbox": [
+    -159.3822,
+    13.4927,
+    144.7966,
+    64.8572
+   ],
+   "n_points": 2208,
+   "narrowest_lon_extent": 162.42,
+   "narrowest_west_east": [
+    144.797,
+    307.219
+   ],
+   "naive_width": 304.18
+  },
+  {
+   "id": "wikidata:Q55525150",
+   "bbox": [
+    -149.93782,
+    -23.49716,
+    139.92741,
+    61.17438
+   ],
+   "n_points": 532,
+   "narrowest_lon_extent": 251.04,
+   "narrowest_west_east": [
+    116.408,
+    367.45
+   ],
+   "naive_width": 289.87
+  },
+  {
+   "id": "wikidata:Q5416522",
+   "bbox": [
+    -122.80055,
+    22.52131,
+    121.61147,
+    47.62423
+   ],
+   "n_points": 49,
+   "narrowest_lon_extent": 205.29,
+   "narrowest_west_east": [
+    81.283,
+    286.574
+   ],
+   "naive_width": 244.41
+  },
+  {
+   "id": "wikidata:Q113152432",
+   "bbox": [
+    -117.85315,
+    -37.86253,
+    145.0354,
+    48.3906
+   ],
+   "n_points": 140,
+   "narrowest_lon_extent": 143.85,
+   "narrowest_west_east": [
+    144.906,
+    288.76
+   ],
+   "naive_width": 262.89
+  },
+  {
+   "id": "wikidata:Q1162859",
+   "bbox": [
+    -159.33703,
+    -38.94184,
+    178.42147,
+    62.02199
+   ],
+   "n_points": 991,
+   "narrowest_lon_extent": 321.21,
+   "narrowest_west_east": [
+    178.421,
+    499.633
+   ],
+   "naive_width": 337.76
+  },
+  {
+   "id": "wikidata:Q109329542",
+   "bbox": [
+    -122.0742,
+    -54.80424,
+    135.50199,
+    47.49282
+   ],
+   "n_points": 181,
+   "narrowest_lon_extent": 242.84,
+   "narrowest_west_east": [
+    73.756,
+    316.599
+   ],
+   "naive_width": 257.58
+  },
+  {
+   "id": "wikidata:Q2504643",
+   "bbox": [
+    -157.834,
+    -45.0286,
+    177.3564,
+    64.84005
+   ],
+   "n_points": 604,
+   "narrowest_lon_extent": 322.46,
+   "narrowest_west_east": [
+    -9.144,
+    313.321
+   ],
+   "naive_width": 335.19
+  },
+  {
+   "id": "wikidata:Q5333330",
+   "bbox": [
+    -124.06062,
+    -38.35108,
+    146.86176,
+    51.06872
+   ],
+   "n_points": 530,
+   "narrowest_lon_extent": 177.97,
+   "narrowest_west_east": [
+    115.911,
+    293.882
+   ],
+   "naive_width": 270.92
+  },
+  {
+   "id": "wikidata:Q24907770",
+   "bbox": [
+    -123.04767,
+    -36.60559,
+    108.22224,
+    53.43017
+   ],
+   "n_points": 265,
+   "narrowest_lon_extent": 206.68,
+   "narrowest_west_east": [
+    103.968,
+    310.652
+   ],
+   "naive_width": 231.27
+  },
+  {
+   "id": "wikidata:Q64605184",
+   "bbox": [
+    -157.83227,
+    -27.96645,
+    153.42703,
+    48.8468
+   ],
+   "n_points": 18,
+   "narrowest_lon_extent": 294.65,
+   "narrowest_west_east": [
+    2.313,
+    296.963
+   ],
+   "naive_width": 311.26
+  },
+  {
+   "id": "wikidata:Q634831",
+   "bbox": [
+    -171.75965,
+    -41.13346,
+    177.36742,
+    61.21674
+   ],
+   "n_points": 440,
+   "narrowest_lon_extent": 333.26,
+   "narrowest_west_east": [
+    -123.141,
+    210.123
+   ],
+   "naive_width": 349.13
+  },
+  {
+   "id": "wikidata:Q3239392",
+   "bbox": [
+    -156.4409,
+    -5.86348,
+    135.49159,
+    60.17368
+   ],
+   "n_points": 41,
+   "narrowest_lon_extent": 289.78,
+   "narrowest_west_east": [
+    -6.805,
+    282.972
+   ],
+   "naive_width": 291.93
+  }
+ ],
+ "fixes_in_manifest": [
+  {
+   "id": "state:02",
+   "geo": [
+    -179.23109,
+    51.17509,
+    179.85968,
+    71.43979
+   ],
+   "ours": [
+    -187.6522,
+    51.1751,
+    -129.9742,
+    71.4398
+   ],
+   "rule": "date line: widest-gap rule on the s002 geometry",
+   "source": "geo/states/tiger2024/states_2024_s002.geojson.gz (Geo's index row gives naive minx/maxx)"
+  },
+  {
+   "id": "county:02016",
+   "geo": [
+    -179.23109,
+    51.17509,
+    179.85968,
+    57.30527
+   ],
+   "ours": [
+    -187.6522,
+    51.1751,
+    -165.9227,
+    57.3053
+   ],
+   "rule": "date line: widest-gap rule on the s002 geometry",
+   "source": "geo/counties/tiger2024/county_2024_s002.geojson.gz (Geo's index row gives naive minx/maxx)"
+  },
+  {
+   "id": "cd118:0200",
+   "geo": [
+    -179.23109,
+    51.17509,
+    179.85968,
+    71.43979
+   ],
+   "ours": [
+    -187.6522,
+    51.1751,
+    -129.9742,
+    71.4398
+   ],
+   "rule": "date line: widest-gap rule on the s002 geometry",
+   "source": "geo/cd/cd118/ushouse_cd118_s002.geojson.gz (Geo's index row gives naive minx/maxx)"
+  },
+  {
+   "id": "cd119:0200",
+   "geo": [
+    -179.23109,
+    51.17509,
+    179.85968,
+    71.43979
+   ],
+   "ours": [
+    -187.6522,
+    51.1751,
+    -129.9742,
+    71.4398
+   ],
+   "rule": "date line: widest-gap rule on the s002 geometry",
+   "source": "geo/cd/cd119/ushouse_cd119_s002.geojson.gz (Geo's index row gives naive minx/maxx)"
+  },
+  {
+   "id": "sldl:02037",
+   "geo": [
+    -179.23109,
+    51.17509,
+    179.85968,
+    62.29264
+   ],
+   "ours": [
+    -187.6522,
+    51.1751,
+    -150.7791,
+    62.2926
+   ],
+   "rule": "date line: widest-gap rule on the s002 geometry",
+   "source": "geo/sldl/tiger2024/sld_sldl_2024_s002.geojson.gz (Geo's index row gives naive minx/maxx)"
+  },
+  {
+   "id": "sldu:0200S",
+   "geo": [
+    -179.23109,
+    51.17509,
+    179.85968,
+    62.29264
+   ],
+   "ours": [
+    -187.6522,
+    51.1751,
+    -150.7791,
+    62.2926
+   ],
+   "rule": "date line: widest-gap rule on the s002 geometry",
+   "source": "geo/sldu/tiger2024/sld_sldu_2024_s002.geojson.gz (Geo's index row gives naive minx/maxx)"
+  },
+  {
+   "id": "muni:cousub:0201601615",
+   "geo": [
+    -179.23109,
+    51.17509,
+    179.85968,
+    57.30527
+   ],
+   "ours": [
+    -187.6522,
+    51.1751,
+    -165.9227,
+    57.3053
+   ],
+   "rule": "date line: widest-gap rule on the load geometry",
+   "source": "geo/cousub/tiger2024/by_state/cousub_2024_02.geojson.gz (Geo's index row gives naive minx/maxx)"
+  },
+  {
+   "id": "country:fj",
+   "geo": [
+    176.87902,
+    -21.04206,
+    -178.22963,
+    -12.46181
+   ],
+   "ours": [
+    176.87902,
+    -21.04206,
+    181.77037,
+    -12.46181
+   ],
+   "rule": "date line: RFC 7946 west>east converted to a continuous bbox from the s002 geometry (widest-gap rule)",
+   "source": "geo/world/countries/lsib11_4/world_countries_lsib11_4_s002.geojson.gz"
+  },
+  {
+   "id": "country:ki",
+   "geo": [
+    169.52064,
+    -11.44638,
+    -150.19551,
+    4.69918
+   ],
+   "ours": [
+    -190.47936,
+    -11.44638,
+    -150.19551,
+    4.69918
+   ],
+   "rule": "date line: RFC 7946 west>east converted to a continuous bbox from the s002 geometry (widest-gap rule)",
+   "source": "geo/world/countries/lsib11_4/world_countries_lsib11_4_s002.geojson.gz"
+  },
+  {
+   "id": "country:nz",
+   "geo": [
+    165.86874,
+    -52.62086,
+    -175.83095,
+    -29.23065
+   ],
+   "ours": [
+    165.86874,
+    -52.62086,
+    184.16905,
+    -29.23065
+   ],
+   "rule": "date line: RFC 7946 west>east converted to a continuous bbox from the s002 geometry (widest-gap rule)",
+   "source": "geo/world/countries/lsib11_4/world_countries_lsib11_4_s002.geojson.gz"
+  },
+  {
+   "id": "country:ru",
+   "geo": [
+    19.63866,
+    41.18578,
+    -168.99697,
+    81.85732
+   ],
+   "ours": [
+    19.63866,
+    41.18578,
+    191.00303,
+    81.85732
+   ],
+   "rule": "date line: RFC 7946 west>east converted to a continuous bbox from the s002 geometry (widest-gap rule)",
+   "source": "geo/world/countries/lsib11_4/world_countries_lsib11_4_s002.geojson.gz"
+  },
+  {
+   "id": "country:um",
+   "geo": [
+    166.59904,
+    -0.38084,
+    -75.00171,
+    28.26791
+   ],
+   "ours": [
+    -193.40096,
+    -0.38084,
+    -75.00171,
+    28.26791
+   ],
+   "rule": "date line: RFC 7946 west>east converted to a continuous bbox from the s002 geometry (widest-gap rule)",
+   "source": "geo/world/countries/lsib11_4/world_countries_lsib11_4_s002.geojson.gz"
+  },
+  {
+   "id": "country:us",
+   "geo": [
+    172.43646,
+    18.91019,
+    -66.94923,
+    71.38663
+   ],
+   "ours": [
+    -187.56354,
+    18.91019,
+    -66.94923,
+    71.38663
+   ],
+   "rule": "date line: RFC 7946 west>east converted to a continuous bbox from the s002 geometry (widest-gap rule)",
+   "source": "geo/world/countries/lsib11_4/world_countries_lsib11_4_s002.geojson.gz"
+  }
+ ],
+ "PASS": true,
+ "wide_point_set_list": [
+  {
+   "id": "wikidata:Q5653536",
+   "bbox": [
+    -157.85988,
+    -37.82822,
+    153.42718,
+    59.38126
+   ],
+   "n_points": 290,
+   "narrowest_lon_extent": 307.61,
+   "narrowest_west_east": [
+    81.385,
+    388.999
+   ],
+   "naive_width": 311.29
+  },
+  {
+   "id": "wikidata:Q109275422",
+   "bbox": [
+    -157.831,
+    -37.81817,
+    144.99663,
+    55.20684
+   ],
+   "n_points": 172,
+   "narrowest_lon_extent": 302.83,
+   "narrowest_west_east": [
+    -157.831,
+    144.997
+   ],
+   "naive_width": 302.83
+  },
+  {
+   "id": "wikidata:Q60750454",
+   "bbox": [
+    -121.99545,
+    -45.03296,
+    174.76466,
+    59.40694
+   ],
+   "n_points": 168,
+   "narrowest_lon_extent": 296.76,
+   "narrowest_west_east": [
+    -121.995,
+    174.765
+   ],
+   "naive_width": 296.76
+  },
+  {
+   "id": "wikidata:Q112144350",
+   "bbox": [
+    -103.34395,
+    -13.51647,
+    121.47782,
+    51.92291
+   ],
+   "n_points": 10,
+   "narrowest_lon_extent": 224.82,
+   "narrowest_west_east": [
+    -103.344,
+    121.478
+   ],
+   "naive_width": 224.82
+  },
+  {
+   "id": "wikidata:Q19872869",
+   "bbox": [
+    -159.46582,
+    -35.27295,
+    149.13062,
+    60.16514
+   ],
+   "n_points": 309,
+   "narrowest_lon_extent": 308.6,
+   "narrowest_west_east": [
+    -159.466,
+    149.131
+   ],
+   "naive_width": 308.6
+  },
+  {
+   "id": "wikidata:Q2143252",
+   "bbox": [
+    -157.84314,
+    -33.40294,
+    127.78802,
+    53.55239
+   ],
+   "n_points": 183,
+   "narrowest_lon_extent": 285.63,
+   "narrowest_west_east": [
+    -157.843,
+    127.788
+   ],
+   "naive_width": 285.63
+  },
+  {
+   "id": "wikidata:Q3918608",
+   "bbox": [
+    -157.82251,
+    -37.81344,
+    177.26097,
+    61.21561
+   ],
+   "n_points": 650,
+   "narrowest_lon_extent": 323.19,
+   "narrowest_west_east": [
+    -9.686,
+    313.508
+   ],
+   "naive_width": 335.08
+  },
+  {
+   "id": "wikidata:Q70287020",
+   "bbox": [
+    -122.68175,
+    -33.93182,
+    151.18986,
+    69.67033
+   ],
+   "n_points": 193,
+   "narrowest_lon_extent": 273.87,
+   "narrowest_west_east": [
+    -122.682,
+    151.19
+   ],
+   "naive_width": 273.87
+  },
+  {
+   "id": "wikidata:Q2746220",
+   "bbox": [
+    -149.88333,
+    -45.0333,
+    177.43006,
+    61.17359
+   ],
+   "n_points": 442,
+   "narrowest_lon_extent": 311.6,
+   "narrowest_west_east": [
+    -9.225,
+    302.372
+   ],
+   "naive_width": 327.31
+  },
+  {
+   "id": "wikidata:Q1969162",
+   "bbox": [
+    -157.82664,
+    -37.81556,
+    177.36955,
+    53.5422
+   ],
+   "n_points": 253,
+   "narrowest_lon_extent": 331.83,
+   "narrowest_west_east": [
+    -123.531,
+    208.298
+   ],
+   "naive_width": 335.2
+  },
+  {
+   "id": "wikidata:Q38076",
+   "bbox": [
+    -159.58488,
+    -79.86448,
+    178.02582,
+    66.49549
+   ],
+   "n_points": 34826,
+   "narrowest_lon_extent": 328.31,
+   "narrowest_west_east": [
+    91.127,
+    419.438
+   ],
+   "naive_width": 337.61
+  },
+  {
+   "id": "wikidata:Q598884",
+   "bbox": [
+    -157.83603,
+    -45.0287,
+    177.37889,
+    64.1396
+   ],
+   "n_points": 525,
+   "narrowest_lon_extent": 333.55,
+   "narrowest_west_east": [
+    -123.14,
+    210.414
+   ],
+   "naive_width": 335.21
+  },
+  {
+   "id": "wikidata:Q5369524",
+   "bbox": [
+    -158.07488,
+    4.65248,
+    55.27806,
+    61.19273
+   ],
+   "n_points": 173,
+   "narrowest_lon_extent": 213.35,
+   "narrowest_west_east": [
+    -158.075,
+    55.278
+   ],
+   "naive_width": 213.35
+  },
+  {
+   "id": "wikidata:Q7958488",
+   "bbox": [
+    -122.40064,
+    -37.81846,
+    153.02214,
+    55.95502
+   ],
+   "n_points": 70,
+   "narrowest_lon_extent": 275.42,
+   "narrowest_west_east": [
+    -122.401,
+    153.022
+   ],
+   "naive_width": 275.42
+  },
+  {
+   "id": "wikidata:Q5430314",
+   "bbox": [
+    -149.88306,
+    -12.12483,
+    142.57074,
+    61.17489
+   ],
+   "n_points": 1470,
+   "narrowest_lon_extent": 292.45,
+   "narrowest_west_east": [
+    -149.883,
+    142.571
+   ],
+   "naive_width": 292.45
+  },
+  {
+   "id": "wikidata:Q5254663",
+   "bbox": [
+    -123.37515,
+    -18.89911,
+    121.4839,
+    55.94039
+   ],
+   "n_points": 145,
+   "narrowest_lon_extent": 244.86,
+   "narrowest_west_east": [
+    -123.375,
+    121.484
+   ],
+   "naive_width": 244.86
+  },
+  {
+   "id": "wikidata:Q1053170",
+   "bbox": [
+    -157.91988,
+    -41.46793,
+    153.0275,
+    63.99835
+   ],
+   "n_points": 1396,
+   "narrowest_lon_extent": 310.95,
+   "narrowest_west_east": [
+    -157.92,
+    153.028
+   ],
+   "naive_width": 310.95
+  },
+  {
+   "id": "wikidata:Q782200",
+   "bbox": [
+    -157.998,
+    -37.81403,
+    150.20693,
+    52.51005
+   ],
+   "n_points": 127,
+   "narrowest_lon_extent": 308.2,
+   "narrowest_west_east": [
+    -157.998,
+    150.207
+   ],
+   "naive_width": 308.2
+  },
+  {
+   "id": "wikidata:Q113152349",
+   "bbox": [
+    -124.1919,
+    -38.38713,
+    147.98,
+    65.58301
+   ],
+   "n_points": 1254,
+   "narrowest_lon_extent": 272.17,
+   "narrowest_west_east": [
+    -124.192,
+    147.98
+   ],
+   "naive_width": 272.17
+  },
+  {
+   "id": "wikidata:Q7315394",
+   "bbox": [
+    -158.07539,
+    -22.97408,
+    55.27528,
+    61.1894
+   ],
+   "n_points": 979,
+   "narrowest_lon_extent": 213.35,
+   "narrowest_west_east": [
+    -158.075,
+    55.275
+   ],
+   "naive_width": 213.35
+  },
+  {
+   "id": "wikidata:Q5880423",
+   "bbox": [
+    -157.83101,
+    -38.71212,
+    174.76468,
+    61.17718
+   ],
+   "n_points": 3268,
+   "narrowest_lon_extent": 320.87,
+   "narrowest_west_east": [
+    -9.3,
+    311.572
+   ],
+   "naive_width": 332.6
+  },
+  {
+   "id": "wikidata:Q13636126",
+   "bbox": [
+    -159.44363,
+    13.10562,
+    139.13131,
+    57.05568
+   ],
+   "n_points": 80,
+   "narrowest_lon_extent": 244.37,
+   "narrowest_west_east": [
+    127.859,
+    372.233
+   ],
+   "naive_width": 298.57
+  },
+  {
+   "id": "wikidata:Q136125302",
+   "bbox": [
+    -123.04381,
+    12.9385,
+    135.77586,
+    57.65079
+   ],
+   "n_points": 147,
+   "narrowest_lon_extent": 258.82,
+   "narrowest_west_east": [
+    -123.044,
+    135.776
+   ],
+   "naive_width": 258.82
+  },
+  {
+   "id": "wikidata:Q2717882",
+   "bbox": [
+    -123.38666,
+    -45.02576,
+    178.42265,
+    60.2023
+   ],
+   "n_points": 1095,
+   "narrowest_lon_extent": 301.81,
+   "narrowest_west_east": [
+    -123.387,
+    178.423
+   ],
+   "naive_width": 301.81
+  },
+  {
+   "id": "wikidata:Q259340",
+   "bbox": [
+    -130.32454,
+    -38.35706,
+    153.54524,
+    59.85914
+   ],
+   "n_points": 54073,
+   "narrowest_lon_extent": 279.83,
+   "narrowest_west_east": [
+    98.274,
+    378.103
+   ],
+   "naive_width": 283.87
+  },
+  {
+   "id": "wikidata:Q855525",
+   "bbox": [
+    -151.76853,
+    -16.52859,
+    139.7615,
+    53.5508
+   ],
+   "n_points": 53,
+   "narrowest_lon_extent": 291.0,
+   "narrowest_west_east": [
+    -8.029,
+    282.975
+   ],
+   "naive_width": 291.53
+  },
+  {
+   "id": "wikidata:Q30632909",
+   "bbox": [
+    -122.68042,
+    -33.92811,
+    135.49342,
+    64.14648
+   ],
+   "n_points": 45,
+   "narrowest_lon_extent": 258.17,
+   "narrowest_west_east": [
+    -122.68,
+    135.493
+   ],
+   "naive_width": 258.17
+  },
+  {
+   "id": "wikidata:Q113152464",
+   "bbox": [
+    -124.20956,
+    -43.49839,
+    172.61003,
+    67.85144
+   ],
+   "n_points": 248,
+   "narrowest_lon_extent": 264.66,
+   "narrowest_west_east": [
+    115.932,
+    380.593
+   ],
+   "naive_width": 296.82
+  },
+  {
+   "id": "wikidata:Q92021343",
+   "bbox": [
+    -122.68242,
+    -34.59221,
+    135.76912,
+    54.34749
+   ],
+   "n_points": 219,
+   "narrowest_lon_extent": 258.45,
+   "narrowest_west_east": [
+    -122.682,
+    135.769
+   ],
+   "naive_width": 258.45
+  },
+  {
+   "id": "wikidata:Q864407",
+   "bbox": [
+    -159.3822,
+    13.4927,
+    144.7966,
+    64.8572
+   ],
+   "n_points": 2208,
+   "narrowest_lon_extent": 162.42,
+   "narrowest_west_east": [
+    144.797,
+    307.219
+   ],
+   "naive_width": 304.18
+  },
+  {
+   "id": "wikidata:Q3268010",
+   "bbox": [
+    -124.79394,
+    9.99064,
+    109.24087,
+    70.99502
+   ],
+   "n_points": 7859,
+   "narrowest_lon_extent": 234.03,
+   "narrowest_west_east": [
+    -124.794,
+    109.241
+   ],
+   "naive_width": 234.03
+  },
+  {
+   "id": "wikidata:Q55525150",
+   "bbox": [
+    -149.93782,
+    -23.49716,
+    139.92741,
+    61.17438
+   ],
+   "n_points": 532,
+   "narrowest_lon_extent": 251.04,
+   "narrowest_west_east": [
+    116.408,
+    367.45
+   ],
+   "naive_width": 289.87
+  },
+  {
+   "id": "wikidata:Q112144335",
+   "bbox": [
+    -121.88866,
+    22.98822,
+    120.19758,
+    39.76422
+   ],
+   "n_points": 7,
+   "narrowest_lon_extent": 242.09,
+   "narrowest_west_east": [
+    -121.889,
+    120.198
+   ],
+   "naive_width": 242.09
+  },
+  {
+   "id": "wikidata:Q5416522",
+   "bbox": [
+    -122.80055,
+    22.52131,
+    121.61147,
+    47.62423
+   ],
+   "n_points": 49,
+   "narrowest_lon_extent": 205.29,
+   "narrowest_west_east": [
+    81.283,
+    286.574
+   ],
+   "naive_width": 244.41
+  },
+  {
+   "id": "wikidata:Q1439966",
+   "bbox": [
+    -149.88837,
+    -37.469,
+    174.76402,
+    61.21487
+   ],
+   "n_points": 538,
+   "narrowest_lon_extent": 324.65,
+   "narrowest_west_east": [
+    -149.888,
+    174.764
+   ],
+   "naive_width": 324.65
+  },
+  {
+   "id": "wikidata:Q113152432",
+   "bbox": [
+    -117.85315,
+    -37.86253,
+    145.0354,
+    48.3906
+   ],
+   "n_points": 140,
+   "narrowest_lon_extent": 143.85,
+   "narrowest_west_east": [
+    144.906,
+    288.76
+   ],
+   "naive_width": 262.89
+  },
+  {
+   "id": "wikidata:Q7605116",
+   "bbox": [
+    -149.88032,
+    -23.5848,
+    100.58067,
+    61.18993
+   ],
+   "n_points": 365,
+   "narrowest_lon_extent": 250.46,
+   "narrowest_west_east": [
+    -149.88,
+    100.581
+   ],
+   "naive_width": 250.46
+  },
+  {
+   "id": "wikidata:Q5911596",
+   "bbox": [
+    -122.67772,
+    -37.821,
+    174.76372,
+    60.16404
+   ],
+   "n_points": 209,
+   "narrowest_lon_extent": 297.44,
+   "narrowest_west_east": [
+    -122.678,
+    174.764
+   ],
+   "naive_width": 297.44
+  },
+  {
+   "id": "wikidata:Q1162859",
+   "bbox": [
+    -159.33703,
+    -38.94184,
+    178.42147,
+    62.02199
+   ],
+   "n_points": 991,
+   "narrowest_lon_extent": 321.21,
+   "narrowest_west_east": [
+    178.421,
+    499.633
+   ],
+   "naive_width": 337.76
+  },
+  {
+   "id": "wikidata:Q109329542",
+   "bbox": [
+    -122.0742,
+    -54.80424,
+    135.50199,
+    47.49282
+   ],
+   "n_points": 181,
+   "narrowest_lon_extent": 242.84,
+   "narrowest_west_east": [
+    73.756,
+    316.599
+   ],
+   "naive_width": 257.58
+  },
+  {
+   "id": "wikidata:Q113152195",
+   "bbox": [
+    -124.23268,
+    -43.52995,
+    172.59184,
+    65.82501
+   ],
+   "n_points": 1551,
+   "narrowest_lon_extent": 296.82,
+   "narrowest_west_east": [
+    -124.233,
+    172.592
+   ],
+   "naive_width": 296.82
+  },
+  {
+   "id": "wikidata:Q5887912",
+   "bbox": [
+    -149.88514,
+    21.53326,
+    128.1333,
+    61.1779
+   ],
+   "n_points": 730,
+   "narrowest_lon_extent": 277.77,
+   "narrowest_west_east": [
+    75.974,
+    353.74
+   ],
+   "naive_width": 278.02
+  },
+  {
+   "id": "wikidata:Q2504643",
+   "bbox": [
+    -157.834,
+    -45.0286,
+    177.3564,
+    64.84005
+   ],
+   "n_points": 604,
+   "narrowest_lon_extent": 322.46,
+   "narrowest_west_east": [
+    -9.144,
+    313.321
+   ],
+   "naive_width": 335.19
+  },
+  {
+   "id": "wikidata:Q5333330",
+   "bbox": [
+    -124.06062,
+    -38.35108,
+    146.86176,
+    51.06872
+   ],
+   "n_points": 530,
+   "narrowest_lon_extent": 177.97,
+   "narrowest_west_east": [
+    115.911,
+    293.882
+   ],
+   "naive_width": 270.92
+  },
+  {
+   "id": "wikidata:Q24907770",
+   "bbox": [
+    -123.04767,
+    -36.60559,
+    108.22224,
+    53.43017
+   ],
+   "n_points": 265,
+   "narrowest_lon_extent": 206.68,
+   "narrowest_west_east": [
+    103.968,
+    310.652
+   ],
+   "naive_width": 231.27
+  },
+  {
+   "id": "wikidata:Q64605184",
+   "bbox": [
+    -157.83227,
+    -27.96645,
+    153.42703,
+    48.8468
+   ],
+   "n_points": 18,
+   "narrowest_lon_extent": 294.65,
+   "narrowest_west_east": [
+    2.313,
+    296.963
+   ],
+   "naive_width": 311.26
+  },
+  {
+   "id": "wikidata:Q10454567",
+   "bbox": [
+    -149.90475,
+    -37.83473,
+    144.96968,
+    65.58507
+   ],
+   "n_points": 210,
+   "narrowest_lon_extent": 294.87,
+   "narrowest_west_east": [
+    -149.905,
+    144.97
+   ],
+   "naive_width": 294.87
+  },
+  {
+   "id": "wikidata:Q4734166",
+   "bbox": [
+    -149.88815,
+    -34.92352,
+    139.7657,
+    61.18807
+   ],
+   "n_points": 246,
+   "narrowest_lon_extent": 289.65,
+   "narrowest_west_east": [
+    -149.888,
+    139.766
+   ],
+   "naive_width": 289.65
+  },
+  {
+   "id": "wikidata:Q634831",
+   "bbox": [
+    -171.75965,
+    -41.13346,
+    177.36742,
+    61.21674
+   ],
+   "n_points": 440,
+   "narrowest_lon_extent": 333.26,
+   "narrowest_west_east": [
+    -123.141,
+    210.123
+   ],
+   "naive_width": 349.13
+  },
+  {
+   "id": "wikidata:Q19903229",
+   "bbox": [
+    -159.347,
+    -37.81342,
+    151.20327,
+    65.67889
+   ],
+   "n_points": 190,
+   "narrowest_lon_extent": 310.55,
+   "narrowest_west_east": [
+    -159.347,
+    151.203
+   ],
+   "naive_width": 310.55
+  },
+  {
+   "id": "wikidata:Q6410248",
+   "bbox": [
+    -122.67861,
+    -33.87508,
+    151.20779,
+    55.95179
+   ],
+   "n_points": 91,
+   "narrowest_lon_extent": 273.89,
+   "narrowest_west_east": [
+    -122.679,
+    151.208
+   ],
+   "naive_width": 273.89
+  },
+  {
+   "id": "wikidata:Q37158",
+   "bbox": [
+    -159.45883,
+    -41.45506,
+    153.43137,
+    67.27797
+   ],
+   "n_points": 34979,
+   "narrowest_lon_extent": 312.89,
+   "narrowest_west_east": [
+    -159.459,
+    153.431
+   ],
+   "naive_width": 312.89
+  },
+  {
+   "id": "wikidata:Q91948072",
+   "bbox": [
+    -123.00366,
+    -37.82704,
+    145.0202,
+    55.47904
+   ],
+   "n_points": 134,
+   "narrowest_lon_extent": 268.02,
+   "narrowest_west_east": [
+    -123.004,
+    145.02
+   ],
+   "naive_width": 268.02
+  },
+  {
+   "id": "wikidata:Q3239392",
+   "bbox": [
+    -156.4409,
+    -5.86348,
+    135.49159,
+    60.17368
+   ],
+   "n_points": 41,
+   "narrowest_lon_extent": 289.78,
+   "narrowest_west_east": [
+    -6.805,
+    282.972
+   ],
+   "naive_width": 291.93
+  },
+  {
+   "id": "wikidata:Q5646230",
+   "bbox": [
+    -158.05326,
+    -41.13394,
+    129.51489,
+    64.8581
+   ],
+   "n_points": 2574,
+   "narrowest_lon_extent": 287.57,
+   "narrowest_west_east": [
+    -158.053,
+    129.515
+   ],
+   "naive_width": 287.57
+  }
+ ]
+}

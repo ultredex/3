@@ -1,0 +1,25 @@
+# dex4a (https://dex4a.ultredex.workers.dev). Alpha channel: active integration.
+# Same Worker entry, compatibility date, and static assets as wr/wrangler.jsonc.
+# Stage assets first with deploy/prepare-worker-assets.sh into ../deploy/stage.
+# Do not point this at app/public alone: that tree has no snapshot.
+# account_id is pinned to the Ultredex Cloudflare account in admin/wrangler.jsonc
+# and deploy/deploy.sh, so a deploy cannot land on the wrong account.
+# No DATABASE_URL. Free tiers only.
+# Cycle 1 uses no feature flags (FEATURES = ""). Flags start in cycle 2.
+# Leave wr/wrangler.jsonc untouched. This file does not deploy.
+name = "dex4a"
+main = "worker.mjs"
+compatibility_date = "2026-11-09"
+account_id = "70fb78652c6b23388e9701fdc675342d"
+workers_dev = true
+preview_urls = false
+
+[assets]
+directory = "../deploy/stage"
+binding = "ASSETS"
+html_handling = "none"
+not_found_handling = "none"
+run_worker_first = ["/snap/*.pmtiles"]
+
+[vars]
+FEATURES = ""

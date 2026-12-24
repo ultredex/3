@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>if(new URLSearchParams(location.search).get("embed")==="1")document.documentElement.classList.add("udx-embed");</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Ultredex</title>
+<!-- dex300 -->
+<!-- UDX-PRELOAD -->
+<script>window.__udxPre={};["/snap/udx046/manifest.efd95514142520be9c5b3ab2850c5d06.json","/snap/udx046/search/dex-head.97e6c7fb.json","/snap/udx046/topics.8c8e12c4.json","/snap/udx046/geo-index.501575c8.boot.json"].forEach(function(u){var p=fetch(u);p.catch(function(){});window.__udxPre[u]=p});window.__udxCur={"v":1,"dv":"udx046","manifest":"/snap/udx046/manifest.efd95514142520be9c5b3ab2850c5d06.json"};Promise.race(Object.keys(window.__udxPre).map(function(k){return window.__udxPre[k]})).then(function(){var d=document,L=window.__udxLib={};["/lib/leaflet.css","/lib/leaflet.js","/listpts.js"].forEach(function(u){if(d.querySelector('[src="'+u+'"],[href="'+u+'"]'))return;var c=/\.css$/.test(u),e=d.createElement(c?"link":"script");L[u]=new Promise(function(y,n){e.onload=function(){y()};e.onerror=function(){n(new Error("could not load "+u))}});L[u].catch(function(){});if(c){e.rel="stylesheet";e.href=u;d.head.insertBefore(e,d.querySelector('link[href="/app.dex256.46a4f1d6379b9cad1868ebe81cb64b1b.css"]'))}else{e.src=u;d.head.appendChild(e)}});var D=window.__udxDir={};D["/snap/udx046/tiles/states_2024.7fe16384.pmtiles"]=(function(){var u="/snap/udx046/tiles/states_2024.7fe16384.pmtiles";(window.__udxSide=window.__udxSide||{})[u]={size:2000783,chunk:65536};var L=10281;var kick,gate=new Promise(function(go){kick=go});(window.__udxChunkP=window.__udxChunkP||{})[u]=gate;var s=window.__udxLeave;fetch(u+".r/000000",s?{signal:s.signal}:void 0).then(function(r){if(!r||!r.ok)return null;return r.arrayBuffer().then(function(buf){return new Uint8Array(buf)})},function(){return null}).then(function(b){kick(b||null)},function(){kick(null)});var p=gate.then(function(b){if(!b||b.length<127)return null;var n=Math.min(b.length,L);return new Response(b.slice(0,n),{status:206})});p.catch(function(){});return p})()},function(){});(function(){if(window.__udxLeave||typeof AbortController!="function")return;var a=window.__udxLeave=new AbortController();addEventListener("beforeunload",function(){a.abort()})})()</script>
+<!-- /UDX-PRELOAD -->
+<link rel="stylesheet" href="/app.dex256.46a4f1d6379b9cad1868ebe81cb64b1b.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<div id="map" aria-label="Map"></div>
+<div id="geofs" hidden></div>
+
+<div id="barSearch" class="v2bar">
+  <div class="grow vtitle" id="vtitle">Ultredex</div>
+  <div class="seg" role="tablist" aria-label="Dex or People">
+    <button id="tDex" class="chip on" role="tab" aria-selected="true">Dex</button>
+    <button id="tPeople" class="chip" role="tab" aria-selected="false">People</button>
+  </div>
+  <div class="fieldwrap grow" id="qWrap">
+    <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search the Dex" aria-label="Search" aria-autocomplete="inline">
+    <button id="qx" class="x" aria-label="Clear search" hidden>×</button>
+  </div>
+  <div class="menuwrap">
+    <button id="dexBtn" class="chip" aria-haspopup="true" aria-expanded="false">All Dex ▾</button>
+    <button id="dexX" class="x" aria-label="Clear Dex type" hidden>×</button>
+    <div id="dexMenu" class="menu" hidden></div>
+  </div>
+  <button class="rbtn" id="bSearch" type="button" aria-label="Search" title="Search" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
+</div>
+
+<div id="barGeo" class="v2bar">
+  <div id="crumbs" class="crumbs grow"></div>
+  <span id="pcPick" class="pcpick" hidden><span class="lbl"></span><button id="pcX" class="x" aria-label="Clear postal code">×</button></span>
+  <button id="geoX" class="x" aria-label="Clear geo" hidden>×</button>
+  <button class="rbtn" id="bGeo" type="button" aria-label="Geography filter" title="Geography filter" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h11M4 18h7"/></svg></button>
+</div>
+
+<div id="barTopic" class="v2bar">
+  <div class="menuwrap">
+    <button id="topicBtn" class="chip" aria-haspopup="true" aria-expanded="false">Topic ▾</button>
+    <div id="topicMenu" class="menu" hidden></div>
+  </div>
+  <div id="topicCur" class="grow topiccur"></div>
+  <button id="topicX" class="x" aria-label="Clear topic" hidden>×</button>
+</div>
+
+<div id="rail" class="rail"></div>
+
+<section id="panel" class="panel" aria-live="polite">
+  <div id="listView">
+    <div id="listHead" class="listhead"></div>
+    <ol id="list"></ol>
+    <div id="listMore" class="listmore"></div>
+    <div id="listExtra"></div>
+  </div>
+  <article id="profile" hidden></article>
+  <div id="savedView" hidden></div>
+  <div id="newsView" hidden></div>
+  <div id="dexView" hidden></div>
+</section>
+
+<div id="barBottom" class="v2bar">
+  <div id="count" class="bottomlbl" aria-live="polite" hidden></div>
+  <div class="fieldwrap grow">
+    <input id="gq" type="search" inputmode="search" enterkeyhint="go" autocomplete="off" spellcheck="false" placeholder="United States" aria-label="Go to a place">
+    <div id="geoMenu" class="menu" hidden></div>
+  </div>
+  <button class="rbtn on" id="bGlobe" type="button" aria-label="Map or list" title="Map or list" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></button>
+  <span class="build" id="build" title="Ultredex" hidden></span>
+</div>
+<div id="rail2" class="rail">
+  <div class="fmwrap"><div id="lyrRow" class="xrow" hidden></div><button id="bLyr" class="rbtn fm" type="button" aria-label="Boundaries" title="Boundaries" aria-expanded="false" data-fm="boundaries"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v6h9v10H9v-6H4z"/><circle cx="14" cy="15" r="1.6"/></svg></button></div>
+</div>
+<script>(function(){if(new URLSearchParams(location.search).get("embed")==="1"){document.documentElement.classList.add("udx-embed");var n=document.getElementById("navTabs");if(n)n.remove();return;}if(document.getElementById("navTabs"))return;var e=document.createElement("nav");e.id="navTabs";e.setAttribute("aria-label","Sections");e.innerHTML='<button type="button" class="nt" data-tab="prof" id="navProf">Profile</button><button type="button" class="nt" data-tab="dir" id="navDir">Directory</button><div class="ntslot" aria-hidden="true"></div><button type="button" class="nt" data-tab="saved" id="navSaved">Saved</button><button type="button" class="nt" data-tab="news" id="navNews">News</button>';document.body.appendChild(e);})();</script>
+<script src="/app.dex300.2d303a031e6fab4918de5780d1b58cf9.js"></script>
+<script src="/wadm.dex279.60c70c1416c04b38e3629cbee270d44c.js" defer></script>
+</body>
+</html>
+<!-- ctype-fix 2026-11-27 -->

@@ -1,0 +1,189 @@
+"STATEFP
+(INCITS38)","OLD_COUNTYFP
+(INCITS31)",OLD_COUNTY_NAMELSAD,"NEW_COUNTYFP
+(INCITS31)",NEW_COUNTY_NAMELSAD,COUSUBFP,OLD_COUSUB_GEOID,NEW_COUSUB_GEOID,COUSUB_NAMELSAD,"COUSUBNS
+(INCITS446)",COUSUB_LSAD,COUSUB_FUNCSTAT,COUSUB_CLASSFP
+09,001,Fairfield County,120,Greater Bridgeport Planning Region,08070,=A2&B2&F2,=A2&D2&F2,Bridgeport town,00213396,43,C,T5
+09,001,Fairfield County,120,Greater Bridgeport Planning Region,23890,=A3&B3&F3,=A3&D3&F3,Easton town,00213427,43,A,T1
+09,001,Fairfield County,120,Greater Bridgeport Planning Region,26620,=A4&B4&F4,=A4&D4&F4,Fairfield town,00213429,43,A,T1
+09,001,Fairfield County,120,Greater Bridgeport Planning Region,48620,=A5&B5&F5,=A5&D5&F5,Monroe town,00213463,43,A,T1
+09,001,Fairfield County,120,Greater Bridgeport Planning Region,74190,=A6&B6&F6,=A6&D6&F6,Stratford town,00213514,43,A,T1
+09,001,Fairfield County,120,Greater Bridgeport Planning Region,77200,=A7&B7&F7,=A7&D7&F7,Trumbull town,00213518,43,A,T1
+09,001,Fairfield County,120,Greater Bridgeport Planning Region,00000,0900100000,0912000000,County subdivisions not defined,00000000,00,F,Z9
+09,001,Fairfield County,140,Naugatuck Valley Planning Region,68170,=A9&B9&F9,=A9&D9&F9,Shelton town,00213504,43,C,T5
+09,001,Fairfield County,190,Western Connecticut Planning Region,00000,=A10&B10&F10,=A10&D10&F10,County subdivisions not defined,00000000,00,F,Z9
+09,001,Fairfield County,190,Western Connecticut Planning Region,56060,=A11&B11&F11,=A11&D11&F11,Norwalk town,00213481,43,C,T5
+09,001,Fairfield County,190,Western Connecticut Planning Region,04720,=A12&B12&F12,=A12&D12&F12,Bethel town,00213390,43,A,T1
+09,001,Fairfield County,190,Western Connecticut Planning Region,08980,=A13&B13&F13,=A13&D13&F13,Brookfield town,00213399,43,A,T1
+09,001,Fairfield County,190,Western Connecticut Planning Region,18500,=A14&B14&F14,=A14&D14&F14,Danbury town,00213415,43,C,T5
+09,001,Fairfield County,190,Western Connecticut Planning Region,18850,=A15&B15&F15,=A15&D15&F15,Darien town,00213416,43,A,T1
+09,001,Fairfield County,190,Western Connecticut Planning Region,33620,=A16&B16&F16,=A16&D16&F16,Greenwich town,00213435,43,A,T1
+09,001,Fairfield County,190,Western Connecticut Planning Region,50580,=A17&B17&F17,=A17&D17&F17,New Canaan town,00213468,43,A,T1
+09,001,Fairfield County,190,Western Connecticut Planning Region,50860,=A18&B18&F18,=A18&D18&F18,New Fairfield town,00213469,43,A,T1
+09,001,Fairfield County,190,Western Connecticut Planning Region,52980,=A19&B19&F19,=A19&D19&F19,Newtown town,00213475,43,A,T1
+09,001,Fairfield County,190,Western Connecticut Planning Region,63970,=A20&B20&F20,=A20&D20&F20,Ridgefield town,00213496,43,A,T1
+09,001,Fairfield County,190,Western Connecticut Planning Region,68310,=A21&B21&F21,=A21&D21&F21,Sherman town,00213505,43,A,T1
+09,001,Fairfield County,190,Western Connecticut Planning Region,73070,=A22&B22&F22,=A22&D22&F22,Stamford town,00213511,43,C,T5
+09,001,Fairfield County,190,Western Connecticut Planning Region,83430,=A23&B23&F23,=A23&D23&F23,Weston town,00213531,43,A,T1
+09,001,Fairfield County,190,Western Connecticut Planning Region,83500,=A24&B24&F24,=A24&D24&F24,Westport town,00213532,43,A,T1
+09,001,Fairfield County,190,Western Connecticut Planning Region,86370,=A25&B25&F25,=A25&D25&F25,Wilton town,00213535,43,A,T1
+09,001,Fairfield County,190,Western Connecticut Planning Region,63480,=A26&B26&F26,=A26&D26&F26,Redding town,00213495,43,A,T1
+09,003,Hartford County,110,Capitol Planning Region,12270,=A27&B27&F27,=A27&D27&F27,Canton town,00213404,43,A,T1
+09,003,Hartford County,110,Capitol Planning Region,32640,=A28&B28&F28,=A28&D28&F28,Granby town,00213434,43,A,T1
+09,003,Hartford County,110,Capitol Planning Region,45820,=A29&B29&F29,=A29&D29&F29,Marlborough town,00213457,43,A,T1
+09,003,Hartford County,110,Capitol Planning Region,02060,=A30&B30&F30,=A30&D30&F30,Avon town,00213385,43,A,T1
+09,003,Hartford County,110,Capitol Planning Region,04300,=A31&B31&F31,=A31&D31&F31,Berlin town,00213388,43,A,T1
+09,003,Hartford County,110,Capitol Planning Region,05910,=A32&B32&F32,=A32&D32&F32,Bloomfield town,00213392,43,A,T1
+09,003,Hartford County,110,Capitol Planning Region,22070,=A33&B33&F33,=A33&D33&F33,East Granby town,00213421,43,A,T1
+09,003,Hartford County,110,Capitol Planning Region,22630,=A34&B34&F34,=A34&D34&F34,East Hartford town,00213424,43,A,T1
+09,003,Hartford County,110,Capitol Planning Region,25990,=A35&B35&F35,=A35&D35&F35,Enfield town,00212332,43,A,T1
+09,003,Hartford County,110,Capitol Planning Region,27600,=A36&B36&F36,=A36&D36&F36,Farmington town,00213430,43,A,T1
+09,003,Hartford County,110,Capitol Planning Region,31240,=A37&B37&F37,=A37&D37&F37,Glastonbury town,00213432,43,A,T1
+09,003,Hartford County,110,Capitol Planning Region,37070,=A38&B38&F38,=A38&D38&F38,Hartford town,00213442,43,C,T5
+09,003,Hartford County,110,Capitol Planning Region,44700,=A39&B39&F39,=A39&D39&F39,Manchester town,00213455,43,A,T1
+09,003,Hartford County,110,Capitol Planning Region,50440,=A40&B40&F40,=A40&D40&F40,New Britain town,00213467,43,C,T5
+09,003,Hartford County,110,Capitol Planning Region,52140,=A41&B41&F41,=A41&D41&F41,Newington town,00213472,43,A,T1
+09,003,Hartford County,110,Capitol Planning Region,60120,=A42&B42&F42,=A42&D42&F42,Plainville town,00213488,43,A,T1
+09,003,Hartford County,110,Capitol Planning Region,68940,=A43&B43&F43,=A43&D43&F43,Simsbury town,00213506,43,A,T1
+09,003,Hartford County,110,Capitol Planning Region,70550,=A44&B44&F44,=A44&D44&F44,Southington town,00213508,43,A,T1
+09,003,Hartford County,110,Capitol Planning Region,71390,=A45&B45&F45,=A45&D45&F45,South Windsor town,00213509,43,A,T1
+09,003,Hartford County,110,Capitol Planning Region,82590,=A46&B46&F46,=A46&D46&F46,West Hartford town,00213529,43,A,T1
+09,003,Hartford County,110,Capitol Planning Region,84900,=A47&B47&F47,=A47&D47&F47,Wethersfield town,00213533,43,A,T1
+09,003,Hartford County,110,Capitol Planning Region,87000,=A48&B48&F48,=A48&D48&F48,Windsor town,00212354,43,A,T1
+09,003,Hartford County,110,Capitol Planning Region,87070,=A49&B49&F49,=A49&D49&F49,Windsor Locks town,00212355,43,A,T1
+09,003,Hartford County,110,Capitol Planning Region,24800,=A50&B50&F50,=A50&D50&F50,East Windsor town,00212329,43,A,T1
+09,003,Hartford County,110,Capitol Planning Region,65370,=A51&B51&F51,=A51&D51&F51,Rocky Hill town,00213497,43,A,T1
+09,003,Hartford County,110,Capitol Planning Region,74540,=A52&B52&F52,=A52&D52&F52,Suffield town,00212351,43,A,T1
+09,003,Hartford County,140,Naugatuck Valley Planning Region,08490,=A53&B53&F53,=A53&D53&F53,Bristol town,00213398,43,C,T5
+09,003,Hartford County,160,Northwest Hills Planning Region,10100,=A54&B54&F54,=A54&D54&F54,Burlington town,00213401,43,A,T1
+09,003,Hartford County,160,Northwest Hills Planning Region,37140,=A55&B55&F55,=A55&D55&F55,Hartland town,00213443,43,A,T1
+09,005,Litchfield County,140,Naugatuck Valley Planning Region,75730,=A56&B56&F56,=A56&D56&F56,Thomaston town,00213515,43,A,T1
+09,005,Litchfield County,140,Naugatuck Valley Planning Region,80490,=A57&B57&F57,=A57&D57&F57,Watertown town,00213527,43,A,T1
+09,005,Litchfield County,140,Naugatuck Valley Planning Region,87910,=A58&B58&F58,=A58&D58&F58,Woodbury town,00213540,43,A,T1
+09,005,Litchfield County,140,Naugatuck Valley Planning Region,60750,=A59&B59&F59,=A59&D59&F59,Plymouth town,00213489,43,A,T1
+09,005,Litchfield County,140,Naugatuck Valley Planning Region,04930,=A60&B60&F60,=A60&D60&F60,Bethlehem town,00213391,43,A,T1
+09,005,Litchfield County,160,Northwest Hills Planning Region,43370,=A61&B61&F61,=A61&D61&F61,Litchfield town,00213452,43,A,T1
+09,005,Litchfield County,160,Northwest Hills Planning Region,51350,=A62&B62&F62,=A62&D62&F62,New Hartford town,00213470,43,A,T1
+09,005,Litchfield County,160,Northwest Hills Planning Region,53470,=A63&B63&F63,=A63&D63&F63,Norfolk town,00213476,43,A,T1
+09,005,Litchfield County,160,Northwest Hills Planning Region,54030,=A64&B64&F64,=A64&D64&F64,North Canaan town,00213478,43,A,T1
+09,005,Litchfield County,160,Northwest Hills Planning Region,67960,=A65&B65&F65,=A65&D65&F65,Sharon town,00213503,43,A,T1
+09,005,Litchfield County,160,Northwest Hills Planning Region,76570,=A66&B66&F66,=A66&D66&F66,Torrington town,00213517,43,C,T5
+09,005,Litchfield County,160,Northwest Hills Planning Region,79510,=A67&B67&F67,=A67&D67&F67,Warren town,00213523,43,A,T1
+09,005,Litchfield County,160,Northwest Hills Planning Region,79720,=A68&B68&F68,=A68&D68&F68,Washington town,00213524,43,A,T1
+09,005,Litchfield County,160,Northwest Hills Planning Region,86440,=A69&B69&F69,=A69&D69&F69,Winchester town,00213536,43,A,T1
+09,005,Litchfield County,160,Northwest Hills Planning Region,02760,=A70&B70&F70,=A70&D70&F70,Barkhamsted town,00213386,43,A,T1
+09,005,Litchfield County,160,Northwest Hills Planning Region,65930,=A71&B71&F71,=A71&D71&F71,Roxbury town,00213498,43,A,T1
+09,005,Litchfield County,160,Northwest Hills Planning Region,66420,=A72&B72&F72,=A72&D72&F72,Salisbury town,00213500,43,A,T1
+09,005,Litchfield County,160,Northwest Hills Planning Region,10940,=A73&B73&F73,=A73&D73&F73,Canaan town,00213402,43,A,T1
+09,005,Litchfield County,160,Northwest Hills Planning Region,16050,=A74&B74&F74,=A74&D74&F74,Colebrook town,00213410,43,A,T1
+09,005,Litchfield County,160,Northwest Hills Planning Region,17240,=A75&B75&F75,=A75&D75&F75,Cornwall town,00213412,43,A,T1
+09,005,Litchfield County,160,Northwest Hills Planning Region,32290,=A76&B76&F76,=A76&D76&F76,Goshen town,00213433,43,A,T1
+09,005,Litchfield County,160,Northwest Hills Planning Region,37280,=A77&B77&F77,=A77&D77&F77,Harwinton town,00213444,43,A,T1
+09,005,Litchfield County,160,Northwest Hills Planning Region,40290,=A78&B78&F78,=A78&D78&F78,Kent town,00213446,43,A,T1
+09,005,Litchfield County,160,Northwest Hills Planning Region,49460,=A79&B79&F79,=A79&D79&F79,Morris town,00213465,43,A,T1
+09,005,Litchfield County,190,Western Connecticut Planning Region,52630,=A80&B80&F80,=A80&D80&F80,New Milford town,00213474,43,A,T1
+09,005,Litchfield County,190,Western Connecticut Planning Region,08210,=A81&B81&F81,=A81&D81&F81,Bridgewater town,00213397,43,A,T1
+09,007,Middlesex County,130,Lower Connecticut River Valley Planning Region,81680,=A82&B82&F82,=A82&D82&F82,Westbrook town,00213528,43,A,T1
+09,007,Middlesex County,130,Lower Connecticut River Valley Planning Region,00000,=A83&B83&F83,=A83&D83&F83,County subdivisions not defined,00000000,00,F,Z9
+09,007,Middlesex County,130,Lower Connecticut River Valley Planning Region,19130,=A84&B84&F84,=A84&D84&F84,Deep River town,00213417,43,A,T1
+09,007,Middlesex County,130,Lower Connecticut River Valley Planning Region,22280,=A85&B85&F85,=A85&D85&F85,East Haddam town,02378251,43,A,T1
+09,007,Middlesex County,130,Lower Connecticut River Valley Planning Region,22490,=A86&B86&F86,=A86&D86&F86,East Hampton town,00213423,43,A,T1
+09,007,Middlesex County,130,Lower Connecticut River Valley Planning Region,26270,=A87&B87&F87,=A87&D87&F87,Essex town,00213428,43,A,T1
+09,007,Middlesex County,130,Lower Connecticut River Valley Planning Region,35230,=A88&B88&F88,=A88&D88&F88,Haddam town,00213439,43,A,T1
+09,007,Middlesex County,130,Lower Connecticut River Valley Planning Region,40710,=A89&B89&F89,=A89&D89&F89,Killingworth town,00213448,43,A,T1
+09,007,Middlesex County,130,Lower Connecticut River Valley Planning Region,47080,=A90&B90&F90,=A90&D90&F90,Middlefield town,00213460,43,A,T1
+09,007,Middlesex County,130,Lower Connecticut River Valley Planning Region,57320,=A91&B91&F91,=A91&D91&F91,Old Saybrook town,00213484,43,A,T1
+09,007,Middlesex County,130,Lower Connecticut River Valley Planning Region,61800,=A92&B92&F92,=A92&D92&F92,Portland town,00213491,43,A,T1
+09,007,Middlesex County,130,Lower Connecticut River Valley Planning Region,47360,=A93&B93&F93,=A93&D93&F93,Middletown town,00213461,43,C,T5
+09,007,Middlesex County,130,Lower Connecticut River Valley Planning Region,14300,=A94&B94&F94,=A94&D94&F94,Chester town,00213407,43,A,T1
+09,007,Middlesex County,130,Lower Connecticut River Valley Planning Region,18080,=A95&B95&F95,=A95&D95&F95,Cromwell town,00213414,43,A,T1
+09,007,Middlesex County,130,Lower Connecticut River Valley Planning Region,20810,=A96&B96&F96,=A96&D96&F96,Durham town,00213419,43,A,T1
+09,007,Middlesex County,130,Lower Connecticut River Valley Planning Region,15350,=A97&B97&F97,=A97&D97&F97,Clinton town,00213408,43,A,T1
+09,009,New Haven County,140,Naugatuck Valley Planning Region,14160,=A98&B98&F98,=A98&D98&F98,Cheshire town,00213406,43,A,T1
+09,009,New Haven County,140,Naugatuck Valley Planning Region,19550,=A99&B99&F99,=A99&D99&F99,Derby town,00213418,43,C,T5
+09,009,New Haven County,140,Naugatuck Valley Planning Region,67610,=A100&B100&F100,=A100&D100&F100,Seymour town,00213502,43,A,T1
+09,009,New Haven County,140,Naugatuck Valley Planning Region,49950,=A101&B101&F101,=A101&D101&F101,Naugatuck town,00213466,43,C,T5
+09,009,New Haven County,140,Naugatuck Valley Planning Region,87560,=A102&B102&F102,=A102&D102&F102,Wolcott town,00213538,43,A,T1
+09,009,New Haven County,140,Naugatuck Valley Planning Region,03250,=A103&B103&F103,=A103&D103&F103,Beacon Falls town,00213387,43,A,T1
+09,009,New Haven County,140,Naugatuck Valley Planning Region,46940,=A104&B104&F104,=A104&D104&F104,Middlebury town,00213459,43,A,T1
+09,009,New Haven County,140,Naugatuck Valley Planning Region,80070,=A105&B105&F105,=A105&D105&F105,Waterbury town,00213525,43,C,T5
+09,009,New Haven County,140,Naugatuck Valley Planning Region,58300,=A106&B106&F106,=A106&D106&F106,Oxford town,00213486,43,A,T1
+09,009,New Haven County,140,Naugatuck Valley Planning Region,69640,=A107&B107&F107,=A107&D107&F107,Southbury town,00213507,43,A,T1
+09,009,New Haven County,140,Naugatuck Valley Planning Region,62290,=A108&B108&F108,=A108&D108&F108,Prospect town,00213493,43,A,T1
+09,009,New Haven County,140,Naugatuck Valley Planning Region,01220,=A109&B109&F109,=A109&D109&F109,Ansonia town,00213383,43,C,T5
+09,009,New Haven County,170,South Central Connecticut Planning Region,22910,=A110&B110&F110,=A110&D110&F110,East Haven town,00213425,43,A,T1
+09,009,New Haven County,170,South Central Connecticut Planning Region,87700,=A111&B111&F111,=A111&D111&F111,Woodbridge town,00213539,43,A,T1
+09,009,New Haven County,170,South Central Connecticut Planning Region,35650,=A112&B112&F112,=A112&D112&F112,Hamden town,00213440,43,A,T1
+09,009,New Haven County,170,South Central Connecticut Planning Region,46520,=A113&B113&F113,=A113&D113&F113,Meriden town,00213458,43,C,T5
+09,009,New Haven County,170,South Central Connecticut Planning Region,52070,=A114&B114&F114,=A114&D114&F114,New Haven town,00213471,43,C,T5
+09,009,New Haven County,170,South Central Connecticut Planning Region,53890,=A115&B115&F115,=A115&D115&F115,North Branford town,00213477,43,A,T1
+09,009,New Haven County,170,South Central Connecticut Planning Region,54870,=A116&B116&F116,=A116&D116&F116,North Haven town,00213479,43,A,T1
+09,009,New Haven County,170,South Central Connecticut Planning Region,57600,=A117&B117&F117,=A117&D117&F117,Orange town,00213485,43,A,T1
+09,009,New Haven County,170,South Central Connecticut Planning Region,78740,=A118&B118&F118,=A118&D118&F118,Wallingford town,00213522,43,A,T1
+09,009,New Haven County,170,South Central Connecticut Planning Region,82870,=A119&B119&F119,=A119&D119&F119,West Haven town,00213530,43,C,T5
+09,009,New Haven County,170,South Central Connecticut Planning Region,47535,=A120&B120&F120,=A120&D120&F120,Milford town,00213462,43,C,T5
+09,009,New Haven County,170,South Central Connecticut Planning Region,00000,=A121&B121&F121,=A121&D121&F121,County subdivisions not defined,00000000,00,F,Z9
+09,009,New Haven County,170,South Central Connecticut Planning Region,44560,=A122&B122&F122,=A122&D122&F122,Madison town,00213454,43,A,T1
+09,009,New Haven County,170,South Central Connecticut Planning Region,04580,=A123&B123&F123,=A123&D123&F123,Bethany town,00213389,43,A,T1
+09,009,New Haven County,170,South Central Connecticut Planning Region,07310,=A124&B124&F124,=A124&D124&F124,Branford town,00213395,43,A,T1
+09,009,New Haven County,170,South Central Connecticut Planning Region,34950,=A125&B125&F125,=A125&D125&F125,Guilford town,00213438,43,A,T1
+09,011,New London County,130,Lower Connecticut River Valley Planning Region,44210,=A126&B126&F126,=A126&D126&F126,Lyme town,00213453,43,A,T1
+09,011,New London County,130,Lower Connecticut River Valley Planning Region,57040,=A127&B127&F127,=A127&D127&F127,Old Lyme town,00213483,43,A,T1
+09,011,New London County,150,Northeastern Connecticut Planning Region,78600,=A128&B128&F128,=A128&D128&F128,Voluntown town,00213521,43,A,T1
+09,011,New London County,180,Southeastern Connecticut Planning Region,06820,=A129&B129&F129,=A129&D129&F129,Bozrah town,00213394,43,A,T1
+09,011,New London County,180,Southeastern Connecticut Planning Region,15910,=A130&B130&F130,=A130&D130&F130,Colchester town,00213409,43,A,T1
+09,011,New London County,180,Southeastern Connecticut Planning Region,23400,=A131&B131&F131,=A131&D131&F131,East Lyme town,00213426,43,A,T1
+09,011,New London County,180,Southeastern Connecticut Planning Region,29910,=A132&B132&F132,=A132&D132&F132,Franklin town,00213431,43,A,T1
+09,011,New London County,180,Southeastern Connecticut Planning Region,33900,=A133&B133&F133,=A133&D133&F133,Griswold town,00213436,43,A,T1
+09,011,New London County,180,Southeastern Connecticut Planning Region,34250,=A134&B134&F134,=A134&D134&F134,Groton town,00213437,43,A,T1
+09,011,New London County,180,Southeastern Connecticut Planning Region,48900,=A135&B135&F135,=A135&D135&F135,Montville town,00213464,43,A,T1
+09,011,New London County,180,Southeastern Connecticut Planning Region,55500,=A136&B136&F136,=A136&D136&F136,North Stonington town,00213480,43,A,T1
+09,011,New London County,180,Southeastern Connecticut Planning Region,56270,=A137&B137&F137,=A137&D137&F137,Norwich town,00213482,43,C,T5
+09,011,New London County,180,Southeastern Connecticut Planning Region,62150,=A138&B138&F138,=A138&D138&F138,Preston town,00213492,43,A,T1
+09,011,New London County,180,Southeastern Connecticut Planning Region,66210,=A139&B139&F139,=A139&D139&F139,Salem town,00213499,43,A,T1
+09,011,New London County,180,Southeastern Connecticut Planning Region,71670,=A140&B140&F140,=A140&D140&F140,Sprague town,00213510,43,A,T1
+09,011,New London County,180,Southeastern Connecticut Planning Region,80280,=A141&B141&F141,=A141&D141&F141,Waterford town,00213526,43,A,T1
+09,011,New London County,180,Southeastern Connecticut Planning Region,00000,=A142&B142&F142,=A142&D142&F142,County subdivisions not defined,00000000,00,F,Z9
+09,011,New London County,180,Southeastern Connecticut Planning Region,42390,=A143&B143&F143,=A143&D143&F143,Lebanon town,00213449,43,A,T1
+09,011,New London County,180,Southeastern Connecticut Planning Region,43230,=A144&B144&F144,=A144&D144&F144,Lisbon town,00213451,43,A,T1
+09,011,New London County,180,Southeastern Connecticut Planning Region,42600,=A145&B145&F145,=A145&D145&F145,Ledyard town,00213450,43,A,T1
+09,011,New London County,180,Southeastern Connecticut Planning Region,73770,=A146&B146&F146,=A146&D146&F146,Stonington town,00213513,43,A,T1
+09,011,New London County,180,Southeastern Connecticut Planning Region,52350,=A147&B147&F147,=A147&D147&F147,New London town,00213473,43,C,T5
+09,013,Tolland County,110,Capitol Planning Region,06260,=A148&B148&F148,=A148&D148&F148,Bolton town,00213393,43,A,T1
+09,013,Tolland County,110,Capitol Planning Region,25360,=A149&B149&F149,=A149&D149&F149,Ellington town,00212330,43,A,T1
+09,013,Tolland County,110,Capitol Planning Region,37910,=A150&B150&F150,=A150&D150&F150,Hebron town,00213445,43,A,T1
+09,013,Tolland County,110,Capitol Planning Region,69220,=A151&B151&F151,=A151&D151&F151,Somers town,00212346,43,A,T1
+09,013,Tolland County,110,Capitol Planning Region,72090,=A152&B152&F152,=A152&D152&F152,Stafford town,00212349,43,A,T1
+09,013,Tolland County,110,Capitol Planning Region,76290,=A153&B153&F153,=A153&D153&F153,Tolland town,00212667,43,A,T1
+09,013,Tolland County,110,Capitol Planning Region,78250,=A154&B154&F154,=A154&D154&F154,Vernon town,00213520,43,A,T1
+09,013,Tolland County,110,Capitol Planning Region,85950,=A155&B155&F155,=A155&D155&F155,Willington town,00213534,43,A,T1
+09,013,Tolland County,110,Capitol Planning Region,01080,=A156&B156&F156,=A156&D156&F156,Andover town,00213382,43,A,T1
+09,013,Tolland County,110,Capitol Planning Region,16400,=A157&B157&F157,=A157&D157&F157,Columbia town,00213411,43,A,T1
+09,013,Tolland County,110,Capitol Planning Region,17800,=A158&B158&F158,=A158&D158&F158,Coventry town,00213413,43,A,T1
+09,013,Tolland County,110,Capitol Planning Region,44910,=A159&B159&F159,=A159&D159&F159,Mansfield town,00213456,43,A,T1
+09,013,Tolland County,150,Northeastern Connecticut Planning Region,77830,=A160&B160&F160,=A160&D160&F160,Union town,00213519,43,A,T1
+09,015,Windham County,150,Northeastern Connecticut Planning Region,36000,=A161&B161&F161,=A161&D161&F161,Hampton town,00213441,43,A,T1
+09,015,Windham County,150,Northeastern Connecticut Planning Region,73420,=A162&B162&F162,=A162&D162&F162,Sterling town,00213512,43,A,T1
+09,015,Windham County,150,Northeastern Connecticut Planning Region,75870,=A163&B163&F163,=A163&D163&F163,Thompson town,00213516,43,A,T1
+09,015,Windham County,150,Northeastern Connecticut Planning Region,88190,=A164&B164&F164,=A164&D164&F164,Woodstock town,00213541,43,A,T1
+09,015,Windham County,150,Northeastern Connecticut Planning Region,62710,=A165&B165&F165,=A165&D165&F165,Putnam town,00213494,43,A,T1
+09,015,Windham County,150,Northeastern Connecticut Planning Region,40500,=A166&B166&F166,=A166&D166&F166,Killingly town,00213447,43,A,T1
+09,015,Windham County,150,Northeastern Connecticut Planning Region,01430,=A167&B167&F167,=A167&D167&F167,Ashford town,00213384,43,A,T1
+09,015,Windham County,150,Northeastern Connecticut Planning Region,09190,=A168&B168&F168,=A168&D168&F168,Brooklyn town,00213400,43,A,T1
+09,015,Windham County,150,Northeastern Connecticut Planning Region,12130,=A169&B169&F169,=A169&D169&F169,Canterbury town,00213403,43,A,T1
+09,015,Windham County,150,Northeastern Connecticut Planning Region,13810,=A170&B170&F170,=A170&D170&F170,Chaplin town,00213405,43,A,T1
+09,015,Windham County,150,Northeastern Connecticut Planning Region,21860,=A171&B171&F171,=A171&D171&F171,Eastford town,00213420,43,A,T1
+09,015,Windham County,150,Northeastern Connecticut Planning Region,59980,=A172&B172&F172,=A172&D172&F172,Plainfield town,00213487,43,A,T1
+09,015,Windham County,150,Northeastern Connecticut Planning Region,61030,=A173&B173&F173,=A173&D173&F173,Pomfret town,00213490,43,A,T1
+09,015,Windham County,150,Northeastern Connecticut Planning Region,67400,=A174&B174&F174,=A174&D174&F174,Scotland town,00213501,43,A,T1
+09,015,Windham County,180,Southeastern Connecticut Planning Region,86790,=A175&B175&F175,=A175&D175&F175,Windham town,00213537,43,A,T1
+,,,,,,,,,,,,
+GLOSSARY,,,,,,,,,,,,
+STATEFP = State FIPS Code / ANSI INCITS 38 Code,,,,,,,,,,,,
+COUNTYFP = County FIPS Code / ANSI INCITS 31 Code,,,,,,,,,,,,
+COUSUBFP = County Subdivision FIPS Code,,,,,,,,,,,,
+LSAD = Legal Statistical Area Descriptor Code,,,,,,,,,,,,
+"COUSUB_GEOID = Nationally Unique Geographic Identifier, State FIPS Code + County FIPS Code + County Subdivision FIPS Code",,,,,,,,,,,,
+COUSUBNS = County Subdivision National Standard (NS) Code / ANSI INCITS 446 Code,,,,,,,,,,,,
+FUNCSTAT = Functional Status,,,,,,,,,,,,
+CLASSFP = FIPS Class Code,,,,,,,,,,,,
